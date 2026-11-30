@@ -6,6 +6,9 @@ tag: New model
 summary: "Volkswagen has started building the longer ID. Buzz Cargo in Hanover, SMMT reports. It has a 2,458mm load floor, 4.4 cubic metres of space and an 86kWh battery. Auto Express reported in September that UK prices were still to be confirmed."
 photo: volkswagen-id-buzz-cargo
 photoCaption: "The standard-wheelbase ID. Buzz Cargo. The new long-wheelbase version has a load area 250mm longer."
+factCheck:
+  by: "independent fact-checker"
+  date: 2026-11-30
 sources:
   - https://www.smmt.co.uk/volkswagen-begins-id-buzz-cargo-production/
   - https://www.autoexpress.co.uk/volkswagen/id-buzz/370499/new-volkswagen-id-buzz-cargo-lwb-250mm-longer-and-comes-real-buttons
@@ -78,6 +81,9 @@ facts:
   - claim: "In September"
     source: https://www.autoexpress.co.uk/volkswagen/id-buzz/370499/new-volkswagen-id-buzz-cargo-lwb-250mm-longer-and-comes-real-buttons
     quote: "By: Jordan Katsianis 23 Sep 2026"
+  - claim: "should come to the UK soon"
+    source: https://www.autoexpress.co.uk/volkswagen/id-buzz/370499/new-volkswagen-id-buzz-cargo-lwb-250mm-longer-and-comes-real-buttons
+    quote: "will be available soon in the UK"
   - claim: "700kg with one motor or 606kg with two"
     source: https://www.autoexpress.co.uk/volkswagen/id-buzz/370499/new-volkswagen-id-buzz-cargo-lwb-250mm-longer-and-comes-real-buttons
     quote: "the payload is now 700kg for the single-motor model or 606kg for the dual-motor version"
