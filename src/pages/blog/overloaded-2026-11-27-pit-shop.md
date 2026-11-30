@@ -114,9 +114,6 @@ facts:
   - claim: "up to 233 miles"
     source: https://www.ford.co.uk/vans-and-pickups/e-transit-custom
     quote: "The Ford E-Transit Custom offers a WLTP combined range of up to 233 miles."
-  - claim: "Specification last updated and verified: Month, XX, 2026"
-    source: https://www.ford.co.uk/vans-and-pickups/e-transit-custom
-    quote: "Specification last updated and verified: Month, XX, 2026"
   - claim: "Ford's own price list"
     archive: sources/ford-transit-custom-price-list-2026-09.pdf
     quote: "This price list is effective from 11th September 2026, and supersedes all previous price lists."
@@ -151,8 +148,6 @@ facts:
     joke: "Plain exaggeration about parcel tape. No reader would take it as fact."
   - claim: "The Polo has asked whether it can use the Gateshead toilets"
     joke: "The running gag: a mint cannot ask to use a toilet."
-  - claim: "the 31st of Month"
-    joke: "There is no month called Month. Plainly a joke about the placeholder date."
   - claim: "a van that weighs itself in two languages"
     joke: "An absurd image of the page's kilograms and tonnes. Obviously not a real feature."
 ---
@@ -183,6 +178,6 @@ So an open-access charger may not be open, and may not be accessible. It's like 
 
 Finally, a story about a web page. Ford's own page for the E-Transit Custom, when I checked it this week, says the maximum braked towing is "Up to 2,000 kg (2 tonnes)". Further down, the same page says up to 2.3 tonnes (2,300 kg). Range? It says up to 223 miles in one place, up to 230 miles in another, and up to 233 miles in a third. It can't decide whether a 10 to 80% rapid charge takes about 29 or 39 minutes, either. In fairness, Ford warns that its figures "may come from different series and not apply to every model", but the towing and range figures are all "up to" figures, and they still don't agree. Ford's own price list, which it says supersedes all previous lists, adds a fourth opinion: 237 miles, and 2,300kg braked for every panel van.
 
-It's a van that weighs itself in two languages. And at the bottom of the spec table, my favourite line on the internet this year: "Specification last updated and verified: Month, XX, 2026." Somebody, somewhere, is still on the 31st of Month, verifying. Our [E-Transit Custom review](/reviews/ford-transit-custom/) goes by the price list.
+It's a van that weighs itself in two languages. Our [E-Transit Custom review](/reviews/ford-transit-custom/) goes by the price list.
 
 That's the column. The Polo has asked whether it can use the Gateshead toilets. I've told it the door doesn't charge, but it does check your card. It went quiet. See you next Friday.
