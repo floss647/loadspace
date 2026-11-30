@@ -3,7 +3,7 @@ layout: ../../layouts/NewsPost.astro
 title: "Volkswagen starts building the long-wheelbase ID. Buzz Cargo"
 date: 2026-11-30T09:00:00Z
 tag: New model
-summary: "Volkswagen has started building the longer ID. Buzz Cargo in Hanover, SMMT reports. It has a 2,458mm load floor, 4.4 cubic metres of space and an 86kWh battery, the only one offered. Auto Express reported in September that UK prices were still to be confirmed."
+summary: "Volkswagen has started building the longer ID. Buzz Cargo in Hanover, SMMT reports. It has a 2,458mm load floor, 4.4 cubic metres of space and an 86kWh battery. Auto Express reported in September that UK prices were still to be confirmed."
 photo: volkswagen-id-buzz-cargo
 photoCaption: "The standard-wheelbase ID. Buzz Cargo. The new long-wheelbase version has a load area 250mm longer."
 sources:
@@ -116,7 +116,7 @@ Volkswagen has begun building the long-wheelbase ID. Buzz Cargo at its plant in 
 
 - **A longer load area:** 2,458mm, which is 250mm longer than the standard van.
 - **More space:** 4.4 cubic metres, 0.5 cubic metres more than the standard van.
-- **One battery:** 86kWh, the only one offered.
+- **One battery:** 86kWh, the only one offered, according to Auto Express.
 - **Two versions:** single-motor rear-wheel drive with 210kW (286PS), or dual-motor 4Motion all-wheel drive with 250kW (340PS).
 - **Towing:** up to 1,800kg braked.
 - **Pallets:** a Euro pallet fits through the sliding doors, Volkswagen says.
@@ -127,7 +127,7 @@ Lars Krause, the Volkswagen Commercial Vehicles board member responsible for sal
 
 ## What about the UK?
 
-In September, Auto Express reported that UK prices were still to be confirmed, and that the long-wheelbase van should come to the UK soon, costing around £2,000 more than the standard-wheelbase van. It didn't say whether that's before or after VAT. It gave a payload of 700kg with one motor or 606kg with two, and didn't say whether that includes a driver.
+In September, Auto Express reported that UK prices were still to be confirmed, and that the long-wheelbase van should come to the UK soon, costing around £2,000 more than the standard-wheelbase van. It gave a payload of 700kg with one motor or 606kg with two, and didn't say whether that includes a driver.
 
 ## What it means for you
 
