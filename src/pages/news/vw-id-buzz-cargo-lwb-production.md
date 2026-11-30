@@ -72,7 +72,7 @@ facts:
   - claim: "UK prices haven't been confirmed yet"
     source: https://www.autoexpress.co.uk/volkswagen/id-buzz/370499/new-volkswagen-id-buzz-cargo-lwb-250mm-longer-and-comes-real-buttons
     quote: "Specific UK pricing has yet to be confirmed for the ID. Buzz Cargo LWB"
-  - claim: "should come to the UK soon at around £2,000"
+  - claim: "costing around £2,000"
     source: https://www.autoexpress.co.uk/volkswagen/id-buzz/370499/new-volkswagen-id-buzz-cargo-lwb-250mm-longer-and-comes-real-buttons
     quote: "the ID. Buzz LWB will be available soon in the UK, and should come at a premium of around £2,000"
   - claim: "700kg at best"
@@ -105,9 +105,6 @@ facts:
   - claim: "more than the standard-wheelbase van"
     source: https://www.autoexpress.co.uk/volkswagen/id-buzz/370499/new-volkswagen-id-buzz-cargo-lwb-250mm-longer-and-comes-real-buttons
     quote: "with a circa-£2k price increase over the existing short wheelbase model"
-  - claim: "just under £40,000 to around £55,000 including VAT"
-    source: https://www.autoexpress.co.uk/volkswagen/id-buzz/370499/new-volkswagen-id-buzz-cargo-lwb-250mm-longer-and-comes-real-buttons
-    quote: "this should see the range cost between just under £40,000 to around £55,000 including VAT"
   - claim: "the Volkswagen Commercial Vehicles board member responsible for sales, marketing and aftersales"
     source: https://www.smmt.co.uk/volkswagen-begins-id-buzz-cargo-production/
     quote: "Lars Krause, Member of the VWCV Brand Board of Management responsible for Sales, Marketing and Aftersales"
@@ -130,7 +127,7 @@ Lars Krause, the Volkswagen Commercial Vehicles board member responsible for sal
 
 ## What about the UK?
 
-UK prices haven't been confirmed yet. In September, Auto Express reported that the long-wheelbase van should come to the UK soon at around £2,000 more than the standard-wheelbase van, and estimated prices of just under £40,000 to around £55,000 including VAT. It gave a payload of 700kg with one motor or 606kg with two, and didn't say whether that includes a driver.
+UK prices haven't been confirmed yet. In September, Auto Express reported that the long-wheelbase van should come to the UK soon, costing around £2,000 more than the standard-wheelbase van. It gave a payload of 700kg with one motor or 606kg with two, and didn't say whether that includes a driver.
 
 ## What it means for you
 
