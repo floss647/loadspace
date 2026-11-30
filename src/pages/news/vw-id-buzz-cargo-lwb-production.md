@@ -3,7 +3,7 @@ layout: ../../layouts/NewsPost.astro
 title: "Volkswagen starts building the long-wheelbase ID. Buzz Cargo"
 date: 2026-11-30T09:00:00Z
 tag: New model
-summary: "Volkswagen has started building the longer ID. Buzz Cargo in Hanover, SMMT reports. It has a 2,458mm load floor, 4.4 cubic metres of space and an 86kWh battery as standard. UK prices haven't been confirmed yet."
+summary: "Volkswagen has started building the longer ID. Buzz Cargo in Hanover, SMMT reports. It has a 2,458mm load floor, 4.4 cubic metres of space and an 86kWh battery, the only one offered. Auto Express reported in September that UK prices were still to be confirmed."
 photo: volkswagen-id-buzz-cargo
 photoCaption: "The standard-wheelbase ID. Buzz Cargo. The new long-wheelbase version has a load area 250mm longer."
 sources:
@@ -56,7 +56,7 @@ facts:
   - claim: "PowerSocket"
     source: https://www.smmt.co.uk/volkswagen-begins-id-buzz-cargo-production/
     quote: "Another addition to all ID. Buzz models is the PowerSocket"
-  - claim: "automatic traffic light recognition"
+  - claim: "new automatic traffic light recognition"
     source: https://www.smmt.co.uk/volkswagen-begins-id-buzz-cargo-production/
     quote: "enhanced optional Travel Assist with new automatic traffic light recognition"
   - claim: "Lars Krause"
@@ -69,7 +69,7 @@ facts:
     source: https://www.smmt.co.uk/volkswagen-begins-id-buzz-cargo-production/
     quote: "Volkswagen begins ID. Buzz Cargo production 26 Nov 2026"
   # UK (Auto Express, 23 September 2026)
-  - claim: "UK prices haven't been confirmed yet"
+  - claim: "UK prices were still to be confirmed"
     source: https://www.autoexpress.co.uk/volkswagen/id-buzz/370499/new-volkswagen-id-buzz-cargo-lwb-250mm-longer-and-comes-real-buttons
     quote: "Specific UK pricing has yet to be confirmed for the ID. Buzz Cargo LWB"
   - claim: "costing around £2,000"
@@ -121,13 +121,13 @@ Volkswagen has begun building the long-wheelbase ID. Buzz Cargo at its plant in 
 - **Towing:** up to 1,800kg braked.
 - **Pallets:** a Euro pallet fits through the sliding doors, Volkswagen says.
 
-Like other ID. Buzz models, it can have Travel Assist with automatic traffic light recognition and Volkswagen's optional PowerSocket, an adapter that plugs into the charging socket on the outside of the van so you can power external devices.
+It can have Travel Assist with Volkswagen's new automatic traffic light recognition and, like other ID. Buzz models, the optional PowerSocket, an adapter that plugs into the charging socket on the outside of the van so you can power external devices.
 
 Lars Krause, the Volkswagen Commercial Vehicles board member responsible for sales, marketing and aftersales, said: "Our commercial customers need reliable vehicles that are tailored to the intended purpose and that prove themselves in everyday work."
 
 ## What about the UK?
 
-UK prices haven't been confirmed yet. In September, Auto Express reported that the long-wheelbase van should come to the UK soon, costing around £2,000 more than the standard-wheelbase van. It gave a payload of 700kg with one motor or 606kg with two, and didn't say whether that includes a driver.
+In September, Auto Express reported that UK prices were still to be confirmed, and that the long-wheelbase van should come to the UK soon, costing around £2,000 more than the standard-wheelbase van. It didn't say whether that's before or after VAT. It gave a payload of 700kg with one motor or 606kg with two, and didn't say whether that includes a driver.
 
 ## What it means for you
 
