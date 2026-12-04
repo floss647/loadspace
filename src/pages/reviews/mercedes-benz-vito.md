@@ -90,7 +90,7 @@ facts:
     quote: "The current Sprinter and Vito will remain on sale after the new VLE launches."
   - claim: "In October 2025"
     source: https://www.parkers.co.uk/vans-pickups/news/2024/mercedes-van-future-plans/
-    quote: "Updated: 27 October 2025"
+    quote: "Published: 27 October 2025"
   - claim: "a July 2026 roundup of medium vans"
     source: https://www.autoexpress.co.uk/best/medium-van
     quote: "7 Jul 2026"
