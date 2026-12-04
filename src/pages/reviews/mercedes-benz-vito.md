@@ -15,7 +15,7 @@ good: ["Same load space as the diesel Vito", "Brisk away from a standstill", "Sl
 bad: ["Shorter official range than many rivals", "Payload below a tonne", "No high-roof version"]
 factCheck:
   by: "independent fact-checker"
-  date: 2026-10-30
+  date: 2026-12-04
 sources:
   - https://www.autoexpress.co.uk/mercedes/vito
   - https://www.autoexpress.co.uk/mercedes/vito/366385/bigger-battery-sends-mercedes-evito-electric-van-range-way-298-miles
@@ -90,7 +90,7 @@ facts:
     quote: "The current Sprinter and Vito will remain on sale after the new VLE launches."
   - claim: "In October 2025"
     source: https://www.parkers.co.uk/vans-pickups/news/2024/mercedes-van-future-plans/
-    quote: "Updated: 27 October 2025"
+    quote: "Published: 27 October 2025"
   - claim: "a July 2026 roundup of medium vans"
     source: https://www.autoexpress.co.uk/best/medium-van
     quote: "7 Jul 2026"

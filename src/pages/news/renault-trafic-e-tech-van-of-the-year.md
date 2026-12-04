@@ -8,7 +8,7 @@ summary: "The all-new electric Trafic was the unanimous choice of the 26 jurors,
 photoCaption: "The new Trafic E-Tech panel van on show with its Van of the Year 2027 badge. UK vans will be right-hand drive."
 factCheck:
   by: "independent fact-checker"
-  date: 2026-11-23
+  date: 2026-12-04
 sources:
   - https://trans.info/en/iaa2026-transportation-awards-502564
   - https://vanreviewer.co.uk/news/international-van-of-the-year-2027-shortlist-revealed/
@@ -185,7 +185,7 @@ facts:
     quote: "a navigation system with Google built-in services (Google Gemini Assistant and HERE navigation) and a V2L system with a 230V socket. The load area also gains a loading hatch for long items, a second V2L system with a 230V socket"
   - claim: "orders for 81kWh vans would open in the coming weeks"
     source: https://media.renault.com/price-reveal-for-trafic-van-e-tech-electric/?lang=eng
-    quote: "Orders for versions with the 81 kWh long-range battery will open in the coming weeks."
+    quote: "Orders for versions with the 81 kWh long-range battery will open in the coming weeks"
   - claim: "with 60kWh versions following from early 2027"
     source: https://media.renault.com/price-reveal-for-trafic-van-e-tech-electric/?lang=eng
     quote: "Versions with the 60 kWh comfort range battery will be available from early 2027."

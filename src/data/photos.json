@@ -1,4 +1,13 @@
 {
+ "brown-rat": {
+  "file": "/images/photos/brown-rat.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rattus_norvegicus_-_Brown_rat_01.jpg",
+  "title": "File:Rattus norvegicus - Brown rat 01.jpg",
+  "author": "Zeynel Cebeci",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "note": "A brown rat (Rattus norvegicus)"
+ },
  "dpd-van-magor": {
   "file": "/images/photos/dpd-van-magor.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:DPD_van_in_The_Square,_Magor,_Monmouthshire_-_geograph.org.uk_-_6734981.jpg",
