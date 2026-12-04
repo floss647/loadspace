@@ -1,14 +1,13 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "Rats find vans delicious, and a charger that works 99% of the time, mostly"
+title: "Rats are eating the wiring, and thieves are taking the cables"
 date: 2026-12-04T06:00:00Z
 photo: brown-rat
 photoCaption: "A brown rat. Not, as far as we know, one of the ones eating van wiring."
-summary: "Rats are eating plant-based van wiring, more than four in ten rapid charging firms missed the reliability target, petrol and diesel fall by record amounts and still cost a fortune, and truck drivers like the parking they find but can't find enough of it. This week's Overloaded."
+summary: "Rats are eating plant-based van wiring, thieves are stealing charger cables, petrol falls by a record 16p a litre and diesel by 10p and both still cost a fortune, and truck drivers like the parking they find but can't find enough of it. This week's Overloaded."
 sources:
   - https://vanfleetworld.co.uk/rodent-damage-to-eco-friendly-cabling-sparks-hefty-fleet-repair-bills-afp-warns/
-  - https://www.gov.uk/government/publications/automated-and-electric-vehicles-act-2018-regulatory-report-2025
-  - https://assets.publishing.service.gov.uk/media/6b0754c344b16eb36a9dbf4a/automated-and-electric-vehicles-act-2018-regulatory-report-2025-web.pdf
+  - https://evfleetworld.co.uk/ev-charger-cable-thefts-surge-across-yorkshire-and-humberside/
   - https://vanfleetworld.co.uk/petrol-prices-fall-by-record-16p-a-litre-in-november-as-diesel-drops-10p-rac-reports/
   - https://www.smmt.co.uk/report-action-needed-on-truck-parking-facilities/
 facts:
@@ -55,46 +54,48 @@ facts:
     joke: "An absurd image of an engine bay as a restaurant. Plainly a joke."
   - claim: "a five-star review from a rat called Derek"
     joke: "Rats don't write reviews and have no names. Unmistakably invented."
-  # Reliability (Department for Transport, published 26 November 2026)
-  - claim: "a Department for Transport report published last week"
-    source: https://www.gov.uk/government/publications/automated-and-electric-vehicles-act-2018-regulatory-report-2025
-    quote: "Automated and Electric Vehicles Act 2018 regulatory report 2025"
-  - claim: "published last week"
-    calc: "The GOV.UK publication's first-published date is 26 November 2026 (GOV.UK content API, first_published_at 2026-11-26), the week before this column's date of 4 December 2026."
-  - claim: "must be 99% reliable over the year"
-    source: https://assets.publishing.service.gov.uk/media/6b0754c344b16eb36a9dbf4a/automated-and-electric-vehicles-act-2018-regulatory-report-2025-web.pdf
-    quote: "Regulations mandate a 99% reliability requirement across each CPO's rapid network of charge points of 50kW and above, which will be measured as an annual average"
-  - claim: "57%"
-    source: https://assets.publishing.service.gov.uk/media/6b0754c344b16eb36a9dbf4a/automated-and-electric-vehicles-act-2018-regulatory-report-2025-web.pdf
-    quote: "OPSS advised that 57% of CPOs reported reliability of 99% or above, and 80% reported reliability of 95% or above."
-  - claim: "80%"
-    source: https://assets.publishing.service.gov.uk/media/6b0754c344b16eb36a9dbf4a/automated-and-electric-vehicles-act-2018-regulatory-report-2025-web.pdf
-    quote: "OPSS advised that 57% of CPOs reported reliability of 99% or above, and 80% reported reliability of 95% or above."
-  - claim: "more than four in ten"
-    calc: "100% - 57% of charge point operators reporting 99% or above (fact above) = 43%, more than four in ten"
-  - claim: "the first year operators had to report it"
-    source: https://assets.publishing.service.gov.uk/media/6b0754c344b16eb36a9dbf4a/automated-and-electric-vehicles-act-2018-regulatory-report-2025-web.pdf
-    quote: "2025 was the first year in which CPOs were required to report on the reliability of their network of rapid charge points of 50 kW and above."
-  - claim: "2025 was the first year operators had to report it"
-    source: https://assets.publishing.service.gov.uk/media/6b0754c344b16eb36a9dbf4a/automated-and-electric-vehicles-act-2018-regulatory-report-2025-web.pdf
-    quote: "2025 was the first year in which CPOs were required to report on the reliability of their network of rapid charge points of 50 kW and above."
-  - claim: "95% or above"
-    source: https://assets.publishing.service.gov.uk/media/6b0754c344b16eb36a9dbf4a/automated-and-electric-vehicles-act-2018-regulatory-report-2025-web.pdf
-    quote: "and 80% reported reliability of 95% or above"
-  - claim: "50kW and up"
-    source: https://assets.publishing.service.gov.uk/media/6b0754c344b16eb36a9dbf4a/automated-and-electric-vehicles-act-2018-regulatory-report-2025-web.pdf
-    quote: "Regulations mandate a 99% reliability requirement across each CPO's rapid network of charge points of 50kW and above"
-  - claim: "98%"
-    source: https://assets.publishing.service.gov.uk/media/6b0754c344b16eb36a9dbf4a/automated-and-electric-vehicles-act-2018-regulatory-report-2025-web.pdf
-    quote: "98% of inspected CPOs had established a free 24/7 helpline"
-  - claim: "76%"
-    source: https://assets.publishing.service.gov.uk/media/6b0754c344b16eb36a9dbf4a/automated-and-electric-vehicles-act-2018-regulatory-report-2025-web.pdf
-    quote: "76% of charge points inspected were compliant with the contactless requirement"
-  - claim: "a free 24/7 helpline"
-    source: https://assets.publishing.service.gov.uk/media/6b0754c344b16eb36a9dbf4a/automated-and-electric-vehicles-act-2018-regulatory-report-2025-web.pdf
-    quote: "98% of inspected CPOs had established a free 24/7 helpline"
-  - claim: "please hold, your call is important to us"
-    joke: "A parody of hold music. Not a claim about any real helpline."
+  # Cable theft (EV Fleet World, 1 December 2026)
+  - claim: "200 more cable theft offences"
+    source: https://evfleetworld.co.uk/ev-charger-cable-thefts-surge-across-yorkshire-and-humberside/
+    quote: "Crime intelligence from DeterTech reveals that 200 more cable theft offences were recorded across Yorkshire and Humberside for the 12 months from November 2025 to October 2026, marking a 59% year-on-year rise."
+  - claim: "Yorkshire and Humberside"
+    source: https://evfleetworld.co.uk/ev-charger-cable-thefts-surge-across-yorkshire-and-humberside/
+    quote: "200 more cable theft offences were recorded across Yorkshire and Humberside"
+  - claim: "the 12 months to October 2026"
+    source: https://evfleetworld.co.uk/ev-charger-cable-thefts-surge-across-yorkshire-and-humberside/
+    quote: "for the 12 months from November 2025 to October 2026"
+  - claim: "a 59% rise"
+    source: https://evfleetworld.co.uk/ev-charger-cable-thefts-surge-across-yorkshire-and-humberside/
+    quote: "marking a 59% year-on-year rise"
+  - claim: "58 more attacks on EV charging sites"
+    source: https://evfleetworld.co.uk/ev-charger-cable-thefts-surge-across-yorkshire-and-humberside/
+    quote: "The spike included 58 more attacks on EV charging facilities"
+  - claim: "DeterTech"
+    source: https://evfleetworld.co.uk/ev-charger-cable-thefts-surge-across-yorkshire-and-humberside/
+    quote: "Crime intelligence from DeterTech reveals"
+  - claim: "rising copper prices"
+    source: https://evfleetworld.co.uk/ev-charger-cable-thefts-surge-across-yorkshire-and-humberside/
+    quote: "Attacks on EV charger cables have spiked in the last year as criminals capitalise on rising copper prices."
+  - claim: "from Leeds down to Sheffield"
+    source: https://evfleetworld.co.uk/ev-charger-cable-thefts-surge-across-yorkshire-and-humberside/
+    quote: "The most concentrated area for cable and copper theft is currently from Leeds down to Sheffield."
+  - claim: "between £700 and £1,000"
+    source: https://evfleetworld.co.uk/ev-charger-cable-thefts-surge-across-yorkshire-and-humberside/
+    quote: "each stolen or damaged cable costs charging providers between £700 and £1,000"
+  - claim: "cut-resistant cables"
+    source: https://evfleetworld.co.uk/ev-charger-cable-thefts-surge-across-yorkshire-and-humberside/
+    quote: "In January 2026, ChargePoint introduced cut-resistant charging cables"
+  - claim: "an alarm and a flashing beacon"
+    source: https://evfleetworld.co.uk/ev-charger-cable-thefts-surge-across-yorkshire-and-humberside/
+    quote: "immediately activating an audible alarm and flashing beacon"
+  - claim: "Richard Crisp"
+    source: https://evfleetworld.co.uk/ev-charger-cable-thefts-surge-across-yorkshire-and-humberside/
+    quote: "Richard Crisp, senior intelligence analyst at DeterTech, commented"
+  - claim: "Cable is now one of the most sought-after items for organised groups"
+    source: https://evfleetworld.co.uk/ev-charger-cable-thefts-surge-across-yorkshire-and-humberside/
+    quote: "Cable is now one of the most sought-after items for organised groups"
+  - claim: "a burglar alarm for a hosepipe"
+    joke: "An absurd comparison. No reader would take it as fact."
   # Fuel (RAC, reported by Van Fleet World, 3 December 2026)
   - claim: "a record 16p a litre"
     source: https://vanfleetworld.co.uk/petrol-prices-fall-by-record-16p-a-litre-in-november-as-diesel-drops-10p-rac-reports/
@@ -102,6 +103,9 @@ facts:
   - claim: "the biggest monthly fall since the RAC's records began in 2000"
     source: https://vanfleetworld.co.uk/petrol-prices-fall-by-record-16p-a-litre-in-november-as-diesel-drops-10p-rac-reports/
     quote: "The double-digit drop signals the biggest monthly fall since RAC records began in 2000"
+  - claim: "diesel by 10p"
+    source: https://vanfleetworld.co.uk/petrol-prices-fall-by-record-16p-a-litre-in-november-as-diesel-drops-10p-rac-reports/
+    quote: "while diesel dropped by 10p"
   - claim: "from 198.61p to 188.60p"
     source: https://vanfleetworld.co.uk/petrol-prices-fall-by-record-16p-a-litre-in-november-as-diesel-drops-10p-rac-reports/
     quote: "Diesel, meanwhile, dropped 10p from 198.61p to 188.60p"
@@ -114,8 +118,8 @@ facts:
   - claim: "Diesel"
     source: https://vanfleetworld.co.uk/petrol-prices-fall-by-record-16p-a-litre-in-november-as-diesel-drops-10p-rac-reports/
     quote: "Diesel, meanwhile, dropped 10p"
-  - claim: "the price of a decent second-hand sofa"
-    joke: "An obvious exaggeration: a litre of diesel does not cost as much as a sofa."
+  - claim: "a three-piece suite, the matching pouffe and a conservatory to keep them in"
+    joke: "An absurd exaggeration: a tank of diesel does not cost as much as a suite and a conservatory."
   # Truck parking (Transport Focus, reported by SMMT, 2 December 2026)
   - claim: "Transport Focus"
     source: https://www.smmt.co.uk/report-action-needed-on-truck-parking-facilities/
@@ -138,9 +142,9 @@ facts:
   - claim: "Louise Collins"
     source: https://www.smmt.co.uk/report-action-needed-on-truck-parking-facilities/
     quote: "Louise Collins, Director at Transport Focus, said"
-  - claim: "But there still aren't enough suitable places to stop"
+  - claim: "But there still aren't enough suitable places to stop, and improvements need to happen faster and more consistently across the network."
     source: https://www.smmt.co.uk/report-action-needed-on-truck-parking-facilities/
-    quote: "But there still aren't enough suitable places to stop"
+    quote: "But there still aren't enough suitable places to stop, and improvements need to happen faster and more consistently across the network."
   - claim: "a mint that's been in a glovebox since the summer"
     joke: "The running gag: the glovebox mint is fictional. Plainly a joke."
   - claim: "It's a lovely restaurant, there just isn't one"
@@ -159,22 +163,22 @@ It isn't just the AFP. Van Fleet World notes that Aviva revealed last year that 
 
 The less funny bit: according to the AFP, makers are largely refusing to cover the damage under warranty, typically blaming overnight parking. Vans park overnight. That's what vans do. Hollick puts it plainly: "Cabling that may actively attract rodents is arguably not suitable for use in vehicles." I'd go further. If your wiring needs a "best before" date, something has gone wrong.
 
-## 99% reliable, some of the time
+## The other cable problem
 
-The rules say each operator's rapid charging network (50kW and up) must be 99% reliable over the year. A Department for Transport report published last week says 2025 was the first year operators had to report it, and 57% said they hit 99% or above. So more than four in ten didn't, although 80% managed 95% or above.
+It's not only rats. EV Fleet World reports that DeterTech recorded 200 more cable theft offences across Yorkshire and Humberside in the 12 months to October 2026, a 59% rise, including 58 more attacks on EV charging sites. It puts this down partly to rising copper prices, and says the worst area right now runs from Leeds down to Sheffield.
 
-Better news: 98% of inspected operators had a free 24/7 helpline. Only 76% of charge points inspected were compliant with the contactless payment rules. So if the charger won't take your card, you can at least ring someone to tell you it won't take your card. Please hold, your call is important to us. Our [guide to charging an electric van](/guides/charging-an-electric-van/) has tips on picking a site.
+So charging cables are under attack from both ends: rats from below, thieves from the car park. Each stolen or damaged cable costs a charging firm between £700 and £1,000, according to industry data quoted in the same report. The industry is fighting back with cut-resistant cables and, in one case, an alarm and a flashing beacon when a cable is cut, which is a bit like fitting a burglar alarm for a hosepipe. DeterTech's Richard Crisp said: "Cable is now one of the most sought-after items for organised groups." If you run a depot, lock up the spare cable, and maybe the soy too.
 
 ## The great price fall
 
 Van Fleet World reports that, according to the RAC, petrol fell by a record 16p a litre in November, the biggest monthly fall since the RAC's records began in 2000. Diesel dropped from 198.61p to 188.60p.
 
-Records, celebrations, bunting. Except diesel was 142.38p before the conflict with Iran, so filling up still costs about the price of a decent second-hand sofa. If you've been weighing up an electric van, our [electric vs diesel calculator](/tools/electric-vs-diesel/) lets you plug in today's prices and see where you land.
+Records, celebrations, bunting. Except diesel was 142.38p before the conflict with Iran, so filling up still costs about the same as a three-piece suite, the matching pouffe and a conservatory to keep them in. If you've been weighing up an electric van, our [electric vs diesel calculator](/tools/electric-vs-diesel/) lets you plug in today's prices and see where you land.
 
 ## Nice place, shame you can't park there
 
 Finally, a report from the watchdog Transport Focus, covered by SMMT, gathered feedback from nearly 20,000 truck drivers. More than half were unhappy with the overall quality and quantity of places to stop. But asked about individual sites they'd actually visited, 88% were satisfied.
 
-Read that again. The places are good. There just aren't enough of them, so drivers often end up in lay-bys or industrial estates without toilets or proper security. It's a lovely restaurant, there just isn't one. Transport Focus wants a national plan, and its director Louise Collins said: "But there still aren't enough suitable places to stop." Anyone who drives for a living will tell you she's right.
+Read that again. The places drivers do find are mostly good. There just aren't enough of them, so drivers often end up in lay-bys or industrial estates without toilets or proper security. It's a lovely restaurant, there just isn't one. Transport Focus wants a national plan, and its director Louise Collins said: "But there still aren't enough suitable places to stop, and improvements need to happen faster and more consistently across the network." Anyone who drives for a living will tell you she's right.
 
 That's the column. The Polo mint is safe for now: it's not made of soy, and nobody, not even a rat, wants a mint that's been in a glovebox since the summer. See you next Friday.
