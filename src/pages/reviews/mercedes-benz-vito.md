@@ -15,7 +15,7 @@ good: ["Same load space as the diesel Vito", "Brisk away from a standstill", "Sl
 bad: ["Shorter official range than many rivals", "Payload below a tonne", "No high-roof version"]
 factCheck:
   by: "independent fact-checker"
-  date: 2026-10-30
+  date: 2026-12-04
 sources:
   - https://www.autoexpress.co.uk/mercedes/vito
   - https://www.autoexpress.co.uk/mercedes/vito/366385/bigger-battery-sends-mercedes-evito-electric-van-range-way-298-miles
