@@ -4,6 +4,9 @@ title: "Rats are eating the wiring, and thieves are taking the cables"
 date: 2026-12-04T06:00:00Z
 photo: brown-rat
 photoCaption: "A brown rat. Not, as far as we know, one of the ones eating van wiring."
+factCheck:
+  by: "independent fact-checker"
+  date: 2026-12-04
 summary: "Rats are eating plant-based van wiring, thieves are stealing charger cables, petrol falls by a record 16p a litre and diesel by 10p and both still cost a fortune, and truck drivers like the parking they find but can't find enough of it. This week's Overloaded."
 sources:
   - https://vanfleetworld.co.uk/rodent-damage-to-eco-friendly-cabling-sparks-hefty-fleet-repair-bills-afp-warns/
@@ -147,6 +150,8 @@ facts:
     quote: "But there still aren't enough suitable places to stop, and improvements need to happen faster and more consistently across the network."
   - claim: "a mint that's been in a glovebox since the summer"
     joke: "The running gag: the glovebox mint is fictional. Plainly a joke."
+  - claim: "it's not made of soy"
+    joke: "Part of the running gag about the fictional glovebox mint. Not a claim about any real product."
   - claim: "It's a lovely restaurant, there just aren't enough tables"
     joke: "A paradox about restaurants, plainly a joke illustrating the report's finding."
 ---
@@ -179,6 +184,6 @@ Records, celebrations, bunting. Except diesel was 142.38p before the conflict wi
 
 Finally, a report from the watchdog Transport Focus, covered by SMMT, gathered feedback from nearly 20,000 truck drivers. More than half were unhappy with the overall quality and quantity of places to stop. But asked about individual sites they'd actually visited, 88% were satisfied.
 
-Read that again. The places drivers do find are mostly good. There just aren't enough of them, so drivers often end up in lay-bys or industrial estates without toilets or proper security. It's a lovely restaurant, there just aren't enough tables. Transport Focus wants a national plan, and its director Louise Collins said: "But there still aren't enough suitable places to stop, and improvements need to happen faster and more consistently across the network." Anyone who drives for a living will tell you she's right.
+Read that again. The places drivers do find are mostly good. There just aren't enough of them, so drivers often end up in lay-bys or industrial estates without toilets or proper security. It's a lovely restaurant, there just aren't enough tables. Transport Focus wants a national plan, and Louise Collins, a director there, said: "But there still aren't enough suitable places to stop, and improvements need to happen faster and more consistently across the network." Anyone who drives for a living will tell you she's right.
 
 That's the column. The Polo mint is safe for now: it's not made of soy, and nobody, not even a rat, wants a mint that's been in a glovebox since the summer. See you next Friday.
