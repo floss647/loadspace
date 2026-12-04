@@ -70,7 +70,7 @@ facts:
   - claim: "58 more attacks on EV charging sites"
     source: https://evfleetworld.co.uk/ev-charger-cable-thefts-surge-across-yorkshire-and-humberside/
     quote: "The spike included 58 more attacks on EV charging facilities"
-  - claim: "DeterTech"
+  - claim: "DeterTech's crime figures show"
     source: https://evfleetworld.co.uk/ev-charger-cable-thefts-surge-across-yorkshire-and-humberside/
     quote: "Crime intelligence from DeterTech reveals"
   - claim: "rising copper prices"
@@ -91,9 +91,9 @@ facts:
   - claim: "Richard Crisp"
     source: https://evfleetworld.co.uk/ev-charger-cable-thefts-surge-across-yorkshire-and-humberside/
     quote: "Richard Crisp, senior intelligence analyst at DeterTech, commented"
-  - claim: "Cable is now one of the most sought-after items for organised groups"
+  - claim: "Cable is now one of the most sought-after items for organised groups, and they are prepared to go after depots and sites to get it."
     source: https://evfleetworld.co.uk/ev-charger-cable-thefts-surge-across-yorkshire-and-humberside/
-    quote: "Cable is now one of the most sought-after items for organised groups"
+    quote: "Cable is now one of the most sought-after items for organised groups, and they are prepared to go after depots and sites to get it."
   - claim: "a burglar alarm for a hosepipe"
     joke: "An absurd comparison. No reader would take it as fact."
   # Fuel (RAC, reported by Van Fleet World, 3 December 2026)
@@ -147,7 +147,7 @@ facts:
     quote: "But there still aren't enough suitable places to stop, and improvements need to happen faster and more consistently across the network."
   - claim: "a mint that's been in a glovebox since the summer"
     joke: "The running gag: the glovebox mint is fictional. Plainly a joke."
-  - claim: "It's a lovely restaurant, there just isn't one"
+  - claim: "It's a lovely restaurant, there just aren't enough tables"
     joke: "A paradox about restaurants, plainly a joke illustrating the report's finding."
 ---
 
@@ -165,9 +165,9 @@ The less funny bit: according to the AFP, makers are largely refusing to cover t
 
 ## The other cable problem
 
-It's not only rats. EV Fleet World reports that DeterTech recorded 200 more cable theft offences across Yorkshire and Humberside in the 12 months to October 2026, a 59% rise, including 58 more attacks on EV charging sites. It puts this down partly to rising copper prices, and says the worst area right now runs from Leeds down to Sheffield.
+It's not only rats. EV Fleet World reports that DeterTech's crime figures show 200 more cable theft offences across Yorkshire and Humberside in the 12 months to October 2026, a 59% rise, including 58 more attacks on EV charging sites. It puts this down partly to rising copper prices, and says the worst area right now runs from Leeds down to Sheffield.
 
-So charging cables are under attack from both ends: rats from below, thieves from the car park. Each stolen or damaged cable costs a charging firm between £700 and £1,000, according to industry data quoted in the same report. The industry is fighting back with cut-resistant cables and, in one case, an alarm and a flashing beacon when a cable is cut, which is a bit like fitting a burglar alarm for a hosepipe. DeterTech's Richard Crisp said: "Cable is now one of the most sought-after items for organised groups." If you run a depot, lock up the spare cable, and maybe the soy too.
+So cables are under attack from both ends: rats in the engine bay, thieves at the charger. Each stolen or damaged cable costs a charging firm between £700 and £1,000, according to industry data quoted in the same report. The industry is fighting back with cut-resistant cables and, in one case, an alarm and a flashing beacon when a cable is cut, which is a bit like fitting a burglar alarm for a hosepipe. DeterTech's Richard Crisp said: "Cable is now one of the most sought-after items for organised groups, and they are prepared to go after depots and sites to get it." If you run a depot, lock up the spare cable, and maybe the soy too.
 
 ## The great price fall
 
@@ -179,6 +179,6 @@ Records, celebrations, bunting. Except diesel was 142.38p before the conflict wi
 
 Finally, a report from the watchdog Transport Focus, covered by SMMT, gathered feedback from nearly 20,000 truck drivers. More than half were unhappy with the overall quality and quantity of places to stop. But asked about individual sites they'd actually visited, 88% were satisfied.
 
-Read that again. The places drivers do find are mostly good. There just aren't enough of them, so drivers often end up in lay-bys or industrial estates without toilets or proper security. It's a lovely restaurant, there just isn't one. Transport Focus wants a national plan, and its director Louise Collins said: "But there still aren't enough suitable places to stop, and improvements need to happen faster and more consistently across the network." Anyone who drives for a living will tell you she's right.
+Read that again. The places drivers do find are mostly good. There just aren't enough of them, so drivers often end up in lay-bys or industrial estates without toilets or proper security. It's a lovely restaurant, there just aren't enough tables. Transport Focus wants a national plan, and its director Louise Collins said: "But there still aren't enough suitable places to stop, and improvements need to happen faster and more consistently across the network." Anyone who drives for a living will tell you she's right.
 
 That's the column. The Polo mint is safe for now: it's not made of soy, and nobody, not even a rat, wants a mint that's been in a glovebox since the summer. See you next Friday.
