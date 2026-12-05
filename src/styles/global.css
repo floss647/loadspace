@@ -237,9 +237,9 @@ main:has(> .hero-split) { padding-top: 0; }
 .lead-text h3 { font-size: clamp(1.4rem, 2.4vw, 2rem); margin: .2rem 0 .5rem; }
 .lead-text p:last-child { color: var(--muted); font-size: 1.05rem; margin: 0; }
 .story-stack { display: grid; gap: 1.1rem; align-content: start; }
-.story-row { display: grid; grid-template-columns: 140px 1fr; gap: 1rem; align-items: start; padding-bottom: 1.1rem; border-bottom: 1px solid var(--line); }
+.story-row { display: grid; grid-template-columns: 160px 1fr; gap: 1rem; align-items: start; padding-bottom: 1.1rem; border-bottom: 1px solid var(--line); }
 .story-row:last-child { border-bottom: 0; }
-.story-row img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; }
+.story-row img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; }
 .story-row h4 { margin: 0; font-size: 1.05rem; line-height: 1.25; }
 .lead-story:hover h3, .story-row:hover h4 { color: var(--link); }
 @media (max-width: 860px) { .news-feature { grid-template-columns: 1fr; } }
