@@ -274,7 +274,7 @@ options:
         quote: "Safety Hammer - Life Hammer Plus m m m £ 15.83"
 factCheck:
   by: "independent fact-checker"
-  date: 2026-11-01
+  date: 2026-12-07
 facts:
   - claim: "effective from 1 December 2026"
     archive: sources/toyota-uk-price-list-all-models-2026-12.pdf

@@ -255,12 +255,6 @@ facts:
   - claim: "the middle passenger gets a better deal than in most vans"
     source: https://www.parkers.co.uk/vans-pickups/volkswagen/transporter/2025-e-transporter-review/
     quote: "the central occupant has a far better deal of it in the Transporter"
-  - claim: "There's no overhead storage, because the airbags sit up in the roof"
-    source: https://www.parkers.co.uk/vans-pickups/volkswagen/transporter/2025-e-transporter-review/
-    quote: "this van has its airbags tucked up high in the roof"
-  - claim: "There's no overhead storage"
-    source: https://www.parkers.co.uk/vans-pickups/volkswagen/transporter/2025-e-transporter-review/
-    quote: "No overhead storage in a low cabin"
   - claim: "13-inch touchscreen"
     source: https://vanfleetworld.co.uk/road-test-volkswagen-etransporter-l1h1/
     quote: "a 13-inch touchscreen infotainment system"
@@ -408,7 +402,7 @@ We haven't driven it. One review found it easy to handle in town, with light ste
 
 ### Cab and kit
 
-The floor is flat and the gear selector is on a stalk, so the middle passenger gets a better deal than in most vans. There's no overhead storage, because the airbags sit up in the roof. There's a 13-inch touchscreen with Apple CarPlay and Android Auto and a permanent strip of ventilation controls along the bottom, but most functions mean prodding the screen. You can add two optional 230V sockets in the load area, 2.3kW in total, but not the Ford's clever extras, such as the steering wheel that flips flat into a table.
+The floor is flat and the gear selector is on a stalk, so the middle passenger gets a better deal than in most vans. There's a 13-inch touchscreen with Apple CarPlay and Android Auto and a permanent strip of ventilation controls along the bottom, but most functions mean prodding the screen. You can add two optional 230V sockets in the load area, 2.3kW in total, but not the Ford's clever extras, such as the steering wheel that flips flat into a table.
 
 Electric panel vans come in Commerce Plus, Commerce Pro and Commerce Pro S trims. Commerce Plus has a heat pump, heated front seats and all-season tyres, plus a reversing camera, front and rear parking sensors and keyless start. Commerce Pro adds 16-inch alloy wheels, a heated windscreen, wireless phone charging and adaptive cruise control.
 
