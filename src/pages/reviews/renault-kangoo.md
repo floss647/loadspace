@@ -10,7 +10,7 @@ specs:
   charging: "100kW (52kWh van)"
   payload: "Not confirmed (Renault's model-year-27 brochure gives no payload, and its weights are unchanged from the 45kWh van's)"
   batteryWarranty: "8 years or 100,000 miles"
-verdict: "The Kangoo E-Tech is a capable, likeable small electric van for local work, with a reputation for a smooth, comfortable drive and a load bay of more than 4 cubic metres in the long version. Renault's current UK brochure is for the updated 52kWh van, with faster 100kW charging, but its price guide doesn't say which battery each van has, and the road tests we've drawn on are of the older 45kWh van. Renault's three-year van warranty looks thin next to the five years Nissan gives the same van. Buy the long LL version for the extra space and, going by the 45kWh van, more payload, but get a quote on the Townstar EV first."
+verdict: "The Kangoo E-Tech is a capable, likeable small electric van for local work, with a reputation for a smooth, comfortable drive and a load bay of more than 4 cubic metres in the long version. Renault's current UK brochure is for the updated 52kWh van, with faster 100kW charging, but its price guide doesn't say which battery each van has, and the road tests we've drawn on are of the older 45kWh van. Renault's three-year van warranty looks thin next to the five years Nissan gives its Townstar EV twin, though Nissan's current Townstar still has the older 45kWh battery and 80kW charging. Buy the long LL version for the extra space and, going by the 45kWh van, more payload, but get a quote on the Townstar EV first."
 good: ["Smooth, comfortable drive, judging by tests of the 45kWh van", "Heat pump as standard on the 45kWh van", "Long LL van has 4.2 cubic metres and is on the large-van grant list"]
 bad: ["Three-year van warranty, where the Nissan twin gets five", "Charge time for the 52kWh van not yet confirmed by Renault UK", "No through-load bulkhead or pillarless side door in the UK"]
 factCheck:
@@ -304,9 +304,15 @@ facts:
   - claim: "three years or 100,000 miles"
     source: https://www.autoexpress.co.uk/renault/kangoo/van
     quote: "The Kangoo comes with a three-year/100,000-mile warranty, while Renault offers warranty extensions at extra cost that take this up to five years"
-  - claim: "the five years Nissan gives the same van"
+  - claim: "the five years Nissan gives its Townstar EV twin"
     source: https://www.autoexpress.co.uk/renault/kangoo/van
     quote: "You can extend this at extra cost for up to five years, but the closely-related Nissan Townstar comes with this as standard"
+  - claim: "though Nissan's current Townstar still has the older 45kWh battery"
+    archive: sources/nissan-townstar-brochure-2026-04.pdf
+    quote: "Electric Nissan Townstar is powered by a 45Kwh battery"
+  - claim: "and 80kW charging"
+    archive: sources/nissan-townstar-brochure-2026-04.pdf
+    quote: "80kW DC Rapid Charger"
   - claim: "Three-year van warranty, where the Nissan twin gets five"
     source: https://www.parkers.co.uk/vans-pickups/nissan/townstar/2023-townstar-ev-review/
     quote: "The Townstar comes with a five-year/ 100,000-mile vehicle warranty"
@@ -425,7 +431,7 @@ facts:
     quote: "44 kWh battery(3) 44 kWh battery(3) 52 kWh battery(3) 44 kWh battery(3)"
 ---
 
-The Kangoo E-Tech is the electric version of Renault's small van, and it shares its underpinnings with the [Nissan Townstar EV](/vans/nissan-townstar/) and [Mercedes-Benz eCitan](/vans/mercedes-benz-citan/). Renault builds it in France, at Maubeuge, and the eCitan shares its body too. So the real question is which badge gives you the best price, warranty and dealer.
+The Kangoo E-Tech is the electric version of Renault's small van, and it shares its underpinnings with the [Nissan Townstar EV](/vans/nissan-townstar/) and [Mercedes-Benz eCitan](/vans/mercedes-benz-citan/). Renault builds it in France, at Maubeuge, and the eCitan shares its body too. So the main questions are which badge gives you the best price, warranty and dealer, and which battery each one has.
 
 ### Who it's for
 

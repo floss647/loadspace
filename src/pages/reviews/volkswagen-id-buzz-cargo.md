@@ -15,7 +15,7 @@ good: ["Now from £29,995 ex VAT before the grant", "Up to 277 miles official ra
 bad: ["Low payload: 690kg at most, driver included", "Only 3.9 cubic metres of load space", "Touch controls criticised in tests of earlier vans"]
 factCheck:
   by: "independent fact-checker"
-  date: 2026-10-30
+  date: 2026-12-07
 sources:
   - https://www.volkswagen-vans.co.uk/idhub/content/dam/onehub_nfz/importers/gb/downloads/price-guides/id-buzz-cargo/id-buzz-cargo-pl.pdf
   - https://www.volkswagen-vans.co.uk/idhub/content/dam/onehub_nfz/importers/gb/downloads/brochures/id-buzz-cargo/id-buzz-cargo-brochure.pdf

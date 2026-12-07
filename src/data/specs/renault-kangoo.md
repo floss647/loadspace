@@ -6,16 +6,16 @@ date: 2026-11-01T09:00:00Z
 sourceLabel: "Renault UK van price guide, 3 November 2026, and Kangoo brochure (model year 27), 26 October 2026"
 tables:
   - title: "Range and weight"
-    head: ["Version", "Official range", "Gross weight", "Towing (braked)"]
+    head: ["Version", "Official range", "Gross weight", "Towing (braked)", "Towing (unbraked)"]
     rows:
-      - ["ML19 panel van (medium wheelbase)", "Up to 214 miles", "2,230kg", "1,500kg"]
-      - ["LL21 panel van (long wheelbase)", "Up to 214 miles", "2,510kg", "1,500kg"]
+      - ["ML19 panel van (medium wheelbase)", "Up to 214 miles", "2,230kg", "1,500kg", "750kg"]
+      - ["LL21 panel van (long wheelbase)", "Up to 214 miles", "2,510kg", "1,500kg", "750kg"]
   - title: "Load space"
     head: ["", "ML19", "LL21"]
     rows:
       - ["Load volume (fixed bulkhead)", "3.3m³", "4.2m³"]
       - ["Kerb weight", "1,622kg", "1,726 to 1,746kg"]
-  - title: "Charging and battery"
+  - title: "Battery, charging and performance"
     head: ["", ""]
     rows:
       - ["Battery", "52kWh lithium-ion, with cooling system"]
@@ -23,7 +23,6 @@ tables:
       - ["Home and depot charging (AC)", "Up to 22kW"]
       - ["Motor", "115kW (155hp)"]
       - ["Battery warranty", "8 years or 100,000 miles"]
-      - ["Towing (unbraked)", "750kg"]
       - ["Top speed", "83mph"]
 notes:
   - "Renault quotes a single official (WLTP) range of up to 214 miles for the Kangoo E-Tech, without splitting it by version."

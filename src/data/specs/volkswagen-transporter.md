@@ -42,7 +42,7 @@ notes:
   - "VW's weights for the long-wheelbase Commerce Pro S don't add up: it lists a 3,225kg gross weight and a 2,242kg kerb weight, which leaves 983kg, but gives the payload as 1,108kg. We've left its payload and gross weight out until VW confirms them, so check both with the dealer."
   - "VW's weights table calls the entry-level electric van 'Commerce' and gives the long-wheelbase Commerce Pro a T32 code. The price list sells the entry-level electric van as Commerce Plus and codes long-wheelbase vans T34, so we've matched the weights by trim and wheelbase."
   - "VW's current brochure is inconsistent on load space: its dimensions table gives 5.9m³ (short wheelbase) and 6.6m³ (long wheelbase) and a 3,022mm long-wheelbase load length, but its introduction still quotes 5.8m³ and 6.8m³. Our table uses the dimensions table. Check the figure for your van with the dealer."
-  - "VW's brochure introduction says electric versions carry up to 1 tonne, but its weights table gives 1,030kg to 1,158kg; we use the table, whose figures add up. Check the plated figure with the dealer."
+  - "VW's brochure introduction says electric versions carry up to 1 tonne, but its weights table gives 1,030kg to 1,158kg; we use the weights table, leaving out its long-wheelbase Commerce Pro S row, whose figures don't add up. Check the plated figure with the dealer."
   - "Towing is also limited by the gross train weight, so a fully loaded van can't tow the full braked trailer weight."
 versions:
   - name: "SWB, 136PS"
@@ -330,7 +330,7 @@ options:
         price: "£160"
         note: "Commerce Plus. Standard on Commerce Pro and Pro S"
         quote: "Connectivity Package. 5 additional USB-C charging ports (U9D), 12-volt outlet in centre console and 12-volt outlet on rear right D-pillar (7B3), Wireless mobile phone charging (9IN). Z58 PV £160.00 £192.00 £160.00 £192.00 ● ● ● ●"
-      - name: "Lights and Vision package (IQ.Light LED matrix headlights, Dynamic Light Assist, power-folding mirrors, digital rear-view mirror)"
+      - name: "Lights and Vision package (IQ.Light LED matrix headlights and Dynamic Light Assist)"
         price: "£1,210"
         note: "Commerce Plus; £2,220 on Commerce Pro"
         quote: "Lights & Vision package. IQ Light LED Matrix headlamps with coming home and leaving function (8IV), PV - - £1,210.00 £1,452.00 £2,220.00 £2,664.00 - -"
