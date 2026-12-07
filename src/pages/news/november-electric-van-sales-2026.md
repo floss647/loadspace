@@ -1,9 +1,9 @@
 ---
 layout: ../../layouts/NewsPost.astro
-title: "Electric van sales rise in November, still half the target"
+title: "Electric van sales still less than half the target"
 date: 2026-12-07T09:00:00Z
 tag: Sales
-summary: "3,622 electric vans were registered in November, up 24.5%, according to SMMT. That's 12.4% of the market, barely up on 12.3% a year earlier. So far this year the share is 11.1%, less than half the 24% target, with a 34% target due from January."
+summary: "3,622 electric vans were registered in November, up 24.5%, according to SMMT, but most of the growth came from heavier vans. Electric vans up to 3.5 tonnes fell from 11.8% to 10.6% of all registrations. So far this year the share is 11.1%, less than half the 24% target, with a 34% target due from January under the current rules."
 stat: "12.4%"
 statLabel: "of the new van market in November was electric. So far this year it's 11.1%, against a 24% target."
 photo: ford-transit
@@ -97,8 +97,6 @@ facts:
   - claim: "Every month, more operators choose to go electric – but market share is still less than half the level required by the mandate, despite significant manufacturer investment and both industry and government support."
     source: https://www.smmt.co.uk/van-market-recovery-continues-but-electric-uptake-still-only-half-of-target/
     quote: "Every month, more operators choose to go electric – but market share is still less than half the level required by the mandate, despite significant manufacturer investment and both industry and government support."
-  - claim: "because the rest of the market grew almost as fast"
-    calc: "SMMT fuel-type table: electric up 24.5% (3,622 vs 2,910); total registrations up 23.1% (29,163 vs 23,681). With the total growing almost as fast, the share moved only from 12.3% to 12.4%."
   - claim: "The government hasn't yet announced the outcome of its review of the mandate."
     source: https://www.gov.uk/government/consultations/zero-emission-vehicle-mandate-review
     quote: "We are analysing your feedback"
@@ -137,7 +135,7 @@ facts:
     source: https://www.smmt.co.uk/van-market-recovery-continues-but-electric-uptake-still-only-half-of-target/
     quote: "3 MERCEDES SPRINTER 1,964"
   # Heavier electric vans
-  - claim: "These rose from 111 to 521"
+  - claim: "These rose from 111 to 521, which accounts for most of the electric growth"
     source: https://www.smmt.co.uk/van-market-recovery-continues-but-electric-uptake-still-only-half-of-target/
     quote: "BEV Rigids > 3.5 -4.25 t 521 111 369.4%"
   - claim: "which count towards makers' targets"
@@ -146,20 +144,35 @@ facts:
   - claim: "3.5 to 4.25 tonnes"
     source: https://www.smmt.co.uk/van-market-recovery-continues-but-electric-uptake-still-only-half-of-target/
     quote: "BEVs weighing >3.5-4.25t contribute towards each manufacturer's target"
-  - claim: "Electric vans up to 3.5 tonnes grew by 10.8% to 3,101"
+  - claim: "electric vans up to 3.5 tonnes grew by only 10.8% to 3,101"
     source: https://www.smmt.co.uk/van-market-recovery-continues-but-electric-uptake-still-only-half-of-target/
     quote: "BEV < 3.5t 3,101 2,799 10.8%"
   - claim: "34,350 electric vans have been registered, up 26.5%"
     source: https://www.smmt.co.uk/van-market-recovery-continues-but-electric-uptake-still-only-half-of-target/
     quote: "All LCV BEVS 34,350 27,160 26.5% 11.1% 9.4%"
+  - claim: "which accounts for most of the electric growth"
+    calc: "SMMT fuel-type table: all electric vans up from 2,910 to 3,622 (+712). Heavier electric vans of 3.5 to 4.25t up from 111 to 521 (+410), so 410 of the extra 712 (58%)."
+  - claim: "about half as fast as the van market"
+    calc: "SMMT: electric vans up to 3.5t up 10.8% (fact above) against the van market's 21.5% (fact above); 10.8 / 21.5 = 0.50"
+  - claim: "their share of SMMT's total fell from 11.8% to 10.6%"
+    source: https://www.smmt.co.uk/van-market-recovery-continues-but-electric-uptake-still-only-half-of-target/
+    quote: "BEV < 3.5t 3,101 2,799 10.8% 10.6% 11.8%"
+  - claim: "fell from 11.8% to 10.6% of all registrations"
+    calc: "SMMT fuel-type table: BEV < 3.5t share of total registrations (including heavier electric vans) 10.6% in November 2026 against 11.8% a year earlier: 3,101 / 29,163 = 10.6%; 2,799 / 23,681 = 11.8%"
+  - claim: "10.6%"
+    source: https://www.smmt.co.uk/van-market-recovery-continues-but-electric-uptake-still-only-half-of-target/
+    quote: "BEV < 3.5t 3,101 2,799 10.8% 10.6% 11.8%"
+  - claim: "under the current rules"
+    source: https://www.gov.uk/government/consultations/zero-emission-vehicle-mandate-review
+    quote: "We are analysing your feedback"
   # Why behind
   - claim: "more than 40 electric van models"
     source: https://www.smmt.co.uk/van-market-recovery-continues-but-electric-uptake-still-only-half-of-target/
     quote: "supported by a choice of more than 40 zero-emission models as manufacturers continue to invest ahead of demand"
-  - claim: "strong manufacturer incentivisation"
+  - claim: "makers are offering strong incentives"
     source: https://www.smmt.co.uk/van-market-recovery-continues-but-electric-uptake-still-only-half-of-target/
     quote: "Despite this choice, which is backed by strong manufacturer incentivisation"
-  - claim: "a more realistic regulatory trajectory, faster rollout of affordable public charging and shorter waits for depot grid connections"
+  - claim: "gentler targets, more affordable public charging built faster, and quicker grid connections for depots"
     source: https://www.smmt.co.uk/van-market-recovery-continues-but-electric-uptake-still-only-half-of-target/
     quote: "a more realistic regulatory trajectory, faster rollout of affordable public charging and shorter waits for depot grid connections are essential"
   # Grant (GOV.UK)
@@ -185,9 +198,9 @@ facts:
 
 SMMT's figures, published on 4 December, show **28,642 new vans, pickups and 4x4s** were registered in November, up **21.5%** on last November. It's the eighth month of growth in a row, and the market is up 6.2% so far this year at 305,527.
 
-Electric vans grew too: **3,622 registrations, up 24.5%** from 2,910 a year earlier. But their share of the market was **12.4%**, barely up on 12.3% a year earlier, because the rest of the market grew almost as fast. The share is 3,622 out of 29,163 registrations, according to SMMT, whose total counts the heavier electric vans too (see below).
+Electric vans grew too: **3,622 registrations, up 24.5%** from 2,910 a year earlier. Their share of the market was **12.4%**, barely up on 12.3% a year earlier. The share is 3,622 out of 29,163 registrations, according to SMMT, whose total counts the heavier electric vans too (see below).
 
-So far this year the electric share is **11.1%**, up from 11.0% after October. That's less than half the 24% target the Zero Emission Vehicle Mandate sets for 2026, with a 34% target due from January.
+So far this year the electric share is **11.1%**, up from 11.0% after October. That's less than half the 24% target the Zero Emission Vehicle Mandate sets for 2026, with a 34% target due from January under the current rules.
 
 SMMT's chief executive, Mike Hawes, said: "Every month, more operators choose to go electric – but market share is still less than half the level required by the mandate, despite significant manufacturer investment and both industry and government support."
 
@@ -202,13 +215,13 @@ All figures are from SMMT.
 - **4x4s:** 1,013, up 43.7%.
 - **Best sellers:** the Ford Transit Custom (5,165), Ford Transit (2,355) and Mercedes-Benz Sprinter (1,964). These counts cover all fuel types, not just electric.
 
-SMMT's electric total includes heavier electric vans of 3.5 to 4.25 tonnes, which count towards makers' targets. These rose from 111 to 521. Electric vans up to 3.5 tonnes grew by 10.8% to 3,101.
+SMMT's electric total includes heavier electric vans of 3.5 to 4.25 tonnes, which count towards makers' targets. These rose from 111 to 521, which accounts for most of the electric growth. Without them, electric vans up to 3.5 tonnes grew by only 10.8% to 3,101, about half as fast as the van market, and their share of SMMT's total fell from 11.8% to 10.6%.
 
 So far this year, 34,350 electric vans have been registered, up 26.5%.
 
 ## Why it's still behind
 
-SMMT says there are more than 40 electric van models on sale, backed by strong manufacturer incentivisation, yet the share has barely moved. It wants a more realistic regulatory trajectory, faster rollout of affordable public charging and shorter waits for depot grid connections. The government hasn't yet announced the outcome of its review of the mandate. Read more: [van target review](/news/zev-mandate-van-consultation-closes/).
+SMMT says makers are offering strong incentives on more than 40 electric van models, yet the share has barely moved. It wants gentler targets, more affordable public charging built faster, and quicker grid connections for depots. The government hasn't yet announced the outcome of its review of the mandate. Read more: [van target review](/news/zev-mandate-van-consultation-closes/).
 
 ## What it means for you
 
