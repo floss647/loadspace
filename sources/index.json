@@ -286,5 +286,53 @@
     "received": "2026-11-11",
     "via": "Supplied by the editor, downloaded from Fiat Professional's UK website",
     "sha256": "af19941bb83f64915ddfd7efad9e726df65c2f34882170898e5b0185561a6a1d"
+  },
+  "renault-van-price-guide-2026-11.pdf": {
+    "title": "Renault Van Price eGuide (includes Kangoo E-Tech and Master E-Tech)",
+    "publisher": "renault.co.uk",
+    "effective": "valid from 3 November 2026",
+    "received": "2026-12-07",
+    "via": "Downloaded from the maker's UK website by our fact-checker (honest user agent)",
+    "sha256": "6ec2f9072a7dcb945457241da4d7c048a0a00230aafb0c42cd28fa0ceb2d54fe"
+  },
+  "toyota-uk-price-list-all-models-2026-12.pdf": {
+    "title": "Toyota UK media site price list, all models (includes Proace City Electric, Proace Max Electric, Hilux Electric)",
+    "publisher": "media.toyota.co.uk",
+    "effective": "1 December 2026",
+    "received": "2026-12-07",
+    "via": "Downloaded from the maker's UK website by our fact-checker (honest user agent)",
+    "sha256": "9296dc8c202219b61d20292d2fafb427db3765c9321b4d2df434f092b617e0cc"
+  },
+  "ford-transit-price-list-2026-11.pdf": {
+    "title": "Ford Transit 27MY UK price list, revised (includes E-Transit)",
+    "publisher": "ford.co.uk",
+    "effective": "28 August 2026, revised November 2026 (cover: \"Updated: 2nd November 2026\"; page footers: \"Effective: 6th November 2026\")",
+    "received": "2026-12-07",
+    "via": "Downloaded from the maker's UK website by our fact-checker (honest user agent)",
+    "sha256": "2e070d6e89961a72c8d04c38a9830e6a60378877d96aa6848b1f49b2487c5cd8"
+  },
+  "renault-kangoo-van-brochure-2026-10.pdf": {
+    "title": "Renault Kangoo Van eBrochure",
+    "publisher": "renault.co.uk",
+    "effective": "26 October 2026 (model year 27)",
+    "received": "2026-12-07",
+    "via": "Downloaded from the maker's UK website by our fact-checker (honest user agent)",
+    "sha256": "3bebdc60230bfaba5388c4de7a194ff8987841f200633ff0c9a4200811594a5f"
+  },
+  "vw-transporter-price-guide-2026-11.pdf": {
+    "title": "Volkswagen Transporter price guide (includes e-Transporter)",
+    "publisher": "volkswagen-vans.co.uk",
+    "effective": "issue 3 November 2026, pricing valid from 3 November 2026",
+    "received": "2026-12-07",
+    "via": "Downloaded from the maker's UK website by our fact-checker (honest user agent)",
+    "sha256": "282ab6393c87dc4c0f77a6c942a0030f5bbb803574c751d64be649e3de6d8165"
+  },
+  "vw-transporter-brochure-2026-10.pdf": {
+    "title": "Volkswagen Transporter panel van and Kombi brochure (includes e-Transporter and its price list)",
+    "publisher": "volkswagen-vans.co.uk",
+    "effective": "data correct at 1 October 2026; price pages issue 3 November 2026",
+    "received": "2026-12-07",
+    "via": "Downloaded from the maker's UK website by our fact-checker (honest user agent)",
+    "sha256": "eae2f332659e15d43cbb6e4c187ac678920f140f50c484fcb64786baddc2e7b6"
   }
 }

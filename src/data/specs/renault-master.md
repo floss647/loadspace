@@ -3,7 +3,7 @@ van: renault-master
 title: "Renault Master E-Tech specs"
 summary: "Load space, payload, range and charging for each Master E-Tech panel van, with standard kit and option prices from Renault UK's own price guide and brochure."
 date: 2026-11-01T09:00:00Z
-sourceLabel: "Renault UK van price guide, 1 September 2026, and Master brochure, 1 July 2026"
+sourceLabel: "Renault UK van price guide, 3 November 2026, and Master brochure, 1 July 2026"
 tables:
   - title: "Range and top speed"
     head: ["Vehicle class", "Official range", "Top speed"]
@@ -36,6 +36,7 @@ notes:
   - "V2L versions of the MM35, MM40, LM35 and LM40 add a 220V socket in the load area, but have an 11kW on-board AC charger instead of 22kW."
   - "The van charges at up to 130kW on a DC rapid charger. Renault's rapid charging times are measured on a 150kW public charger."
   - "Renault's price guide also lists an electric parking brake and one-touch electric front windows as standard on the Master E-Tech."
+  - "Option prices here are from the price guide's main Master options table. The guide also lists model-year-27 Master E-Tech panel vans, from £43,250 before VAT for the MM35, and has a separate options table for model-year-27 vans, which differs in places: for example, it doesn't offer pneumatic suspension on the E-Tech."
 versions:
   - name: "L2H2 (MM35 and MM40)"
     figures:
@@ -62,7 +63,7 @@ shared:
   battery: "87kWh"
   rapid: "Up to 130kW"
   ac: "22kW (11kW on V2L versions)"
-archive: sources/renault-van-price-guide-2026-09.pdf
+archive: sources/renault-van-price-guide-2026-11.pdf
 equipment:
   - trim: "Advance E-Tech"
     archive: sources/renault-master-van-brochure-2026-06.pdf
@@ -283,11 +284,33 @@ options:
         quote: "Metallic paint (please note Agave Blue and Energy red are priced as metallic) o o o £750.00"
 factCheck:
   by: "independent fact-checker"
-  date: 2026-11-01
+  date: 2026-12-07
 facts:
-  - claim: "1 September 2026"
-    archive: sources/renault-van-price-guide-2026-09.pdf
-    quote: "prices valid from 1 September 2026"
+  - claim: "3 November 2026"
+    archive: sources/renault-van-price-guide-2026-11.pdf
+    quote: "prices valid from 3 November 2026"
+  - claim: "model-year-27 Master E-Tech panel vans"
+    calc: "Price guide valid from 3 November 2026, Master E-Tech section, heading 'Panel vans MY27': MY27 = model year 27"
+  - claim: "Master E-Tech panel vans"
+    archive: sources/renault-van-price-guide-2026-11.pdf
+    quote: "Panel vans MY27"
+  - claim: "from £43,250 before VAT for the MM35"
+    archive: sources/renault-van-price-guide-2026-11.pdf
+    quote: "MM35 Panel Van E-Tech Advance MY27 0 Electric 0.0 £43,250 £8,650 £51,900 £5,000 £360 £48,015"
+  - claim: "before VAT"
+    archive: sources/renault-van-price-guide-2026-11.pdf
+    quote: "basic price VAT 20% total retail emission van"
+  - claim: "a separate options table for model-year-27 vans"
+    calc: "Price guide valid from 3 November 2026: heading 'OPTIONS PRICING MY27' for the Master. MY27 = model year 27"
+  - claim: "a separate options table for model-year"
+    archive: sources/renault-van-price-guide-2026-11.pdf
+    quote: "OPTIONS PRICING MY27"
+  - claim: "it doesn't offer pneumatic suspension on the E-Tech"
+    archive: sources/renault-van-price-guide-2026-11.pdf
+    quote: "Pneumatic Suspension(1) o - - o £2,000.00 £400.00 £2,400.00"
+  - claim: "it doesn't offer pneumatic suspension on the E-Tech"
+    archive: sources/renault-van-price-guide-2026-11.pdf
+    quote: "panel diesel crew E-Tech panel panel retail"
   - claim: "1 July 2026"
     archive: sources/renault-master-van-brochure-2026-06.pdf
     quote: "1 July 2026"

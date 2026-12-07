@@ -10,12 +10,12 @@ specs:
   charging: "80kW"
   payload: "713 kg (including driver)"
   batteryWarranty: "8 years or 100,000 miles"
-verdict: "The Townstar EV is the same small electric van as the Renault Kangoo E-Tech underneath, and Nissan's five-year, 100,000-mile van warranty makes it the twin we'd look at first. It has a reputation for being quiet and easy to drive, it can tow 1,500kg and the long L2 van takes a Euro pallet through its side doors. Against that, the official range is under 200 miles, rapid charging stops at 80kW and the cameras have been criticised. Pick the L2 for payload, check the plated figure, and get a quote from your nearest Nissan van dealer alongside Renault and Mercedes."
+verdict: "The Townstar EV shares its underpinnings with the Renault Kangoo E-Tech, and Nissan's five-year, 100,000-mile van warranty makes it the twin we'd look at first. It has a reputation for being quiet and easy to drive, it can tow 1,500kg and the long L2 van takes a Euro pallet through its side doors. Against that, the official range is under 200 miles, rapid charging stops at 80kW and the cameras have been criticised. Pick the L2 for payload, check the plated figure, and get a quote from your nearest Nissan van dealer alongside Renault and Mercedes."
 good: ["Five-year, 100,000-mile van warranty", "Tows up to 1,500kg", "L2 side doors wide enough for a Euro pallet"]
 bad: ["Official range under 200 miles", "Rapid charging stops at 80kW", "Camera systems criticised for poor picture quality"]
 factCheck:
   by: "independent fact-checker"
-  date: 2026-11-26
+  date: 2026-12-07
 sources:
   - https://www.nissan.co.uk/content/dam/Nissan/gb/brochures/Nissan_LCV_Customer_Price_List.pdf
   - https://www.nissan.co.uk/vehicles/new-vehicles/townstar.html
@@ -121,12 +121,18 @@ facts:
   - claim: "shares its underpinnings with the Renault Kangoo and Mercedes Citan"
     source: https://www.parkers.co.uk/vans-pickups/nissan/townstar/2023-townstar-ev-review/
     quote: "the Townstar is a collaborative effort that shares its underpinnings with the latest Renault Kangoo and Mercedes Citan"
-  - claim: "a 45kWh battery and front-mounted motor"
+  - claim: "Renault's current UK Kangoo brochure is for an updated 52kWh van"
+    archive: sources/renault-kangoo-van-brochure-2026-10.pdf
+    quote: "52 kWh lithium-ion battery with cooling system"
+  - claim: "The Townstar has a 45kWh battery and front-mounted motor"
     source: https://www.parkers.co.uk/vans-pickups/nissan/townstar/2023-townstar-ev-review/
     quote: "Like the Renault Kangoo E-Tech and Mercedes e-Citan, the Nissan Townstar EV features a 45kWh battery pack and an electric motor mounted on the front axle"
-  - claim: "the Nissan's cabin and touchscreen are nearly identical to the Renault's"
-    source: https://www.autoexpress.co.uk/nissan/townstar
-    quote: "the Nissan features the same infotainment system as the Renault, plus their cabins are nearly identical"
+  - claim: "touchscreen"
+    archive: sources/nissan-townstar-brochure-2026-04.pdf
+    quote: "8” Colour Touchscreen Audio System"
+  - claim: "beyond the battery, motor, charging speed and touchscreen"
+    archive: sources/renault-kangoo-van-brochure-2026-10.pdf
+    quote: "10\" openR link multimedia system"
   - claim: "It replaces the e-NV200"
     source: https://www.parkers.co.uk/vans-pickups/nissan/townstar/2023-townstar-ev-review/
     quote: "It's the replacement for Nissan's popular e-NV200 panel van"
@@ -275,7 +281,7 @@ facts:
     quote: "The maximum discount available for some small vans is £2,500"
 ---
 
-The Townstar EV is Nissan's version of Renault's Kangoo E-Tech. It shares its underpinnings with the Renault Kangoo and Mercedes Citan, including a 45kWh battery and front-mounted motor, and the Nissan's cabin and touchscreen are nearly identical to the Renault's. It replaces the e-NV200, Nissan's earlier small electric van. So what you're really choosing here is the badge, and with it the warranty, the price and the dealer.
+The Townstar EV is Nissan's version of Renault's Kangoo E-Tech. It shares its underpinnings with the Renault Kangoo and Mercedes Citan. The Townstar has a 45kWh battery and front-mounted motor, while Renault's current UK Kangoo brochure is for an updated 52kWh van. It replaces the e-NV200, Nissan's earlier small electric van. So beyond the battery, motor, charging speed and touchscreen, what you're choosing here is the badge, and with it the warranty, the price and the dealer.
 
 ### Who it's for
 

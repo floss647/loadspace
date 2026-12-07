@@ -69,7 +69,7 @@ QUERIES = {
   'fuso-ecanter': ['Fuso eCanter'],
   'iveco-edaily-up-to-7-2t': ['Iveco eDaily chassis', 'Iveco eDaily truck'],
   'magtec-mev75': ['Magtec MEV75', 'Magtec electric truck'],
-  'yutong-t75e': ['Yutong T75e', 'Yutong electric truck'],
+  'yutong-te7': ['Yutong TE7', 'Yutong electric truck'],
   'daf-xb-electric': ['DAF XB Electric', 'DAF XB'],
   'man-etgl': ['MAN eTGL', 'MAN eTGM'],
   'volvo-fl-electric': ['Volvo FL Electric'],

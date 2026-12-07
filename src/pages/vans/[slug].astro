@@ -140,8 +140,8 @@ const note = van.electricNote.replace(/^Electric only\.\s*/, '').replace(/^Sold 
 
       {evTwins.length > 0 && (
         <>
-          <h2>Same van, other badges</h2>
-          <p>{twinInfo.note} So you can shop the {van.name} against its twins on price, warranty, dealer network and lease offers, rather than on the {kind} itself.</p>
+          <h2>{twinInfo.differs ? 'Related vans, other badges' : 'Same van, other badges'}</h2>
+          <p>{twinInfo.note}{!twinInfo.differs && ` So you can shop the ${van.name} against its twins on price, warranty, dealer network and lease offers, rather than on the ${kind} itself.`}</p>
           <div class="twin-chips">
             {evTwins.map((t) => <a href={`/vans/${t.slug}/`}>{t.name} →</a>)}
           </div>

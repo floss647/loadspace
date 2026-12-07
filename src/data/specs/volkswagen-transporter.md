@@ -2,26 +2,26 @@
 van: volkswagen-transporter
 title: "Volkswagen e-Transporter specs"
 summary: "Load space, payload, range, towing and charging for each e-Transporter panel van, with standard kit and options, from Volkswagen UK's own brochure and price list."
-date: 2026-11-01T09:00:00Z
-sourceLabel: "Volkswagen UK Transporter brochure, 20 July 2026, including its price list (prices valid from January 2026)"
+date: 2026-12-07T09:00:00Z
+sourceLabel: "Volkswagen UK Transporter brochure (data correct at 1 October 2026), including its price list issued 3 November 2026 (prices valid from 3 November 2026)"
 tables:
   - title: "Range, payload and weight"
     head: ["Version", "Trims", "Official range", "Payload", "Gross weight", "Top speed"]
     rows:
-      - ["SWB, 136PS", "Commerce Plus, Commerce Pro", "224.9 to 225.6 miles", "1,071 to 1,076kg", "3,225kg", "70mph"]
-      - ["SWB, 218PS", "Commerce Pro, Commerce Pro S", "213.1 to 213.8 miles", "1,026 to 1,071kg", "3,225kg", "93mph"]
-      - ["SWB, 286PS", "Commerce Pro S", "213.1 miles", "1,026kg", "3,225kg", "93mph"]
-      - ["LWB, 136PS", "Commerce Plus, Commerce Pro", "221.8 to 223.1 miles", "1,151 to 1,156kg", "3,350kg", "70mph"]
-      - ["LWB, 218PS", "Commerce Pro", "210.6 miles", "1,151kg", "3,350kg", "93mph"]
-      - ["LWB, 218PS or 286PS", "Commerce Pro S", "210.0 miles", "Not confirmed (see notes)", "Not confirmed (see notes)", "93mph"]
+      - ["SWB, 136PS", "Commerce Plus, Commerce Pro", "231.8 to 232.4 miles", "1,076 to 1,081kg", "3,225kg", "70mph"]
+      - ["SWB, 218PS", "Commerce Pro, Commerce Pro S", "220.6 miles", "1,030 to 1,076kg", "3,225kg", "93mph"]
+      - ["SWB, 286PS", "Commerce Pro S", "220.6 miles", "1,030kg", "3,225kg", "93mph"]
+      - ["LWB, 136PS", "Commerce Plus, Commerce Pro", "228.7 to 229.3 miles", "1,153 to 1,158kg", "3,350kg", "70mph"]
+      - ["LWB, 218PS", "Commerce Pro", "217.5 miles", "1,153kg", "3,350kg", "93mph"]
+      - ["LWB, 218PS or 286PS", "Commerce Pro S", "217.5 miles", "Not confirmed (see notes)", "Not confirmed (see notes)", "93mph"]
   - title: "Load space"
     head: ["", "SWB", "LWB"]
     rows:
-      - ["Load length", "2,602mm", "3,002mm"]
+      - ["Load length", "2,602mm", "3,022mm"]
       - ["Floor length through the load-through bulkhead", "3,050mm", "3,450mm"]
       - ["Width between wheel arches", "1,392mm", "1,392mm"]
       - ["Maximum load width", "1,777mm", "1,777mm"]
-      - ["Load volume", "5.8m³", "6.8m³"]
+      - ["Load volume", "5.9m³", "6.6m³"]
       - ["Sliding side door opening, width x height", "1,030mm x 1,301mm", "1,030mm x 1,301mm"]
       - ["Rear door opening height", "1,316mm", "1,316mm"]
       - ["Roof load limit", "170kg", "170kg"]
@@ -31,25 +31,26 @@ tables:
     rows:
       - ["Battery", "70kWh"]
       - ["Rapid charging (DC)", "Up to 125kW"]
-      - ["Rapid charge, 10 to 80%", "29 minutes"]
+      - ["Rapid charge, 10 to 80%", "34 minutes"]
       - ["Home and depot charging (AC)", "Up to 11kW, 0 to 100% in 7.1 hours"]
       - ["7.4kW wallbox, 0 to 100%", "10.5 hours"]
       - ["Battery warranty", "8 years or 100,000 miles (at least 70% capacity)"]
       - ["Towing (braked)", "2,300kg"]
       - ["Gross train weight", "5,350kg"]
 notes:
-  - "Some Commerce Pro S vans are Model Year 2025 stock with a 65kWh battery. VW's brochure only gives figures for the 70kWh battery."
   - "VW's kerb weights don't include a driver, so the driver's weight comes out of the payload. Options and accessories also reduce payload."
-  - "VW's weights for the long-wheelbase Commerce Pro S don't add up: it lists a 3,225kg gross weight and a 2,245kg kerb weight, which leaves 980kg, but gives the payload as 1,105kg. We've left its payload and gross weight out until VW confirms them, so check both with the dealer."
+  - "VW's weights for the long-wheelbase Commerce Pro S don't add up: it lists a 3,225kg gross weight and a 2,242kg kerb weight, which leaves 983kg, but gives the payload as 1,108kg. We've left its payload and gross weight out until VW confirms them, so check both with the dealer."
   - "VW's weights table calls the entry-level electric van 'Commerce' and gives the long-wheelbase Commerce Pro a T32 code. The price list sells the entry-level electric van as Commerce Plus and codes long-wheelbase vans T34, so we've matched the weights by trim and wheelbase."
+  - "VW's current brochure is inconsistent on load space: its dimensions table gives 5.9m³ (short wheelbase) and 6.6m³ (long wheelbase) and a 3,022mm long-wheelbase load length, but its introduction still quotes 5.8m³ and 6.8m³. Our table uses the dimensions table. Check the figure for your van with the dealer."
+  - "VW's brochure introduction says electric versions carry up to 1 tonne, but its weights table gives 1,030kg to 1,158kg; we use the weights table, leaving out its long-wheelbase Commerce Pro S row, whose figures don't add up. Check the plated figure with the dealer."
   - "Towing is also limited by the gross train weight, so a fully loaded van can't tow the full braked trailer weight."
 versions:
   - name: "SWB, 136PS"
     figures:
-      range: "224.9 to 225.6 miles"
+      range: "231.8 to 232.4 miles"
       battery: "70kWh"
-      payload: "1,071 to 1,076kg"
-      volume: "5.8m³"
+      payload: "1,076 to 1,081kg"
+      volume: "5.9m³"
       loadLength: "2,602mm"
       loadWidth: "1,392mm"
       gross: "3,225kg"
@@ -57,10 +58,10 @@ versions:
       topSpeed: "70mph"
   - name: "SWB, 218PS or 286PS"
     figures:
-      range: "213.1 to 213.8 miles"
+      range: "220.6 miles"
       battery: "70kWh"
-      payload: "1,026 to 1,071kg"
-      volume: "5.8m³"
+      payload: "1,030 to 1,076kg"
+      volume: "5.9m³"
       loadLength: "2,602mm"
       loadWidth: "1,392mm"
       gross: "3,225kg"
@@ -68,43 +69,43 @@ versions:
       topSpeed: "93mph"
   - name: "LWB, 136PS"
     figures:
-      range: "221.8 to 223.1 miles"
+      range: "228.7 to 229.3 miles"
       battery: "70kWh"
-      payload: "1,151 to 1,156kg"
-      volume: "6.8m³"
-      loadLength: "3,002mm"
+      payload: "1,153 to 1,158kg"
+      volume: "6.6m³"
+      loadLength: "3,022mm"
       loadWidth: "1,392mm"
       gross: "3,350kg"
       towing: "2,300kg"
       topSpeed: "70mph"
   - name: "LWB, 218PS, Commerce Pro"
     figures:
-      range: "210.6 miles"
+      range: "217.5 miles"
       battery: "70kWh"
-      payload: "1,151kg"
-      volume: "6.8m³"
-      loadLength: "3,002mm"
+      payload: "1,153kg"
+      volume: "6.6m³"
+      loadLength: "3,022mm"
       loadWidth: "1,392mm"
       gross: "3,350kg"
       towing: "2,300kg"
       topSpeed: "93mph"
   - name: "LWB, Commerce Pro S (218PS or 286PS)"
     figures:
-      range: "210.0 miles"
+      range: "217.5 miles"
       battery: "70kWh"
-      volume: "6.8m³"
-      loadLength: "3,002mm"
+      volume: "6.6m³"
+      loadLength: "3,022mm"
       loadWidth: "1,392mm"
       towing: "2,300kg"
       topSpeed: "93mph"
 shared:
   battery: "70kWh"
   rapid: "Up to 125kW"
-  rapidTime: "29 minutes, 10 to 80%"
+  rapidTime: "34 minutes, 10 to 80%"
   ac: "Up to 11kW, 0 to 100% in 7.1 hours"
   warranty: "8 years or 100,000 miles (at least 70% capacity)"
   train: "5,350kg"
-archive: sources/vw-transporter-brochure-2026-07.pdf
+archive: sources/vw-transporter-brochure-2026-10.pdf
 equipment:
   - trim: "Commerce Plus"
     groups:
@@ -113,7 +114,7 @@ equipment:
           - text: "Front collision warning with braking"
             quote: "Front collision warning with braking"
           - text: "Front Assist with pedestrian and cyclist monitoring, swerve support and turning braking (Parking package Plus)"
-            quote: "and oncoming vehicle braking when turning (8J1). P12 PV £585.00 £702.00 ● ● - - - -"
+            quote: "and oncoming vehicle braking when turning (8J1). P12 PV £590.00 £708.00 ● ● - - - -"
           - text: "Lane Assist"
             quote: "Lane Assist"
           - text: "Front and rear parking sensors"
@@ -132,8 +133,6 @@ equipment:
             quote: "Electromechanical brake booster"
           - text: "Front and curtain airbags for driver and front passenger, with passenger airbag deactivation"
             quote: "Front and curtain airbags for driver and front passenger -"
-          - text: "Driver's seat belt pretensioner"
-            quote: "Seat belt pretensioner for the driver seat"
           - text: "eCall emergency call system"
             quote: "eCall* Emergency call system"
           - text: "Alarm with interior monitoring, back-up horn and tow-away protection"
@@ -155,7 +154,7 @@ equipment:
           - text: "Heat pump"
             quote: "Heat pump"
           - text: "Electric auxiliary heater"
-            quote: "Electric auxiliary heater (for eHybrid and electric models)"
+            quote: "Electric auxiliary heater (for BEV and PHEV)"
           - text: "Leatherette multifunction steering wheel"
             quote: "Leatherette-wrapped multi-function steering wheel"
           - text: "Gear selector on the steering wheel"
@@ -251,7 +250,7 @@ equipment:
           - text: "Front and rear cameras plus two side cameras (replaces rear view camera)"
             quote: "Front and rear view camera system and two side cameras"
           - text: "Keyless Access with SAFELOCK (replaces Keyless Start)"
-            quote: "Keyless Access, with SAFELOCK. 4F3 PV/K £260.00 £312.00 £200.00 £240.00 ● ● ● ●"
+            quote: "Keyless Access, with SAFELOCK. 4F3 PV/K £265.00 £318.00 £200.00 £240.00 ● ● ● ●"
       - name: "Cab and comfort"
         items:
           - text: "Heated leatherette multifunction steering wheel (replaces the unheated wheel)"
@@ -291,7 +290,7 @@ equipment:
           - text: "Illuminated black scuff plates in the cab"
             quote: "Black illuminated plastic scuff plates in cab"
           - text: "Unheated leatherette steering wheel (replaces the heated wheel, which is an option on Pro S)"
-            quote: "Heated leatherette-wrapped multi-function steering wheel. Electric models only. PV - - £235.00 £282.00 ● ● £235.00 £282.00"
+            quote: "Heated leatherette-wrapped multi-function steering wheel. Electric models only. PV - - £240.00 £288.00 ● ● £240.00 £288.00"
       - name: "Load area"
         items:
           - text: "Tailgate (replaces rear wing doors)"
@@ -322,53 +321,49 @@ options:
   - category: "Paint"
     items:
       - name: "Metallic paint (Graphite Dust, Light Grey, Warm Green, Mid Blue, Midnight Black)"
-        price: "£660"
+        price: "£670"
         note: "Light Grey not available on Commerce Pro S"
-        quote: "Metallic. Graphite Dust (8B8B), Light Grey (H9H9)*, Warm Green (M7M7), Mid Blue (T5T5), Midnight Black (6P6P). As shown PV/K £660.00 £792.00"
+        quote: "Metallic. Graphite Dust (8B8B), Light Grey (H9H9)*, Warm Green (M7M7), Mid Blue (T5T5), Midnight Black (6P6P). As shown PV/K £670.00 £804.00"
   - category: "Packs"
     items:
       - name: "Connectivity package (5 extra USB-C ports, two 12V sockets, wireless phone charging)"
         price: "£160"
         note: "Commerce Plus. Standard on Commerce Pro and Pro S"
         quote: "Connectivity Package. 5 additional USB-C charging ports (U9D), 12-volt outlet in centre console and 12-volt outlet on rear right D-pillar (7B3), Wireless mobile phone charging (9IN). Z58 PV £160.00 £192.00 £160.00 £192.00 ● ● ● ●"
-      - name: "Lights and Vision package (IQ.Light LED matrix headlights, Dynamic Light Assist, power-folding mirrors, digital rear-view mirror)"
-        price: "£1,200"
-        note: "Commerce Plus; £2,200 on Commerce Pro"
-        quote: "Lights & Vision package. IQ Light LED Matrix headlamps with coming home and leaving function (8IV), Advanced high-beam control Dynamic Light Assist (8G3), Exterior mirrors, PV - - £1,200.00 £1,440.00 £2,200.00 £2,640.00"
-      - name: "Offroad package (steel underbody cladding)"
-        price: "£245"
-        note: "Commerce Plus and Commerce Pro"
-        quote: "Offroad Package. Steel underbody cladding for engine and transmission (5U2), Mud flaps in front and rear (6N2) (on Commerce). Z63 PV £385.00 £462.00 £245.00 £294.00 £245.00"
+      - name: "Lights and Vision package (IQ.Light LED matrix headlights and Dynamic Light Assist)"
+        price: "£1,210"
+        note: "Commerce Plus; £2,220 on Commerce Pro"
+        quote: "Lights & Vision package. IQ Light LED Matrix headlamps with coming home and leaving function (8IV), PV - - £1,210.00 £1,452.00 £2,220.00 £2,664.00 - -"
       - name: "Cargo space package (wooden floor with 3 airline rails, side trim panels, 6 tie-downs)"
-        price: "£745"
-        note: "Commerce Plus; £680 on Commerce Pro"
-        quote: "Cargo space package. 5BD Wooden floor covering (2 parts) with 3 airline rails (transverse) (5BD), Plastic side trim panel in load compartment, medium height (5DV), 6x tie-downs for securing goods in the load compartment (6B3), 12-volt outlet in centre console and 12-volt outlet on rear right D-pillar (7B3) (on Commerce and Commerce Plus), 3 super-bright LED lights in rear of cargo compartment (9E3) (on Commerce and Commerce Plus). Z64 PV £745.00 £894.00 £745.00 £894.00 £680.00 £816.00"
+        price: "£750"
+        note: "Commerce Plus; £685 on Commerce Pro"
+        quote: "Cargo space package. 5BD Wooden floor covering (2 parts) with 3 airline rails (transverse) (5BD), Plastic side trim panel in load compartment, medium height (5DV), 6x tie-downs for securing goods in the load compartment (6B3), 12-volt outlet in centre console and 12-volt outlet on rear ● Standard - Not available ○ At no extra cost right D-pillar (7B3) (on Commerce and Commerce Plus), 3 super-bright LED lights in rear of cargo Pricing valid from 3rd November 2026. compartment (9E3) (on Commerce and Commerce Plus). Z64 PV £750.00 £900.00 £750.00 £900.00 £685.00 £822.00"
   - category: "Seats and cab"
     items:
       - name: "'Life' interior trim"
         price: "£215"
         note: "Commerce Plus; £185 on Commerce Pro. Standard on Pro S"
-        quote: "Interior trim ‘Life’. Dashboard decór in Palladium Grey/Black Onyx, decorative inserts in ‘Life’ strips, display frame in high-gloss black; illuminated black plastic scuff plates in cab; chrome PV – – £215.00 £258.00 £185.00 £228.00 ● ●"
+        quote: "Interior trim ‘Life’. Dashboard decór in Palladium Grey/Black Onyx, decorative inserts in ‘Life’ strips, display frame in high-gloss black; illuminated black plastic scuff plates in cab; chrome interior PV – – £215.00 £258.00 £185.00 £228.00 ● ●"
       - name: "'Style' interior trim (with key-folding mirrors, metal scuff plates and footwell lighting)"
-        price: "£535"
-        note: "Commerce Pro; £495 on Pro S"
-        quote: "Footwell lighting in cab (QQ3) - at no extra cost. FM4 PV/K – – – – £535.00 £642.00 £495.00 £594.00"
+        price: "£540"
+        note: "Commerce Pro; £500 on Pro S"
+        quote: "in cab (QQ3) - at no extra cost. FM4 PV/K - - - - £540.00 £648.00 £500.00 £600.00"
       - name: "'Life' heated three-seat cab (8-way driver's seat with 4-way power lumbar)"
-        price: "£275"
+        price: "£280"
         note: "Commerce Plus; £85 on Commerce Pro and Pro S. Needs the 'Life' interior trim"
-        quote: "“Life” cab 3-seat package - heated. 8-way manually adjustable heated drivers seat (including 4-way power lumbar support), with armrests for drivers seat. Heated dual passenger bench. Includes load-through bulk head. Interior trim ‘Life’ (FM3) 4Z2 and 7M4 - at additional cost. Z30 PV – – £275.00 £330.00 £85.00 £102.00 £85.00 £102.00"
+        quote: "“Life” cab 3-seat package - heated. 8-way manually adjustable heated drivers seat (including 4-way power lumbar support), with armrests for drivers seat. Heated dual passenger bench. Includes load-through bulk head. Interior trim ‘Life’ (FM3) 4Z2 and 7M4 - at additional cost. Z30 PV – – £280.00 £336.00 £85.00 £102.00 £85.00 £102.00"
       - name: "Heated two-seat cab (two individual heated seats)"
         price: "£190"
         note: "Commerce Plus; no extra cost on Commerce Pro and Pro S"
         quote: "front passenger seat (including 2-way manual lumbar support on both), with armrests. Z26 PV – – £190.00 £228.00 ○ ○ ○ ○"
       - name: "'Style' heated two-seat cab (10-way power driver's seat, 8-way power passenger seat)"
-        price: "£1,150"
+        price: "£1,160"
         note: "Commerce Pro and Pro S. Needs the 'Style' interior trim"
-        quote: "“Style” cab 2-seat package - heated. 10-way power adjustable heated driver seat (including 4-way power lumbar support) and 8-way power adjustable heated front passenger seat (including 2-way power lumbar support), with armrests - all to AGR standards. Interior trim ‘Style’ (FM4) - at additional cost. Exterior mirrors, power-adjustable, heated and power-folding, folding possible via vehicle key (6XP), Illuminated metal scuff plate in cab (7M7), Footwell lighting in cab (QQ3) - at no extra cost. Z29 PV – – – – £1,150.00 £1,380.00 £1,150.00 £1,380.00"
+        quote: "“Style” cab 2-seat package - heated. 10-way power adjustable heated driver seat (including 4-way power lumbar support) and 8-way power adjustable heated front passenger seat (including 2-way power lumbar support), with armrests - all to AGR standards. Interior trim ‘Style’ (FM4) - at additional cost. Exterior mirrors, power-adjustable, heated and power-folding, folding possible via vehicle key (6XP), Illuminated metal scuff plate in cab (7M7), Footwell lighting in cab (QQ3) - at no extra cost. Z29 PV – – – – £1,160.00 £1,392.00 £1,160.00 £1,392.00"
       - name: "Heated leatherette steering wheel"
-        price: "£235"
+        price: "£240"
         note: "Commerce Plus and Pro S. Standard on Commerce Pro"
-        quote: "Heated leatherette-wrapped multi-function steering wheel. Electric models only. PV - - £235.00 £282.00 ● ● £235.00 £282.00"
+        quote: "Heated leatherette-wrapped multi-function steering wheel. Electric models only. PV - - £240.00 £288.00 ● ● £240.00 £288.00"
       - name: "Illuminated, lockable glovebox"
         price: "£25"
         note: "Commerce Plus. Standard on Commerce Pro and Pro S"
@@ -383,10 +378,6 @@ options:
       - name: "Waste bin in passenger door"
         price: "£20"
         quote: "Waste bin in front passenger door. 4Y1 PV/K £20.00 £24.00 £20.00 £24.00 £20.00 £24.00 £20.00 £24.00"
-      - name: "Two-zone automatic air conditioning in the cab, manual air conditioning in the rear"
-        price: "£510"
-        note: "Commerce Plus and Commerce Pro"
-        quote: "Air conditioning system in cab (2-zone automatic control) & rear compartment (manual control). 9AI PV - - £510.00 £612.00 £510.00 £612.00 - -"
       - name: "Large overhead console with 1-DIN slot, for example for a tachograph"
         price: "£60"
         note: "Commerce Plus and Commerce Pro"
@@ -396,10 +387,10 @@ options:
       - name: "Keyless Access with SAFELOCK"
         price: "£200"
         note: "Commerce Plus. Standard on Commerce Pro and Pro S"
-        quote: "Keyless Access, with SAFELOCK. 4F3 PV/K £260.00 £312.00 £200.00 £240.00 ● ● ● ●"
+        quote: "Keyless Access, with SAFELOCK. 4F3 PV/K £265.00 £318.00 £200.00 £240.00 ● ● ● ●"
       - name: "Digital rear-view mirror with dashcam"
-        price: "£1,100"
-        quote: "Breakaway interior rearview mirror with digital display and dashcam function. GL1 PV/K - - £1,100.00 £1,320.00 £1,100.00 £1,320.00 £1,100.00 £1,320.00"
+        price: "£1,110"
+        quote: "Breakaway interior rearview mirror with digital display and dashcam function. GL1 PV/K - - £1,110.00 £1,332.00 £1,110.00 £1,332.00 £1,110.00 £1,332.00"
       - name: "Speed limited to 56mph (90km/h)"
         price: "£30"
         note: "Commerce Plus and Commerce Pro"
@@ -415,7 +406,7 @@ options:
       - name: "Predictive acceleration limiter"
         price: "£50"
         note: "Commerce Plus and Commerce Pro"
-        quote: "activated via infotainment display menu. Not available on eHybrid models. UG6 PV/K £50.00 £60.00 £50.00 £60.00 £50.00 £60.00 - -"
+        quote: "activated via infotainment display menu. Not available on PHEV models. UG6 PV/K £50.00 £60.00 £50.00 £60.00 £50.00 £60.00 - -"
       - name: "Security lock cylinder for the driver's door"
         price: "£225"
         note: "Commerce Plus and Commerce Pro"
@@ -426,12 +417,12 @@ options:
   - category: "Multimedia"
     items:
       - name: "Navigation"
-        price: "£645"
-        quote: "at no extra cost. 7Q1 PV/K - - £645.00 £774.00 £645.00 £774.00 £645.00 £774.00"
+        price: "£650"
+        quote: "at no extra cost. 7Q1 PV/K - - £650.00 £780.00 £650.00 £780.00 £650.00 £780.00"
       - name: "Harman Kardon sound system"
-        price: "£860"
-        note: "Commerce Pro; £500 on Pro S"
-        quote: "part of partition on cab side (5WC) - at additional cost. 9VS PV - - - - £860.00 £1,032.00 £500.00 £600.00"
+        price: "£870"
+        note: "Commerce Pro; £505 on Pro S"
+        quote: "part of partition on cab side (5WC) - at additional cost. 9VS PV - - - - £870.00 £1,044.00 £505.00 £606.00"
       - name: "Wireless phone charging"
         price: "£125"
         note: "Commerce Plus. Standard on Commerce Pro and Pro S"
@@ -448,8 +439,8 @@ options:
         price: "£180"
         quote: "230-V converter with outlet on back of driver seat, 400W. 9Z1 PV/K £180.00 £216.00 £180.00 £216.00 £180.00 £216.00 £180.00 £216.00"
       - name: "230V sockets on the driver's seat and rear pillar, 2.3kW in total"
-        price: "£1,200"
-        quote: "230-V outlet on back of drivers seat, and 2x 230-V outlets on D-pillar with total power output of 2.3kW. Electric & eHybrid models only. 9Z3 PV - - £1,200.00 £1,440.00 £1,200.00 £1,440.00 £1,200.00 £1,440.00"
+        price: "£1,210"
+        quote: "230-V outlet on back of drivers seat, and 2x 230-V outlets on D-pillar with total power output Volkswagen Commercial Vehicles may change RRPs at any time (this of 2.3kW. Electric & PHEV models only. 9Z3 PV - - £1,210.00 £1,452.00 £1,210.00 £1,452.00 £1,210.00 £1,452.00"
   - category: "Charging"
     items:
       - name: "Mode 3 type 2 charging cable, 3-phase 32A, 5m, with storage bag"
@@ -460,15 +451,15 @@ options:
         quote: "Mode 3 charging cable, type 2, 3-phase, 32A, cable length 10m. Electric models only. 70D PV/K - - £70.00 £84.00 £70.00 £84.00 £70.00 £84.00"
       - name: "Mode 3 type 2 charging cable, 3-phase 32A, 10m, with storage bag"
         price: "£90"
-        quote: "Mode 3 charging cable, type 2, 3-phase, 32A, cable length 10m, with storage bag. Electric models only. 71B PV/K - - £90.00 £108.00 £90.00 £108.00 £90.00 £108.00"
+        quote: "Mode 3 charging cable, type 2, 3-phase, 32A, cable length 10m, with storage bag. authorised Van Centre. Electric models only. 71B PV/K - - £90.00 £108.00 £90.00 £108.00 £90.00 £108.00"
   - category: "Lighting"
     items:
       - name: "LED headlights with cornering and bad weather lights"
-        price: "£265"
-        quote: "weather light. 8IY PV/K £265.00 £318.00 £265.00 £318.00 £265.00 £318.00 £265.00 £318.00"
+        price: "£270"
+        quote: "weather light. 8IY PV/K £270.00 £324.00 £270.00 £324.00 £270.00 £324.00 £270.00 £324.00"
       - name: "IQ.Light LED matrix headlights with Dynamic Light Assist"
-        price: "£1,230"
-        quote: "Advanced high-beam control Dynamic Light Assist (8G3) - at no extra cost. 8IV PV/K - - £1,230.00 £1,476.00 £1,230.00 £1,476.00 £1,230.00 £1,476.00"
+        price: "£1,240"
+        quote: "Advanced high-beam control Dynamic Light Assist (8G3) - at no extra cost. 8IV PV/K - - £1,240.00 £1,488.00 £1,240.00 £1,488.00 £1,240.00 £1,488.00"
       - name: "LED rear lights with light signature"
         price: "£90"
         note: "Commerce Plus. Standard on Commerce Pro and Pro S"
@@ -488,68 +479,68 @@ options:
         note: "Commerce Plus. Standard on Commerce Pro and Pro S"
         quote: "Heated and laminated safety glass windshield, with heat-reflecting glass. 4GW PV/K - - £200.00 £240.00 ● ● ● ●"
       - name: "Heated windscreen with sound-insulating glass"
-        price: "£285"
+        price: "£290"
         note: "Commerce Pro only"
-        quote: "Heated and laminated safety glass windshield, with heat- and sound-insulating glass. 4GX PV - - - - £285.00 £342.00 - -"
+        quote: "Heated and laminated safety glass windshield, with heat- and sound-insulating glass. 4GX PV - - - - £290.00 £348.00 - -"
       - name: "Heated rear window with wiper"
-        price: "£285"
-        quote: "viper and washer system (8N1) at no extra cost. 4HF PV £285.00 £342.00 £285.00 £342.00 £285.00 £342.00 £285.00 £342.00"
+        price: "£290"
+        quote: "viper and washer system (8N1) at no extra cost. 4HF PV £290.00 £348.00 £290.00 £348.00 £290.00 £348.00 £290.00 £348.00"
       - name: "Window guard for rear wing doors"
-        price: "£500"
+        price: "£505"
         note: "Commerce Plus and Commerce Pro. Not with the tailgate"
-        quote: "Window guard for rear wing doors. Heated rear window (4HF), Dimming breakaway interior PV £500.00 £600.00 £500.00 £600.00 £500.00 £600.00 - -"
+        quote: "Window guard for rear wing doors. Heated rear window (4HF), Dimming breakaway interior PV £505.00 £606.00 £505.00 £606.00 £505.00 £606.00 - -"
   - category: "Wheels and tyres"
     items:
       - name: "16-inch silver 'Montreal' alloy wheels"
-        price: "£520"
+        price: "£525"
         note: "Commerce Plus. Standard on Commerce Pro"
-        quote: "16” “Montreal” alloy wheels in Silver. 6.5J x 16. Lockable wheel bolts (1PB) - at no extra cost. C0Y PV/K £520.00 £624.00 £520.00 £624.00 ● ● – –"
+        quote: "16” “Montreal” alloy wheels in Silver. 6.5J x 16. Lockable wheel bolts (1PB) - at no extra cost. C0Y PV/K £525.00 £630.00 £525.00 £630.00 ● ● – –"
       - name: "16-inch grey metallic 'Montreal' alloy wheels"
-        price: "£575"
+        price: "£580"
         note: "Commerce Plus; £60 on Commerce Pro"
-        quote: "16” “Montreal” alloy wheels in Grey Metallic. 6.5J x 16. Lockable wheel bolts (1PB) - at no extra cost. C1E PV/K – – £575.00 £690.00 £60.00 £72.00 – –"
+        quote: "16” “Montreal” alloy wheels in Grey Metallic. 6.5J x 16. Lockable wheel bolts (1PB) - at no extra cost. C1E PV/K – – £580.00 £696.00 £60.00 £72.00 – –"
       - name: "17-inch silver 'Le Mans' alloy wheels"
-        price: "£995"
-        note: "Commerce Plus; £480 on Commerce Pro"
-        quote: "17” “Le Mans” alloy wheels in Silver. 6.5J x 17. Tyres 215/60 R17 C 109/107 T (H0S) and Lockable wheel bolts (1PB) - at no extra cost. 40M PV/K – – £995.00 £1,194.00 £480.00 £576.00 – –"
+        price: "£1,005"
+        note: "Commerce Plus; £485 on Commerce Pro"
+        quote: "17” “Le Mans” alloy wheels in Silver. 6.5J x 17. Tyres 215/60 R17 C 109/107 T (H0S) and Lockable wheel bolts (1PB) - at no extra cost. 40M PV/K – – £1,005.00 £1,206.00 £485.00 £582.00 – –"
       - name: "17-inch gloss black 'Le Mans' alloy wheels"
-        price: "£995"
-        note: "Commerce Plus; £480 on Commerce Pro"
-        quote: "17“ “Le Mans“ alloy wheels in Gloss Black. 6.5J x 17. Tyres 215/60 R17 C 109/107 T (H0S) and Lockable wheel bolts (1PB) - at no extra cost. 40P PV/K - - £995.00 £1,194.00 £480.00 £576.00 – –"
+        price: "£1,005"
+        note: "Commerce Plus; £485 on Commerce Pro"
+        quote: "17“ “Le Mans“ alloy wheels in Gloss Black. 6.5J x 17. Tyres 215/60 R17 C 109/107 T (H0S) and Lockable wheel bolts (1PB) - at no extra cost. 40P PV/K - - £1,005.00 £1,206.00 £485.00 £582.00 – –"
       - name: "17-inch grey metallic diamond-turned 'Monte Carlo' alloy wheels"
-        price: "£1,045"
-        note: "Commerce Plus; £535 on Commerce Pro"
-        quote: "17“ “Monte Carlo“ alloy wheels in Grey Metallic, diamond-turned surface. 6.5J x 17. Tyres 215/60 R17 C 109/107 T (H0S) - at no extra cost. 41H PV/K - - £1,045.00 £1,254.00 £535.00 £642.00 – –"
+        price: "£1,055"
+        note: "Commerce Plus; £540 on Commerce Pro"
+        quote: "17“ “Monte Carlo“ alloy wheels in Grey Metallic, diamond-turned surface. 6.5J x 17. Tyres 215/60 R17 C 109/107 T (H0S) - at no extra cost. 41H PV/K - - £1,055.00 £1,266.00 £540.00 £648.00 – –"
       - name: "17-inch black diamond-turned 'Monte Carlo' alloy wheels"
-        price: "£1,045"
-        note: "Commerce Plus; £535 on Commerce Pro"
-        quote: "17“ “Monte Carlo“ alloy wheels in Black, diamond-turned surface. 6.5J x 17. Tyres 215/60 R17 C 109/107 T (H0S) - at no extra cost. 40Q PV/K - - £1,045.00 £1,254.00 £535.00 £642.00 – –"
+        price: "£1,055"
+        note: "Commerce Plus; £540 on Commerce Pro"
+        quote: "17“ “Monte Carlo“ alloy wheels in Black, diamond-turned surface. 6.5J x 17. Tyres 215/60 R17 C 109/107 T (H0S) - at no extra cost. 40Q PV/K - - £1,055.00 £1,266.00 £540.00 £648.00 – –"
       - name: "19-inch grey metallic diamond-turned 'Indianapolis' alloy wheels"
-        price: "£1,370"
+        price: "£1,385"
         note: "Commerce Pro only"
-        quote: "19” “Indianapolis“ alloy wheels in Grey Metallic, diamond-turned surface. 7.5J x 19. Tyres 235/50 R19 C 111/109 T (80F&VU0) - at no extra cost. 53P PV/K - - - - £1,370.00 £1,644.00 – –"
+        quote: "19” “Indianapolis“ alloy wheels in Grey Metallic, diamond-turned surface. 7.5J x 19. Tyres 235/50 R19 C 111/109 T (80F&VU0) - at no extra cost. 53P PV/K - - - - £1,385.00 £1,662.00 – –"
       - name: "19-inch black diamond-turned 'Indianapolis' alloy wheels"
-        price: "£1,370"
+        price: "£1,385"
         note: "Commerce Pro only"
-        quote: "19“ “Indianapolis“ alloy wheels in Black, diamond-turned surface. 7.5J x 19. Tyres 235/50 R19 C 111/109 T (80F&VU0) - at no extra cost. 53N PV/K - - - - £1,370.00 £1,644.00 – –"
+        quote: "19“ “Indianapolis“ alloy wheels in Black, diamond-turned surface. 7.5J x 19. Tyres 235/50 R19 C 111/109 T (80F&VU0) - at no extra cost. 53N PV/K - - - - £1,385.00 £1,662.00 – –"
   - category: "Load area"
     items:
       - name: "Sliding doors on both sides"
-        price: "£570"
-        quote: "Sliding doors on driver side and front passenger side. GZ2 PV £570.00 £684.00 £570.00 £684.00 £570.00 £684.00 £570.00 £684.00"
+        price: "£575"
+        quote: "Sliding doors on driver side and front passenger side. GZ2 PV £575.00 £690.00 £575.00 £690.00 £575.00 £690.00 £575.00 £690.00"
       - name: "Passenger-side sliding door with electric closing aid"
         price: "£190"
         quote: "Sliding door on front passenger side with electric closing aid. GZ4 PV £190.00 £228.00 £190.00 £228.00 £190.00 £228.00 £190.00 £228.00"
       - name: "Sliding doors on both sides with electric closing aid"
-        price: "£760"
-        quote: "Sliding doors on drivers side and front passenger side with electric closing aid. GZ6 PV £760.00 £912.00 £760.00 £912.00 £760.00 £912.00 £760.00 £912.00"
+        price: "£770"
+        quote: "Sliding doors on drivers side and front passenger side with electric closing aid. GZ6 PV £770.00 £924.00 £770.00 £924.00 £770.00 £924.00 £770.00 £924.00"
       - name: "Power sliding door on the passenger side with Easy Open"
-        price: "£640"
-        quote: "Power sliding door on front passenger side with Easy Open feature. GZ7 PV £640.00 £768.00 £640.00 £768.00 £640.00 £768.00 £640.00 £768.00"
+        price: "£650"
+        quote: "Power sliding door on front passenger side with Easy Open feature. GZ7 PV £650.00 £780.00 £650.00 £780.00 £650.00 £780.00 £650.00 £780.00"
       - name: "Power sliding doors on both sides with Easy Open"
-        price: "£2,070"
-        note: "Commerce Plus; £1,870 on Commerce Pro and Pro S. Needs Keyless Access"
-        quote: "Only in combination with Keyless Access, with SAFELOCK (4F3) GZ8 PV - - £2,070.00 £2,484.00 £1,870.00 £2,244.00 £1,870.00 £2,244.00"
+        price: "£2,090"
+        note: "Commerce Plus; £1,890 on Commerce Pro and Pro S. Needs Keyless Access"
+        quote: "Only in combination with Keyless Access, with SAFELOCK (4F3) GZ8 PV - - £2,090.00 £2,508.00 £1,890.00 £2,268.00 £1,890.00 £2,268.00"
       - name: "High steel bulkhead with fabric covering on the cab side"
         price: "£110"
         quote: "Metal partition, high, fabric covering on upper part of partition on cab side. 5WA PV - - £110.00 £132.00 £110.00 £132.00 £110.00 £132.00"
@@ -562,9 +553,9 @@ options:
         note: "Commerce Plus and Commerce Pro"
         quote: "Metal partition, high, with window. 3CG PV £65.00 £78.00 £65.00 £78.00 £65.00 £78.00 - -"
       - name: "No bulkhead (for vehicles needing complete type approval)"
-        price: "£500"
+        price: "£505"
         note: "Commerce Plus and Commerce Pro. Only without side airbags and with certain seat packages"
-        quote: "(do not include side airbags). 3CA PV £500.00 £600.00 £500.00 £600.00 £500.00 £600.00 - -"
+        quote: "(do not include side airbags). 3CA PV £505.00 £606.00 £505.00 £606.00 £505.00 £606.00 - -"
       - name: "3 extra bright LED lights in the load area"
         price: "£40"
         note: "Commerce Plus. Standard on Commerce Pro and Pro S"
@@ -572,15 +563,15 @@ options:
       - name: "Luggage net"
         price: "£45"
         note: "Commerce Plus and Commerce Pro"
-        quote: "Luggage net. Only in combination with Rear wing doors (3RE) - at additional cost on PV £45.00 £54.00 £45.00 £54.00 £45.00 £54.00 - -"
+        quote: "Luggage net. Only in combination with Rear wing doors (3RE) - at additional cost on Kombi models. PV £45.00 £54.00 £45.00 £54.00 £45.00 £54.00 - -"
       - name: "Load securing net, 150 x 150cm, with storage bag"
-        price: "£470"
+        price: "£475"
         note: "Commerce Plus and Commerce Pro"
-        quote: "Load securing net 150 x 150 cm, max. 500 daN tensile force, with storage bag. 6M2 PV £470.00 £564.00 £470.00 £564.00 £470.00 £564.00 - -"
+        quote: "Load securing net 150 x 150 cm, max. 500 daN tensile force, with storage bag. 6M2 PV £475.00 £570.00 £475.00 £570.00 £475.00 £570.00 - -"
       - name: "Load securing net, 150 x 150cm, with storage bag and nets on the rear doors"
-        price: "£510"
+        price: "£515"
         note: "Commerce Plus and Commerce Pro"
-        quote: "Load securing net 150 x 150 cm, max. 500 daN tensile strength with storage bag and luggage nets on rear wing doors. 6M6 PV £510.00 £612.00 £510.00 £612.00 £510.00 £612.00 - -"
+        quote: "Load securing net 150 x 150 cm, max. 500 daN tensile strength with storage bag and luggage nets on rear wing doors. 6M6 PV £515.00 £618.00 £515.00 £618.00 £515.00 £618.00 - -"
       - name: "High plastic side trim panels"
         price: "£85"
         quote: "Plastic side trim panel in load compartment, high. 5DC PV £85.00 £102.00 £85.00 £102.00 £85.00 £102.00 £85.00 £102.00"
@@ -588,17 +579,17 @@ options:
         price: "£145"
         quote: "Plastic floor covering in load compartment with raised side edges to prevent overflow. 5BS PV £145.00 £174.00 £145.00 £174.00 £145.00 £174.00 £145.00 £174.00"
       - name: "Wooden load floor with 3 cross rails"
-        price: "£950"
-        quote: "Wooden floor covering (2 parts) with 3 c-rails (transverse). 5BD PV £950.00 £1,140.00 £950.00 £1,140.00 £950.00 £1,140.00 £950.00 £1,140.00"
+        price: "£960"
+        quote: "Wooden floor covering (2 parts) with 3 c-rails (transverse). 5BD PV £960.00 £1,152.00 £960.00 £1,152.00 £960.00 £1,152.00 £960.00 £1,152.00"
       - name: "Wooden load floor"
-        price: "£570"
-        quote: "Wooden floor in the load compartment. 5BU PV £570.00 £684.00 £570.00 £684.00 £570.00 £684.00 £570.00 £684.00"
+        price: "£575"
+        quote: "Wooden floor in the load compartment. 5BU PV £575.00 £690.00 £575.00 £690.00 £575.00 £690.00 £575.00 £690.00"
       - name: "3 roof rails with built-in LED light bands"
         price: "£185"
         quote: "3 c-rails (transverse) in roof with integrated LED light bands in frontmost rail. 9E2 PV £185.00 £222.00 £185.00 £222.00 £185.00 £222.00 £185.00 £222.00"
       - name: "Full-height side panelling with roof lining and cable duct"
-        price: "£300"
-        quote: "cladding incl. cable duct. 5DD PV £300.00 £360.00 £300.00 £360.00 £300.00 £360.00 £300.00 £360.00"
+        price: "£305"
+        quote: "cladding incl. cable duct. 5DD PV £305.00 £366.00 £305.00 £366.00 £305.00 £366.00 £305.00 £366.00"
       - name: "Half-height side panelling with roof lining and cable duct"
         price: "£210"
         quote: "cladding incl. cable duct. 5DN PV £210.00 £252.00 £210.00 £252.00 £210.00 £252.00 £210.00 £252.00"
@@ -606,14 +597,10 @@ options:
         price: "£210"
         note: "Commerce Plus and Commerce Pro"
         quote: "C-rails at medium height of side panels (not on sliding door), including securing equipment. 6L1 PV £210.00 £252.00 £210.00 £252.00 £210.00 £252.00 - -"
-      - name: "Folding shelves on the driver's side panel"
-        price: "£2,150"
-        note: "Commerce Plus and Commerce Pro"
-        quote: "at no extra cost. 6L3 PV - - £2,150.00 £2,580.00 £2,150.00 £2,580.00 - -"
       - name: "Ladder on the right rear door"
-        price: "£285"
+        price: "£290"
         note: "Commerce Plus and Commerce Pro. Not with the tailgate"
-        quote: "Ladder on right rear wing door. Not available in conjunction with Rear tailgate (3RC). PV £285.00 £342.00 £285.00 £342.00 £285.00 £342.00 - -"
+        quote: "Ladder on right rear wing door. Not available in conjunction with Rear tailgate (3RC). Rear wing PV £290.00 £348.00 £290.00 £348.00 £290.00 £348.00 - -"
   - category: "Towing"
     items:
       - name: "Towbar preparation"
@@ -621,216 +608,248 @@ options:
         note: "Commerce Plus and Commerce Pro. Standard on Pro S"
         quote: "Towbar preparation. 1M5 PV/K £185.00 £222.00 £185.00 £222.00 £185.00 £222.00 ● ●"
       - name: "Fixed tow hitch"
-        price: "£470"
-        quote: "Fixed trailer hitch. 1M3 PV/K £470.00 £564.00 £470.00 £564.00 £470.00 £564.00 £470.00 £564.00"
+        price: "£475"
+        quote: "Fixed trailer hitch. 1M3 PV/K £475.00 £570.00 £475.00 £570.00 £475.00 £570.00 £475.00 £570.00"
   - category: "Other"
     items:
       - name: "Roof rails"
         price: "£125"
         quote: "Roof rails. 3S1 PV/K £125.00 £150.00 £125.00 £150.00 £125.00 £150.00 £125.00 £150.00"
       - name: "Folding roof rack with 3 crossbars"
-        price: "£500"
-        quote: "3 folding roof rack system. Three foldable crossbars ready to deploy when required. 3S8 PV/K £500.00 £600.00 £500.00 £600.00 £500.00 £600.00 £500.00 £600.00"
+        price: "£505"
+        quote: "3 folding roof rack system. Three foldable crossbars ready to deploy when required. 3S8 PV/K £505.00 £606.00 £505.00 £606.00 £505.00 £606.00 £505.00 £606.00"
       - name: "Bike carrier for up to 4 bikes on the tailgate"
-        price: "£745"
+        price: "£750"
         note: "Commerce Plus and Commerce Pro. Needs the tailgate"
-        quote: "Bike carrier for up to 4 bikes on the tailgate. Only in conjunction with Rear Tailgate (3RC) - at no extra cost. NG7 PV/K £745.00 £894.00 £745.00 £894.00 £745.00 £894.00 – –"
+        quote: "Bike carrier for up to 4 bikes on the tailgate. Only in conjunction with Rear Tailgate (3RC) - at no extra cost. NG7 PV/K £750.00 £900.00 £750.00 £900.00 £750.00 £900.00 – –"
       - name: "Steel underbody cladding"
-        price: "£285"
-        quote: "Steel underbody cladding for engine and transmission. 5U2 PV/K £285.00 £342.00 £285.00 £342.00 £285.00 £342.00 £285.00 £342.00"
+        price: "£290"
+        quote: "Steel underbody cladding for engine and transmission. 5U2 PV/K £290.00 £348.00 £290.00 £348.00 £290.00 £348.00 £290.00 £348.00"
       - name: "Underbody corrosion protection"
-        price: "£355"
-        quote: "Underbody corrosion protection. 5K3 PV/K £355.00 £426.00 £355.00 £426.00 £355.00 £426.00 £355.00 £426.00"
+        price: "£360"
+        quote: "Underbody corrosion protection. 5K3 PV/K £360.00 £432.00 £360.00 £432.00 £360.00 £432.00 £360.00 £432.00"
       - name: "Multi-function interface, pre-programmed"
-        price: "£370"
+        price: "£375"
         note: "Commerce Plus and Commerce Pro"
-        quote: "Multi-function interface, pre-programmed (standard). PV £370.00 £444.00 £370.00 £444.00 £370.00 £444.00 - -"
+        quote: "Multi-function interface, pre-programmed (standard). PV £375.00 £450.00 £375.00 £450.00 £375.00 £450.00 - -"
       - name: "Multi-function interface for emergency vehicles"
-        price: "£420"
+        price: "£425"
         note: "Commerce Plus and Commerce Pro"
-        quote: "Multi-function interface, pre-programmed (for emergency vehicles). PV £420.00 £504.00 £420.00 £504.00 £420.00 £504.00 - -"
+        quote: "Multi-function interface, pre-programmed (for emergency vehicles). PV £425.00 £510.00 £425.00 £510.00 £425.00 £510.00 - -"
       - name: "Multi-function interface for taxis"
-        price: "£420"
+        price: "£425"
         note: "Commerce Plus and Commerce Pro"
-        quote: "Multi-function interface, pre-programmed (for taxis). PV £420.00 £504.00 £420.00 £504.00 £420.00 £504.00 - -"
+        quote: "Multi-function interface, pre-programmed (for taxis). PV £425.00 £510.00 £425.00 £510.00 £425.00 £510.00 - -"
       - name: "95Ah AGM battery"
         price: "£90"
         quote: "AGM vehicle battery 95 Ah. J0B PV/K £90.00 £108.00 £90.00 £108.00 £90.00 £108.00 £90.00 £108.00"
       - name: "Second battery, 95Ah AGM"
-        price: "£380"
-        quote: "Second battery (95 Ah, AGM). AGM vehicle battery 95 Ah (J0B) at no extra cost. 8FF PV/K £380.00 £456.00 £380.00 £456.00 £380.00 £456.00 £380.00 £456.00"
+        price: "£385"
+        quote: "Second battery (95 Ah, AGM). AGM vehicle battery 95 Ah (J0B) at no extra cost. 8FF PV/K £385.00 £462.00 £385.00 £462.00 £385.00 £462.00 £385.00 £462.00"
       - name: "Second battery, 80Ah AGM"
         price: "£190"
         quote: "Second battery (80 Ah, AGM). Not available in combination with Second battery (95 Ah, AGM) (8FF). 8FB PV/K £190.00 £228.00 £190.00 £228.00 £190.00 £228.00 £190.00 £228.00"
 factCheck:
   by: "independent fact-checker"
-  date: 2026-11-01
+  date: 2026-12-07
 facts:
-  - claim: "20 July 2026"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "Issue: 20 July 2026"
+  - claim: "data correct at 1 October 2026"
+    calc: "VW's brochure prints 'Data correct at 01.10.2026.' (quote below), i.e. 1 October 2026."
+  - claim: "data correct at"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "Data correct at 01.10.2026."
+  - claim: "including its price list issued 3 November 2026"
+    calc: "The brochure's price pages print 'Issue: 03 November 2026' (quote below), i.e. issued 3 November 2026."
+  - claim: "including its price list issued"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "Issue: 03 November 2026"
+  - claim: "prices valid from 3 November 2026"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "Pricing valid from 3rd November 2026."
   - claim: "70kWh"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "T32 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.8 225.6"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "T32 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.9 232.4"
   - claim: "136PS"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "T32 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.8 225.6"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "T32 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.9 232.4"
   - claim: "218PS"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "218PS 70 kWh Electric 1-Speed Automatic 218 0 2.6 213.8"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "218PS 70 kWh Electric 1-Speed Automatic 218 0 2.7 220.6"
   - claim: "286PS"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "286PS 70 kWh Electric 1-Speed Automatic 286 0 2.6 213.1"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "286PS 70 kWh Electric 1-Speed Automatic 286 0 2.7 220.6"
   - claim: "218PS or 286PS"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "T32 218PS 70 kWh Electric 1-Speed Automatic 218 0 2.6 213.1 303.2 (488) 8.6 93 286PS 70 kWh Electric 1-Speed Automatic 286 0 2.6 213.1"
-  - claim: "224.9 to 225.6 miles"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "PV Electric Commerce Plus - short wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.8 225.6 315.0 (507) 12.8 70 PV Electric Commerce Plus - long wheelbase T34 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.7 223.1 306.3 (493) 12.8 70 PV Electric Commerce Pro - short wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.8 224.9"
-  - claim: "221.8 to 223.1 miles"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "T34 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.7 223.1 306.3 (493) 12.8 70 PV Electric Commerce Pro - short wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.8 224.9 314.4 (506) 12.8 70 218PS 70 kWh Electric 1-Speed Automatic 218 0 2.6 213.8 307.6 (495) 8.6 93 PV Electric Commerce Pro - long wheelbase T34 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.7 221.8"
-  - claim: "213.1 to 213.8 miles"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "218PS 70 kWh Electric 1-Speed Automatic 218 0 2.6 213.8 307.6 (495) 8.6 93 PV Electric Commerce Pro - long wheelbase T34 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.7 221.8 305.1 (491) 12.8 70 218PS 70 kWh Electric 1-Speed Automatic 218 0 2.6 210.6 298.3 (480) 8.6 93 PV Electric Commerce Pro S - short wheelbase T32 218PS 70 kWh Electric 1-Speed Automatic 218 0 2.6 213.1"
-  - claim: "213.1 miles"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "286PS 70 kWh Electric 1-Speed Automatic 286 0 2.6 213.1"
-  - claim: "210.0 miles"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "286PS 70 kWh Electric 1-Speed Automatic 286 0 2.5 210.0"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "PV Electric Commerce Pro S - short wheelbase T32 218PS 70 kWh Electric 1-Speed Automatic 218 0 2.7 220.6 313.2 (504) 8.3 93 286PS 70 kWh Electric 1-Speed Automatic 286 0 2.7 220.6"
+  - claim: "231.8 to 232.4 miles"
+    calc: "Lowest and highest of the brochure rows quoted in the two facts below (231.8 and 232.4)."
+  - claim: "232.4"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "PV Electric Commerce Plus - short wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.9 232.4"
+  - claim: "231.8"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "PV Electric Commerce Pro - short wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.9 231.8"
+  - claim: "228.7 to 229.3 miles"
+    calc: "Lowest and highest of the brochure rows quoted in the two facts below (228.7 and 229.3)."
+  - claim: "229.3"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "PV Electric Commerce Plus - long wheelbase T34 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.8 229.3"
+  - claim: "228.7"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "PV Electric Commerce Pro - long wheelbase T34 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.8 228.7"
+  - claim: "220.6 miles"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "218PS 70 kWh Electric 1-Speed Automatic 218 0 2.7 220.6 316.3 (509) 8.3 93 PV Electric Commerce Pro - long wheelbase"
+  - claim: "220.6 miles"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "PV Electric Commerce Pro S - short wheelbase T32 218PS 70 kWh Electric 1-Speed Automatic 218 0 2.7 220.6 313.2 (504) 8.3 93 286PS 70 kWh Electric 1-Speed Automatic 286 0 2.7 220.6"
+  - claim: "217.5 miles"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "PV Electric Commerce Pro - long wheelbase T34 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.8 228.7 314.4 (506) 12.4 70 218PS 70 kWh Electric 1-Speed Automatic 218 0 2.7 217.5"
+  - claim: "217.5 miles"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "PV Electric Commerce Pro S - long wheelbase T34 218PS 70 kWh Electric 1-Speed Automatic 218 0 2.6 217.5 307.0 (494) 8.3 93 286PS 70 kWh Electric 1-Speed Automatic 286 0 2.6 217.5"
   - claim: "70mph"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "T32 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.8 225.6 315.0 (507) 12.8 70"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "T32 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.9 232.4 321.2 (517) 12.4 70"
   - claim: "93mph"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "218PS 70 kWh Electric 1-Speed Automatic 218 0 2.6 213.8 307.6 (495) 8.6 93"
-  - claim: "1,071 to 1,076kg"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "PV Electric Commerce - short wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,149 1,076 PV Electric Commerce - long wheelbase T34 136PS 70 kWh Electric 1-Speed Automatic 3,350 1,525 / 2,000 2,300 5,350 2,194 1,156 PV Electric Commerce Pro - short wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,154 1,071"
-  - claim: "1,151 to 1,156kg"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "T34 136PS 70 kWh Electric 1-Speed Automatic 3,350 1,525 / 2,000 2,300 5,350 2,194 1,156 PV Electric Commerce Pro - short wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,154 1,071 218PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,154 1,071 PV Electric Commerce Pro - long wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 3,350 1,525 / 2,000 2,300 5,350 2,199 1,151"
-  - claim: "1,026 to 1,071kg"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "218PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,154 1,071 PV Electric Commerce Pro - long wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 3,350 1,525 / 2,000 2,300 5,350 2,199 1,151 218PS 70 kWh Electric 1-Speed Automatic 3,350 1,525 / 2,000 2,300 5,350 2,199 1,151 PV Electric Commerce Pro S - short wheelbase T32 218PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,199 1,026"
-  - claim: "1,026kg"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "286PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,199 1,026"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "218PS 70 kWh Electric 1-Speed Automatic 218 0 2.7 220.6 316.3 (509) 8.3 93"
+  - claim: "1,076 to 1,081kg"
+    calc: "Lowest and highest of the brochure rows quoted in the two facts below (1,076 and 1,081)."
+  - claim: "1,081"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "PV Electric Commerce - short wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,144 1,081"
+  - claim: "1,076"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "PV Electric Commerce Pro - short wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,149 1,076"
+  - claim: "1,030 to 1,076kg"
+    calc: "Lowest and highest of the brochure rows quoted in the two facts below (1,030 and 1,076)."
+  - claim: "1,076"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "218PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,149 1,076"
+  - claim: "1,030"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "PV Electric Commerce Pro S - short wheelbase T32 218PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,195 1,030"
+  - claim: "1,030kg"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "286PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,195 1,030"
+  - claim: "1,153 to 1,158kg"
+    calc: "Lowest and highest of the brochure rows quoted in the two facts below (1,153 and 1,158)."
+  - claim: "1,158"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "T34 136PS 70 kWh Electric 1-Speed Automatic 3,350 1,525 / 2,000 2,300 5,350 2,192 1,158"
+  - claim: "1,153"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "PV Electric Commerce Pro - long wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 3,350 1,525 / 2,000 2,300 5,350 2,197 1,153"
+  - claim: "1,153kg"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "218PS 70 kWh Electric 1-Speed Automatic 3,350 1,525 / 2,000 2,300 5,350 2,197 1,153"
   - claim: "3,225kg"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "T32 136PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,149 1,076"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "T32 136PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,144 1,081"
   - claim: "3,350kg"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "T34 136PS 70 kWh Electric 1-Speed Automatic 3,350 1,525 / 2,000 2,300 5,350 2,194 1,156"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "T34 136PS 70 kWh Electric 1-Speed Automatic 3,350 1,525 / 2,000 2,300 5,350 2,192 1,158"
   - claim: "2,300kg"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "T32 136PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,149 1,076"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "T32 136PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,144 1,081"
   - claim: "5,350kg"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "T32 136PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,149 1,076"
-  - claim: "210.6 miles"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "PV Electric Commerce Pro - long wheelbase T34 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.7 221.8 305.1 (491) 12.8 70 218PS 70 kWh Electric 1-Speed Automatic 218 0 2.6 210.6"
-  - claim: "1,151kg"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "218PS 70 kWh Electric 1-Speed Automatic 3,350 1,525 / 2,000 2,300 5,350 2,199 1,151 PV Electric Commerce Pro S - short wheelbase"
-  - claim: "3,225kg gross weight and a 2,245kg kerb weight"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "PV Electric Commerce Pro S - long wheelbase T34 218PS 70 kWh Electric 1-Speed Automatic 3,225 1,525 / 2,000 2,300 5,350 2,245 1,105"
-  - claim: "payload as 1,105kg"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "PV Electric Commerce Pro S - long wheelbase T34 218PS 70 kWh Electric 1-Speed Automatic 3,225 1,525 / 2,000 2,300 5,350 2,245 1,105"
-  - claim: "which leaves 980kg"
-    calc: "3,225kg gross weight - 2,245kg kerb weight = 980kg"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "T32 136PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,144 1,081"
+  - claim: "3,225kg gross weight and a 2,242kg kerb weight"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "PV Electric Commerce Pro S - long wheelbase T34 218PS 70 kWh Electric 1-Speed Automatic 3,225 1,525 / 2,000 2,300 5,350 2,242 1,108"
+  - claim: "payload as 1,108kg"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "PV Electric Commerce Pro S - long wheelbase T34 218PS 70 kWh Electric 1-Speed Automatic 3,225 1,525 / 2,000 2,300 5,350 2,242 1,108"
+  - claim: "which leaves 983kg"
+    calc: "3,225kg gross weight - 2,242kg kerb weight = 983kg"
   - claim: "calls the entry-level electric van 'Commerce'"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "PV Electric Commerce - short wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 3,225"
   - claim: "gives the long-wheelbase Commerce Pro a T32 code"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "PV Electric Commerce Pro - long wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 3,350"
   - claim: "sells the entry-level electric van as Commerce Plus and codes long-wheelbase vans T34"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "e-Transporter PV Commerce Plus - long wheelbase T34 Panel Van Commerce Plus LWB 136PS 70 kWh Electric 1-Speed Automatic"
-  - claim: "prices valid from January 2026"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "Pricing valid from 15th January 2026."
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "e-Transporter PV BEV Commerce Plus - long wheelbase T34 Panel Van Commerce Plus LWB 136PS 70 kWh Electric 1-Speed Automatic"
   - claim: "kerb weights don't include a driver"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "Kerb weight includes 90% fuel load with no driver or passengers."
   - claim: "Options and accessories also reduce payload"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "Kerb weight and payload may be influenced by trimline, factory options and Van Centre fitted accessories."
-  - claim: "Model Year 2025 stock with a 65kWh battery"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "e-Transporter PV Commerce Pro S - short wheelbase (Model Year 2025 stock only) T32 Panel Van Commerce Pro S SWB 218PS 65 kWh Electric 1-Speed Automatic"
-  - claim: "Model Year 2025"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "e-Transporter PV Commerce Pro S - short wheelbase (Model Year 2025 stock only)"
   - claim: "Towing is also limited by the gross train weight"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "Maximum combination weight and, therefore, maximum gross trailer load is dependent on maximum gross vehicle weight and will vary."
   - claim: "2,602mm"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "load length, with tailgate/with wing doors 2,602 3,002"
-  - claim: "3,002mm"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "load length, with tailgate/with wing doors 2,602 3,002"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "load length, with tailgate/with wing doors 2,602 3,022"
+  - claim: "3,022mm"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "load length, with tailgate/with wing doors 2,602 3,022"
   - claim: "3,050mm"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "floor length with load-through bulkhead 3,050 3,450"
   - claim: "3,450mm"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "floor length with load-through bulkhead 3,050 3,450"
   - claim: "1,392mm"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "width, max./width between the wheel arches 1,777/1,392* 1,777/1,392*"
   - claim: "1,777mm"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "width, max./width between the wheel arches 1,777/1,392* 1,777/1,392*"
-  - claim: "5.8m³"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "load volume, m 3 5.8 6.8"
-  - claim: "6.8m³"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "load volume, m 3 5.8 6.8"
+  - claim: "5.9m³"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "load volume, m3 5.9 6.6"
+  - claim: "6.6m³"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "load volume, m3 5.9 6.6"
+  - claim: "its dimensions table gives 5.9m³ (short wheelbase) and 6.6m³ (long wheelbase) and a 3,022mm long-wheelbase load length"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "load length, with tailgate/with wing doors 2,602 3,022 floor length with load-through bulkhead 3,050 3,450 load volume, m3 5.9 6.6"
+  - claim: "its introduction still quotes 5.8m³ and 6.8m³"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "Increased load compartment of 5.8 m3 (6.8 m3 on longer wheelbase model)"
   - claim: "1,030mm x 1,301mm"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "width x height, mm 1,030 x 1,301 1,030 x 1,301"
   - claim: "1,316mm"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "maximum loading height, mm 1,316 1,316"
   - claim: "170kg"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "load limit, kg 170 170"
   - claim: "11.9m"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "Turning circle (wall to wall), m 11.9 13.0"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "turning circle wall to wall, m 11.9 13.0"
   - claim: "13.0m"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "Turning circle (wall to wall), m 11.9 13.0"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "turning circle wall to wall, m 11.9 13.0"
   - claim: "Up to 125kW"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "DC current – Rapid charger (up to 125kW) CCS 29 minutes"
-  - claim: "29 minutes"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "DC current – Rapid charger (up to 125kW) CCS 29 minutes"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "(up to 125kW) 10-80%"
+  - claim: "34 minutes"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "DC current - Rapid charger 34 minutes"
   - claim: "10 to 80%"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "29 minutes e-Transporter, service is required every 24 months—making it a 10-80%"
-  - claim: "29 minutes, 10 to 80%"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "29 minutes e-Transporter, service is required every 24 months—making it a 10-80%"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "(up to 125kW) 10-80%"
+  - claim: "34 minutes, 10 to 80%"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "DC current - Rapid charger 34 minutes CCS service is required every 24 months-making it a smart, efficient choice (up to 125kW) 10-80%"
   - claim: "Up to 11kW, 0 to 100% in 7.1 hours"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "AC current – Public charger (up to 11kW) Type 2 7.1 hours Keep Your EV Running Smoothly 0-100%"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "AC current - Public charger 7.1 hours Keep Your EV Running Smoothly Type 2 Electric vehicles are generally lower maintenance, but regular servicing (up to 11kW) 0-100%"
   - claim: "7.4kW wallbox, 0 to 100%"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "AC current – Home wallbox or public charger (up to 7.4kW) Type 2 10.5 hours AC—perfect for convenient top-ups at home, work, or public 0-100%"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "AC current - Home wallbox or 10.5 hours perfect for convenient top-ups at home, work, or public charging points. Type 2 public charger (up to 7.4kW) 0-100%"
   - claim: "10.5 hours"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "AC current – Home wallbox or public charger (up to 7.4kW) Type 2 10.5 hours"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "AC current - Home wallbox or 10.5 hours"
   - claim: "8 years or 100,000 miles (at least 70% capacity)"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "8 years or 100,000 miles (whichever comes first) from first registration. This guarantees your battery retains at least 70%"
 ---

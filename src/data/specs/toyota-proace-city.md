@@ -3,7 +3,7 @@ van: toyota-proace-city
 title: "Toyota Proace City Electric specs"
 summary: "Load space, payload, range, towing and charging for the Proace City Electric panel van, plus Toyota's paid options and their prices before VAT."
 date: 2026-11-01T09:00:00Z
-sourceLabel: "Toyota UK price list, 1 October 2026, and Toyota UK Proace City brochure, October 2024"
+sourceLabel: "Toyota UK price list, 1 December 2026, and Toyota UK Proace City brochure, October 2024"
 tables:
   - title: "Range, payload and weight"
     head: ["Version", "Battery", "Range", "Payload", "Gross weight"]
@@ -32,11 +32,11 @@ tables:
       - ["Gross train weight", "3,200kg"]
       - ["Top speed", "83mph"]
 notes:
-  - "The range, payload, load space, charging and towing figures come from Toyota's UK Proace City brochure dated October 2024, which is older than the 1 October 2026 price list, so check them with a dealer."
+  - "The range, payload, load space, charging and towing figures come from Toyota's UK Proace City brochure dated October 2024, which is older than the 1 December 2026 price list, so check them with a dealer."
   - "Toyota quotes one range figure, up to 208 miles, for both body lengths. The brochure gives it in miles twice, but its powertrain table prints 208km, which we take to be a misprint."
   - "The brochure's van guide gives payloads of 691kg for the short van and 759kg for the long van, but its specification table lists 800kg. We show the van guide figures, which fit the gross and kerb weights in the same table."
   - "The short van comes as Icon or Sport, and the long van as Icon only. In the 2027 model year, the newest on the price list, only Icon is listed."
-  - "Option prices are from the 1 October 2026 price list. Standard equipment comes from the older brochure, so check it with a dealer."
+  - "Option prices are from the 1 December 2026 price list. Standard equipment comes from the older brochure, so check it with a dealer."
 versions:
   - name: "Short, 50kWh"
     figures:
@@ -66,7 +66,7 @@ shared:
   rapidTime: "30 minutes, 10 to 80%"
   ac: "7kW, 7 hours 30 minutes"
   train: "3,200kg"
-archive: sources/toyota-uk-price-list-all-models-2026-10.pdf
+archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
 equipment:
   - trim: "Icon"
     archive: sources/toyota-proace-city-brochure-2024-10.pdf
@@ -253,13 +253,13 @@ options:
     items:
       - name: "Heat pump"
         price: "£916.67"
-        note: "Icon and Sport"
+        note: "Icon and Sport, earlier model years (not listed for the newest model year)"
         quote: "Heat Pump m m £ 916.67"
   - category: "Load area"
     items:
       - name: "Premium racking, right side (short van, without ply lining only)"
         price: "£849.17"
-        note: "Icon and Sport"
+        note: "Icon and Sport (Icon only for the newest model year)"
         quote: "Premium Racking, Right Side Short - Non Ply Lined only m m £ 849.17"
       - name: "Premium racking, right side (long van, without ply lining only)"
         price: "£849.17"
@@ -267,7 +267,7 @@ options:
         quote: "Premium Racking, Right Side Long - Non Ply Lined only m m £ 849.17"
       - name: "Premium racking, both sides (short van, without ply lining only)"
         price: "£1,382.50"
-        note: "Icon and Sport"
+        note: "Icon and Sport (Icon only for the newest model year)"
         quote: "Premium Racking, Both Sides Short - Non Ply Lined only m m £ 1,382.50"
       - name: "Premium racking, both sides (long van, without ply lining only)"
         price: "£1,382.50"
@@ -275,31 +275,31 @@ options:
         quote: "Premium Racking, Both Sides Long - Non Ply Lined only m m £ 1,382.50"
       - name: "Aluminium scuff plates"
         price: "£57.50"
-        note: "Icon and Sport"
+        note: "Icon and Sport (Icon only for the newest model year)"
         quote: "Aluminium Scuff Plates m m £ 57.50"
       - name: "Protection plate pack (front aluminium scuff plates and rear bumper protection plate)"
         price: "£132.50"
-        note: "Icon and Sport"
+        note: "Icon and Sport (Icon only for the newest model year)"
         quote: "Protection Plate Pack Aluminium Scuff Plates (Front) and Rear Bumper Protection Plate m m £ 132.50"
   - category: "Security"
     items:
       - name: "Meroni smart locks (three deadlocks or slam locks)"
         price: "£690.83"
-        note: "Icon and Sport"
+        note: "Icon and Sport (Icon only for the newest model year)"
         quote: "Meroni Smart Locks (3 Locks) Deadlock/Slamlock m m £ 690.83"
   - category: "Safety and driver assistance"
     items:
       - name: "Life Hammer Plus safety hammer"
         price: "£15.83"
-        note: "Icon and Sport"
+        note: "Icon and Sport (Icon only for the newest model year)"
         quote: "Safety Hammer - Life Hammer Plus m m £ 15.83"
 factCheck:
   by: "independent fact-checker"
-  date: 2026-11-01
+  date: 2026-12-07
 facts:
-  - claim: "1 October 2026"
-    archive: sources/toyota-uk-price-list-all-models-2026-10.pdf
-    quote: "Toyota PROACE CITY ELECTRIC LCV PRICE LIST 2026 Model Year Price list effective from - 1st October 2026"
+  - claim: "1 December 2026"
+    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
+    quote: "Toyota Proace City EV LCV PRICE LIST 2026 Model Year Price list effective from - 1st December 2026"
   - claim: "October 2024"
     archive: sources/toyota-proace-city-brochure-2024-10.pdf
     quote: "October 2024 (Model Year 2024)"
@@ -307,8 +307,8 @@ facts:
     archive: sources/toyota-proace-city-brochure-2024-10.pdf
     quote: "Pure Electric Range* Up to 208 km"
   - claim: "In the 2027 model year, the newest on the price list, only Icon is listed"
-    archive: sources/toyota-uk-price-list-all-models-2026-10.pdf
-    quote: "Toyota PROACE CITY ELECTRIC LCV PRICE LIST 2027 Model Year Price list effective from - 1st October 2026"
+    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
+    quote: "Toyota Proace City EV LCV PRICE LIST 2027 Model Year Price list effective from - 1st December 2026"
   - claim: "50kWh"
     archive: sources/toyota-proace-city-brochure-2024-10.pdf
     quote: "Battery Capacity (kWh) 50"
