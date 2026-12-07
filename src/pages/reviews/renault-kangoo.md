@@ -8,17 +8,18 @@ specs:
   price: "£26,850"
   range: "214 miles (52kWh van)"
   charging: "100kW (52kWh van)"
-  payload: "764 kg (long LL, Renault's gross minus kerb weight)"
+  payload: "Not confirmed (Renault's model-year-27 brochure gives no payload, and its weights are unchanged from the 45kWh van's)"
   batteryWarranty: "8 years or 100,000 miles"
-verdict: "The Kangoo E-Tech is a capable, likeable small electric van for local work, with a reputation for a smooth, comfortable drive and a load bay of more than 4 cubic metres in the long version. Renault's current UK brochure is for the updated 52kWh van, with faster 100kW charging, but its price guide doesn't say which battery each van has, and the road reports so far are for the older 45kWh van. Renault's three-year van warranty looks thin next to the five years Nissan gives the same van. Buy the long LL version for the extra space and payload, but get a quote on the Townstar EV first."
+verdict: "The Kangoo E-Tech is a capable, likeable small electric van for local work, with a reputation for a smooth, comfortable drive and a load bay of more than 4 cubic metres in the long version. Renault's current UK brochure is for the updated 52kWh van, with faster 100kW charging, but its price guide doesn't say which battery each van has, and the road reports so far are for the older 45kWh van. Renault's three-year van warranty looks thin next to the five years Nissan gives the same van. Buy the long LL version for the extra space and, going by the 45kWh van, more payload, but get a quote on the Townstar EV first."
 good: ["Smooth, comfortable drive, judging by tests of the 45kWh van", "Heat pump as standard", "Long LL van has 4.2 cubic metres and is on the large-van grant list"]
-bad: ["Three-year van warranty, where the Nissan twin gets five", "Short ML van carries only about 608kg, going by Renault's weights", "No through-load bulkhead or pillarless side door in the UK"]
+bad: ["Three-year van warranty, where the Nissan twin gets five", "Short ML van carried only 608kg in 45kWh form", "No through-load bulkhead or pillarless side door in the UK"]
 factCheck:
   by: "independent fact-checker"
   date: 2026-11-01
 sources:
   - sources/renault-van-price-guide-2026-11.pdf
   - sources/renault-kangoo-van-brochure-2026-10.pdf
+  - sources/renault-kangoo-van-brochure-2026-06.pdf
   - https://media.renault.com/renault-kangoo-van-and-renault-kangoo-improvements-in-range-and-performance-with-new-onboard-technologies/?lang=eng
   - https://www.autoexpress.co.uk/renault/kangoo/van
   - https://www.autoexpress.co.uk/renault/kangoo/361718/renault-kangoo-e-tech-long-term-test-surprisingly-sophisticated-small
@@ -44,11 +45,6 @@ facts:
   - claim: "52kWh van"
     archive: sources/renault-kangoo-van-brochure-2026-10.pdf
     quote: "52 kWh lithium-ion battery with cooling system"
-  - claim: "764 kg (long LL, Renault's gross minus kerb weight)"
-    calc: "Renault's model-year-27 Kangoo brochure (p15), Kangoo Van Long Wheelbase, E-Tech column: gross vehicle weight 2,510kg, max. unladen kerb weight 1,726-1,746kg. 2,510 - 1,746 = 764kg (the lower, heaviest-kerb-weight figure; 2,510 - 1,726 = 784kg). The brochure has no payload row"
-  - claim: "Renault's gross minus kerb weight"
-    archive: sources/renault-kangoo-van-brochure-2026-10.pdf
-    quote: "gross vehicle weight 2,550 2,560 2,510 max. unladen kerb weight 1,578 1,588 1,726-1,746"
   - claim: "8 years or 100,000 miles"
     archive: sources/renault-kangoo-van-brochure-2026-10.pdf
     quote: "has a warranty of 8 years or 100,000"
@@ -102,11 +98,6 @@ facts:
   - claim: "is on the large-van grant list"
     source: https://www.gov.uk/zero-emission-vehicle-grants/vans
     quote: "Renault Kangoo E-Tech (long wheel base and crew van versions)"
-  - claim: "Short ML van carries only about 608kg, going by Renault's weights"
-    calc: "Renault's model-year-27 Kangoo brochure (p15), Kangoo Van Medium Wheelbase, E-Tech column: max. gross vehicle weight 2,230kg, max. unladen kerb weight 1,622kg. 2,230 - 1,622 = 608kg"
-  - claim: "going by Renault's weights"
-    archive: sources/renault-kangoo-van-brochure-2026-10.pdf
-    quote: "weights and loads (kg)* internal combustion engine electric version advance extra E-Tech max. gross vehicle weight 2,260 2,235 2,230 max. unladen kerb weight 1,464 1,434 1,622 max. trailer weight"
   - claim: "No through-load bulkhead or pillarless side door in the UK"
     source: https://www.autoexpress.co.uk/renault/kangoo/van
     quote: "No pillarless option in UK"
@@ -131,40 +122,6 @@ facts:
   - claim: "with a sliding door on each side"
     source: https://www.autoexpress.co.uk/renault/kangoo/van
     quote: "the long-wheelbase version has twin sliding doors, one on either side"
-  - claim: "Oddly, the longer van carries more"
-    source: https://www.parkers.co.uk/vans-pickups/renault/kangoo/2022-e-tech-dimensions/
-    quote: "This is because the LL model gets a heavy duty rear axle that allows it to take more weight"
-  - claim: "Working from Renault's current gross and kerb weights, the ML E-Tech can carry about 608kg"
-    calc: "Renault's model-year-27 Kangoo brochure (p15), Medium Wheelbase, E-Tech: max. gross vehicle weight 2,230kg - max. unladen kerb weight 1,622kg = 608kg"
-  - claim: "Working from Renault's current gross and kerb weights"
-    archive: sources/renault-kangoo-van-brochure-2026-10.pdf
-    quote: "weights and loads (kg)* internal combustion engine electric version advance extra E-Tech max. gross vehicle weight 2,260 2,235 2,230 max. unladen kerb weight 1,464 1,434 1,622 max. trailer weight"
-  - claim: "and the LL 764kg to 784kg"
-    calc: "Renault's model-year-27 Kangoo brochure (p15), Long Wheelbase, E-Tech: gross vehicle weight 2,510kg; max. unladen kerb weight 1,726-1,746kg. 2,510 - 1,746 = 764kg; 2,510 - 1,726 = 784kg"
-  - claim: "and the LL"
-    archive: sources/renault-kangoo-van-brochure-2026-10.pdf
-    quote: "gross vehicle weight 2,550 2,560 2,510 max. unladen kerb weight 1,578 1,588 1,726-1,746"
-  - claim: "Parkers' review of the earlier van put this down to a heavier-duty rear axle that the short electric van can't have"
-    source: https://www.parkers.co.uk/vans-pickups/renault/kangoo/2022-e-tech-dimensions/
-    quote: "Although the ML version of the diesel Kangoo can be fitted with the heavy duty rear axle, the E-Tech version can't, so this oddity will remain the case"
-  - claim: "Parkers' review of the earlier van"
-    source: https://www.parkers.co.uk/vans-pickups/renault/kangoo/2022-e-tech-review/
-    quote: "03 October 2024"
-  - claim: "Renault's current UK brochure, for the updated van, no longer lists payloads"
-    archive: sources/renault-kangoo-van-brochure-2026-10.pdf
-    quote: "weights and loads (kg)* internal combustion engine electric version advance extra E-Tech max. gross vehicle weight 2,260 2,235 2,230 max. unladen kerb weight 1,464 1,434 1,622 max. trailer weight"
-  - claim: "for the updated van"
-    archive: sources/renault-kangoo-van-brochure-2026-10.pdf
-    quote: "Model year 27 26 October 2026"
-  - claim: "Auto Express's review of the older van gives payloads of 608kg for the standard-wheelbase E-Tech and 764kg for the long one"
-    source: https://www.autoexpress.co.uk/renault/kangoo/van
-    quote: "The Kangoo E-Tech has payload weights of 608kg and 764kg respectively"
-  - claim: "for the standard-wheelbase E-Tech and"
-    source: https://www.autoexpress.co.uk/renault/kangoo/van
-    quote: "The ICE models have a maximum payload of 850kg when selecting the standard wheelbase, and this increases to 987kg for the long-wheelbase version"
-  - claim: "review of the older van"
-    source: https://www.autoexpress.co.uk/renault/kangoo/van
-    quote: "This electric motor is joined by a 44kWh battery"
   - claim: "It can tow up to 1,500kg"
     archive: sources/renault-kangoo-van-brochure-2026-10.pdf
     quote: "(braked/unbraked) 1,500/750 1,500/750 1,500/750"
@@ -190,24 +147,9 @@ facts:
   - claim: "DC charging at up to 100kW"
     archive: sources/renault-kangoo-van-brochure-2026-10.pdf
     quote: "AC 22kW + DC 100kW"
-  - claim: "with 20 to 80 per cent in 30 minutes"
-    archive: sources/renault-kangoo-van-brochure-2026-10.pdf
-    quote: "52 kWh battery(3) 44 kWh battery(3) 4hr 03 for 13 hr 02 for 30 mins for 1hr 21 for charging from charging from charging from charging from 20% to 80%"
-  - claim: "on a 100kW public charger"
-    archive: sources/renault-kangoo-van-brochure-2026-10.pdf
-    quote: "7.4 kW 2.3 kW 100 kW 22 kW"
-  - claim: "80 per cent in 30 minutes"
-    archive: sources/renault-kangoo-van-brochure-2026-10.pdf
-    quote: "Charge 80% of your battery in just 30 minutes on a Rapid Charger."
   - claim: "one page still says up to 190 miles"
     archive: sources/renault-kangoo-van-brochure-2026-10.pdf
     quote: "100% electric, enjoy up to 190 miles range for your daily journeys."
-  - claim: "its charging-time notes still refer to a 44kWh battery"
-    archive: sources/renault-kangoo-van-brochure-2026-10.pdf
-    quote: "44 kWh battery(3) 44 kWh battery(3) 52 kWh battery(3) 44 kWh battery(3)"
-  - claim: "and to the older 80kW-charging van"
-    archive: sources/renault-kangoo-van-brochure-2026-10.pdf
-    quote: "Figures quoted are for a new Kangoo Van E-Tech Electric EV45 DC80 kW Start or advance with a standard DC 80 kW charger"
   - claim: "lists model-year-26.5 and model-year-27 Kangoo E-Tech vans at the same prices"
     calc: "Price guide valid from 3 November 2026, Kangoo E-Tech tables headed 'PRICING MY26.5' and 'PRICING MY27': ML19 E-Tech Advance £26,850 in both, LL21 E-Tech Advance £29,850 in both, LL21 E-Tech Advance crew van £31,850 in both, ML19 E-Tech Extra £28,350 in both. MY26.5 = model year 26.5, MY27 = model year 27"
   - claim: "Kangoo E-Tech vans at the same prices"
@@ -406,6 +348,72 @@ facts:
   - claim: "gives the 52kWh battery"
     archive: sources/renault-kangoo-van-brochure-2026-10.pdf
     quote: "52 kWh lithium-ion battery with cooling system"
+  # Payload (current brochure has none; 45kWh van figures from the superseded brochure)
+  - claim: "Not confirmed (Renault's model-year-27 brochure gives no payload, and its weights are unchanged from the 45kWh van's)"
+    calc: "Renault's model-year-27 brochure (sources/renault-kangoo-van-brochure-2026-10.pdf, p15) has no payload row. Its E-Tech weights (ML gross 2,230kg, kerb 1,622kg; LL gross 2,510kg, kerb 1,726-1,746kg) are the same as in the 45kWh van's brochure (sources/renault-kangoo-van-brochure-2026-06.pdf). Model year 27 per the brochure cover; 45kWh per the older brochure's specification table"
+  - claim: "Short ML van carried only 608kg"
+    archive: sources/renault-kangoo-van-brochure-2026-06.pdf
+    quote: "max. payload 836 836 608"
+  - claim: "in 45kWh form"
+    archive: sources/renault-kangoo-van-brochure-2026-06.pdf
+    quote: "45 kWh lithium-ion battery with cooling system"
+  - claim: "going by the 45kWh van"
+    archive: sources/renault-kangoo-van-brochure-2026-06.pdf
+    quote: "45 kWh lithium-ion battery with cooling system"
+  - claim: "more payload"
+    archive: sources/renault-kangoo-van-brochure-2026-06.pdf
+    quote: "max. payload 975 975 764"
+  - claim: "On the 45kWh van, oddly, the longer van carried more"
+    archive: sources/renault-kangoo-van-brochure-2026-06.pdf
+    quote: "45 kWh lithium-ion battery with cooling system"
+  - claim: "oddly, the longer van carried more"
+    source: https://www.parkers.co.uk/vans-pickups/renault/kangoo/2022-e-tech-dimensions/
+    quote: "This is because the LL model gets a heavy duty rear axle that allows it to take more weight"
+  - claim: "because it gets a heavier-duty rear axle that the short electric van can't have, according to Parkers"
+    source: https://www.parkers.co.uk/vans-pickups/renault/kangoo/2022-e-tech-dimensions/
+    quote: "Although the ML version of the diesel Kangoo can be fitted with the heavy duty rear axle, the E-Tech version can't, so this oddity will remain the case"
+  - claim: "Renault's current UK brochure no longer gives payloads"
+    archive: sources/renault-kangoo-van-brochure-2026-10.pdf
+    quote: "weights and loads (kg)* internal combustion engine electric version advance extra E-Tech max. gross vehicle weight 2,260 2,235 2,230 max. unladen kerb weight 1,464 1,434 1,622 max. trailer weight"
+  - claim: "and its gross and kerb weights are unchanged from its brochure for the 45kWh van"
+    calc: "Both brochures give the E-Tech max. gross vehicle weight 2,230kg (ML) and 2,510kg (LL), and max. unladen kerb weight 1,622kg (ML) and 1,726-1,746kg (LL); the older one is for the 45kWh battery ('45 kWh lithium-ion battery with cooling system')"
+  - claim: "and its gross and kerb weights are unchanged"
+    archive: sources/renault-kangoo-van-brochure-2026-10.pdf
+    quote: "gross vehicle weight 2,550 2,560 2,510 max. unladen kerb weight 1,578 1,588 1,726-1,746"
+  - claim: "and its gross and kerb weights are unchanged"
+    archive: sources/renault-kangoo-van-brochure-2026-06.pdf
+    quote: "gross vehicle weight 2,550 2,560 2,510"
+  - claim: "which rated that van at 608kg (ML)"
+    archive: sources/renault-kangoo-van-brochure-2026-06.pdf
+    quote: "max. payload 836 836 608"
+  - claim: "(ML)"
+    archive: sources/renault-kangoo-van-brochure-2026-06.pdf
+    quote: "Kangoo Van Medium Wheelbase"
+  - claim: "and 764kg (LL)"
+    archive: sources/renault-kangoo-van-brochure-2026-06.pdf
+    quote: "max. payload 975 975 764"
+  - claim: "We can't confirm the 52kWh van's payload"
+    archive: sources/renault-kangoo-van-brochure-2026-10.pdf
+    quote: "52 kWh lithium-ion battery with cooling system"
+  # Charge time (brochure table contradicted by its own footnote)
+  - claim: "Its charging table gives 30 minutes for 20 to 80 per cent"
+    archive: sources/renault-kangoo-van-brochure-2026-10.pdf
+    quote: "52 kWh battery(3) 44 kWh battery(3) 4hr 03 for 13 hr 02 for 30 mins for 1hr 21 for charging from charging from charging from charging from 20% to 80%"
+  - claim: "on a 100kW charger"
+    archive: sources/renault-kangoo-van-brochure-2026-10.pdf
+    quote: "7.4 kW 2.3 kW 100 kW 22 kW"
+  - claim: "but the table's footnote says its times are for the older 80kW van"
+    archive: sources/renault-kangoo-van-brochure-2026-10.pdf
+    quote: "Figures quoted are for a new Kangoo Van E-Tech Electric EV45 DC80 kW Start or advance with a standard DC 80 kW charger"
+  - claim: "and Renault's October announcement said 15 to 80 per cent in 30 minutes"
+    source: https://media.renault.com/renault-kangoo-van-and-renault-kangoo-improvements-in-range-and-performance-with-new-onboard-technologies/?lang=eng
+    quote: "charge from 15% to 80%in 30 minutes"
+  - claim: "Renault's October announcement"
+    source: https://media.renault.com/renault-kangoo-van-and-renault-kangoo-improvements-in-range-and-performance-with-new-onboard-technologies/?lang=eng
+    quote: "09 October 2026"
+  - claim: "and the same charging table still lists a 44kWh battery"
+    archive: sources/renault-kangoo-van-brochure-2026-10.pdf
+    quote: "44 kWh battery(3) 44 kWh battery(3) 52 kWh battery(3) 44 kWh battery(3)"
 ---
 
 The Kangoo E-Tech is the electric version of Renault's small van, and it's the van the [Nissan Townstar EV](/vans/nissan-townstar/) and [Mercedes-Benz eCitan](/vans/mercedes-benz-citan/) are based on. Renault builds it in France, at Maubeuge, and the three share their underpinnings and the same body. So the real question is which badge gives you the best price, warranty and dealer.
@@ -416,9 +424,9 @@ Trades, couriers and service fleets doing local and regional work. It's at its b
 
 ### Load area and payload
 
-There are two lengths: the standard ML has 3.3 cubic metres and the longer LL has 4.2 cubic metres, with a sliding door on each side. Oddly, the longer van carries more. Working from Renault's current gross and kerb weights, the ML E-Tech can carry about 608kg and the LL 764kg to 784kg. Parkers' review of the earlier van put this down to a heavier-duty rear axle that the short electric van can't have.
+There are two lengths: the standard ML has 3.3 cubic metres and the longer LL has 4.2 cubic metres, with a sliding door on each side. On the 45kWh van, oddly, the longer van carried more, because it gets a heavier-duty rear axle that the short electric van can't have, according to Parkers.
 
-Renault's current UK brochure, for the updated van, no longer lists payloads, so those figures are our sums from its weights. Auto Express's review of the older van gives payloads of 608kg for the standard-wheelbase E-Tech and 764kg for the long one, so check the plated figure on the exact van. It can tow up to 1,500kg.
+Renault's current UK brochure no longer gives payloads, and its gross and kerb weights are unchanged from its brochure for the 45kWh van, which rated that van at 608kg (ML) and 764kg (LL). We can't confirm the 52kWh van's payload, so check the plated figure on the exact van. It can tow up to 1,500kg.
 
 UK vans miss out on the pillarless side opening sold in left-hand-drive markets, and there's no through-load bulkhead for lengths of pipe or timber.
 
@@ -426,7 +434,7 @@ UK vans miss out on the pillarless side opening sold in left-hand-drive markets,
 
 In October 2026 Renault announced an updated Kangoo E-Tech with a 52kWh battery, up from 45kWh, a choice of 135hp or 155hp motors and 100kW DC charging, with 15 to 80 per cent in 30 minutes. Renault gave a provisional range of up to 354km (about 220 miles), pending homologation, depending on the version.
 
-Renault's current UK brochure, for model year 27 and dated 26 October 2026, lists the E-Tech with the 52kWh battery, a 155hp motor, up to 214 miles on the official WLTP test and DC charging at up to 100kW, with 20 to 80 per cent in 30 minutes on a 100kW public charger. Parts of it haven't caught up: one page still says up to 190 miles, and its charging-time notes still refer to a 44kWh battery and to the older 80kW-charging van. Renault's price guide, valid from 3 November 2026, lists model-year-26.5 and model-year-27 Kangoo E-Tech vans at the same prices, without saying which battery each has. The older 45kWh van charged at up to 80kW, so check which van you're quoted. Renault also announced vehicle-to-load (V2L) power, but we couldn't confirm it on UK vans, or whether the Nissan and Mercedes versions get the same upgrade.
+Renault's current UK brochure, for model year 27 and dated 26 October 2026, lists the E-Tech with the 52kWh battery, a 155hp motor, up to 214 miles on the official WLTP test and DC charging at up to 100kW. Its charging table gives 30 minutes for 20 to 80 per cent on a 100kW charger, but the table's footnote says its times are for the older 80kW van, and Renault's October announcement said 15 to 80 per cent in 30 minutes, so treat the charge time as unconfirmed. Other parts haven't caught up either: one page still says up to 190 miles, and the same charging table still lists a 44kWh battery. Renault's price guide, valid from 3 November 2026, lists model-year-26.5 and model-year-27 Kangoo E-Tech vans at the same prices, without saying which battery each has. The older 45kWh van charged at up to 80kW, so check which van you're quoted. Renault also announced vehicle-to-load (V2L) power, but we couldn't confirm it on UK vans, or whether the Nissan and Mercedes versions get the same upgrade.
 
 On the old 45kWh van, a long-term test managed around 130 miles in winter, dipping to about 100 miles in freezing weather, and around 140 miles as spring arrived. Expect more from the new battery, but we haven't seen tested figures. A heat pump is standard, which helps in the cold. More in our [charging guide](/guides/charging-an-electric-van/).
 
@@ -444,7 +452,7 @@ This is where the Renault badge loses out. The van warranty is three years or 10
 
 ### Which version to buy
 
-The long LL. It has more space and more payload, and the government's grant list puts the long-wheelbase Kangoo E-Tech on its large-van list, with a discount of up to £5,000, while the medium-wheelbase version is on the small-van list at up to £2,500. See our [grants and tax guide](/guides/grants-and-tax/).
+The long LL. It has more space and, going by the 45kWh van, more payload, and the government's grant list puts the long-wheelbase Kangoo E-Tech on its large-van list, with a discount of up to £5,000, while the medium-wheelbase version is on the small-van list at up to £2,500. See our [grants and tax guide](/guides/grants-and-tax/).
 
 ### Alternatives
 

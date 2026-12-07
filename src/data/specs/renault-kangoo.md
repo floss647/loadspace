@@ -1,15 +1,15 @@
 ---
 van: renault-kangoo
 title: "Renault Kangoo E-Tech specs"
-summary: "Load space, payload, range and charging for each Kangoo E-Tech panel van, with standard kit and option prices from Renault UK's own price guide and brochure."
+summary: "Load space, weights, range and charging for each Kangoo E-Tech panel van, with standard kit and option prices from Renault UK's own price guide and brochure."
 date: 2026-11-01T09:00:00Z
 sourceLabel: "Renault UK van price guide, 3 November 2026, and Kangoo brochure (model year 27), 26 October 2026"
 tables:
   - title: "Range and weight"
-    head: ["Version", "Official range", "Payload (worked out)", "Gross weight", "Towing (braked)"]
+    head: ["Version", "Official range", "Gross weight", "Towing (braked)"]
     rows:
-      - ["ML19 panel van (medium wheelbase)", "Up to 214 miles", "608kg", "2,230kg", "1,500kg"]
-      - ["LL21 panel van (long wheelbase)", "Up to 214 miles", "764 to 784kg", "2,510kg", "1,500kg"]
+      - ["ML19 panel van (medium wheelbase)", "Up to 214 miles", "2,230kg", "1,500kg"]
+      - ["LL21 panel van (long wheelbase)", "Up to 214 miles", "2,510kg", "1,500kg"]
   - title: "Load space"
     head: ["", "ML19", "LL21"]
     rows:
@@ -20,7 +20,6 @@ tables:
     rows:
       - ["Battery", "52kWh lithium-ion, with cooling system"]
       - ["Rapid charging (DC)", "Up to 100kW"]
-      - ["Rapid charge, 20 to 80%", "30 minutes (100kW charger)"]
       - ["Home and depot charging (AC)", "Up to 22kW"]
       - ["Motor", "115kW (155hp)"]
       - ["Battery warranty", "8 years or 100,000 miles"]
@@ -28,34 +27,29 @@ tables:
       - ["Top speed", "83mph"]
 notes:
   - "Renault quotes a single official (WLTP) range of up to 214 miles for the Kangoo E-Tech, without splitting it by version."
-  - "These figures are for the model-year-27 Kangoo E-Tech in Renault UK's brochure dated 26 October 2026. Parts of that brochure haven't been updated: one page still says up to 190 miles, and its charging-time page still refers to a 44kWh battery and to the older 80kW-charging van. We show the figures from its specification table."
+  - "These figures are for the model-year-27 Kangoo E-Tech in Renault UK's brochure dated 26 October 2026. Parts of that brochure haven't been updated: one page still says up to 190 miles, and its charging-time page still refers to a 44kWh battery and to the older 80kW-charging van, so we don't show its charging times. We show the figures from its specification table."
   - "Renault's price guide lists model-year-26.5 and model-year-27 Kangoo E-Tech vans at the same prices, without saying which battery each has, so check which van you're quoted."
-  - "Renault's current brochure gives weights but no payload row, so the payloads here are worked out from its gross and kerb weights. Check them with the dealer."
+  - "Renault's current brochure gives no payload, and its gross and kerb weights are the same as in its brochure for the 45kWh van, so we can't confirm the 52kWh van's payload. Check the plated figure with the dealer."
   - "Renault's price guide says the optional Rough Terrain Pack cuts payload by around 250kg."
   - "Renault also sells an LL21 Kangoo E-Tech crew van, which is not covered here."
 versions:
   - name: "ML19 panel van (medium wheelbase)"
     figures:
       range: "Up to 214 miles"
-      payload: "608kg"
       volume: "3.3m³"
       gross: "2,230kg"
       towing: "1,500kg"
       topSpeed: "83mph"
-      rapidTime: "30 minutes, 20 to 80% (100kW charger)"
   - name: "LL21 panel van (long wheelbase)"
     figures:
       range: "Up to 214 miles"
-      payload: "764 to 784kg"
       volume: "4.2m³"
       gross: "2,510kg"
       towing: "1,500kg"
       topSpeed: "83mph"
-      rapidTime: "30 minutes, 20 to 80% (100kW charger)"
 shared:
   battery: "52kWh"
   rapid: "Up to 100kW"
-  rapidTime: "30 minutes, 20 to 80% (100kW charger)"
   ac: "Up to 22kW"
   warranty: "8 years or 100,000 miles"
 archive: sources/renault-van-price-guide-2026-11.pdf
@@ -291,23 +285,6 @@ facts:
   - claim: "Kangoo E-Tech vans at the same prices"
     archive: sources/renault-van-price-guide-2026-11.pdf
     quote: "ML19 E-Tech Advance Panel Van MY27 0 electric 0.0 £26,850 £5,370 £32,220 £2,500 £360 £30,835"
-  - claim: "Renault's current brochure gives weights but no payload row"
-    archive: sources/renault-kangoo-van-brochure-2026-10.pdf
-    quote: "weights and loads (kg)* internal combustion engine electric version advance extra E-Tech max. gross vehicle weight 2,260 2,235 2,230 max. unladen kerb weight 1,464 1,434 1,622 max. trailer weight"
-  - claim: "608kg"
-    calc: "Brochure dated 26 October 2026 (p15), Medium Wheelbase, E-Tech: max. gross vehicle weight 2,230kg - max. unladen kerb weight 1,622kg = 608kg"
-  - claim: "764 to 784kg"
-    calc: "Brochure dated 26 October 2026 (p15), Long Wheelbase, E-Tech: gross vehicle weight 2,510kg; max. unladen kerb weight 1,726-1,746kg. 2,510 - 1,746 = 764kg; 2,510 - 1,726 = 784kg"
-  - claim: "20 to 80%"
-    archive: sources/renault-kangoo-van-brochure-2026-10.pdf
-    quote: "52 kWh battery(3) 44 kWh battery(3) 4hr 03 for 13 hr 02 for 30 mins for 1hr 21 for charging from charging from charging from charging from 20% to 80%"
-  - claim: "30 minutes"
-    archive: sources/renault-kangoo-van-brochure-2026-10.pdf
-    quote: "52 kWh battery(3) 44 kWh battery(3) 4hr 03 for 13 hr 02 for 30 mins for 1hr 21 for charging from charging from charging from charging from 20% to 80%"
-  - claim: "30 minutes, 20 to 80% (100kW charger)"
-    calc: "Renault's model-year-27 Kangoo brochure (p13) charging table, 'public fast charging point' column: 100 kW, 52 kWh battery(3), '30 mins for charging from 20% to 80%'. Its footnote says the figures are for the older EV45 DC80 kW van (see notes)"
-  - claim: "30 minutes (100kW charger)"
-    calc: "Renault's model-year-27 Kangoo brochure (p13) charging table, 'public fast charging point' column: 100 kW, 52 kWh battery(3), '30 mins for charging from 20% to 80%'. Its footnote says the figures are for the older EV45 DC80 kW van (see notes)"
   - claim: "2,230kg"
     archive: sources/renault-kangoo-van-brochure-2026-10.pdf
     quote: "max. gross vehicle weight 2,260 2,235 2,230"
@@ -354,4 +331,15 @@ facts:
   - claim: "around 250kg"
     archive: sources/renault-van-price-guide-2026-11.pdf
     quote: "Removes increase payload, payload will reduce by circa 250kg"
+  - claim: "Renault's current brochure gives no payload"
+    archive: sources/renault-kangoo-van-brochure-2026-10.pdf
+    quote: "weights and loads (kg)* internal combustion engine electric version advance extra E-Tech max. gross vehicle weight 2,260 2,235 2,230 max. unladen kerb weight 1,464 1,434 1,622 max. trailer weight"
+  - claim: "its gross and kerb weights are the same as in its brochure for the 45kWh van"
+    calc: "Both brochures give the E-Tech max. gross vehicle weight 2,230kg (ML) and 2,510kg (LL), and max. unladen kerb weight 1,622kg (ML) and 1,726-1,746kg (LL); the older one (sources/renault-kangoo-van-brochure-2026-06.pdf) is for the 45kWh battery"
+  - claim: "its brochure for the 45kWh van"
+    archive: sources/renault-kangoo-van-brochure-2026-06.pdf
+    quote: "45 kWh lithium-ion battery with cooling system"
+  - claim: "so we can't confirm the 52kWh van's payload"
+    archive: sources/renault-kangoo-van-brochure-2026-10.pdf
+    quote: "52 kWh lithium-ion battery with cooling system"
 ---
