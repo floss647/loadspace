@@ -3,14 +3,14 @@ layout: ../../layouts/Review.astro
 title: "Renault Kangoo E-Tech review"
 van: renault-kangoo
 date: 2026-10-30T08:00:00Z
-summary: "The van the Nissan and Mercedes versions are built from: sensibly sized, with a reputation for a smooth, comfortable drive. Renault's current UK brochure is for the updated 52kWh van, with up to 214 miles and 100kW charging, but the van warranty is shorter than the Nissan twin's."
+summary: "Shares its underpinnings with the Nissan Townstar EV and Mercedes eCitan: sensibly sized, with a reputation for a smooth, comfortable drive. Renault's current UK brochure is for the updated 52kWh van, with up to 214 miles and 100kW charging, but the van warranty is shorter than the Nissan twin's."
 specs:
   price: "£26,850"
   range: "214 miles (52kWh van)"
   charging: "100kW (52kWh van)"
   payload: "Not confirmed (Renault's model-year-27 brochure gives no payload, and its weights are unchanged from the 45kWh van's)"
   batteryWarranty: "8 years or 100,000 miles"
-verdict: "The Kangoo E-Tech is a capable, likeable small electric van for local work, with a reputation for a smooth, comfortable drive and a load bay of more than 4 cubic metres in the long version. Renault's current UK brochure is for the updated 52kWh van, with faster 100kW charging, but its price guide doesn't say which battery each van has, and the road reports so far are for the older 45kWh van. Renault's three-year van warranty looks thin next to the five years Nissan gives the same van. Buy the long LL version for the extra space and, going by the 45kWh van, more payload, but get a quote on the Townstar EV first."
+verdict: "The Kangoo E-Tech is a capable, likeable small electric van for local work, with a reputation for a smooth, comfortable drive and a load bay of more than 4 cubic metres in the long version. Renault's current UK brochure is for the updated 52kWh van, with faster 100kW charging, but its price guide doesn't say which battery each van has, and the road tests we've drawn on are of the older 45kWh van. Renault's three-year van warranty looks thin next to the five years Nissan gives the same van. Buy the long LL version for the extra space and, going by the 45kWh van, more payload, but get a quote on the Townstar EV first."
 good: ["Smooth, comfortable drive, judging by tests of the 45kWh van", "Heat pump as standard on the 45kWh van", "Long LL van has 4.2 cubic metres and is on the large-van grant list"]
 bad: ["Three-year van warranty, where the Nissan twin gets five", "Charge time for the 52kWh van not yet confirmed by Renault UK", "No through-load bulkhead or pillarless side door in the UK"]
 factCheck:
@@ -76,7 +76,7 @@ facts:
   - claim: "but its price guide doesn't say which battery each van has"
     archive: sources/renault-van-price-guide-2026-11.pdf
     quote: "ML19 E-Tech Advance Panel Van MY27 0 electric 0.0 £26,850 £5,370 £32,220 £2,500 £360 £30,835"
-  - claim: "and the road reports so far are for the older 45kWh van"
+  - claim: "and the road tests we've drawn on are of the older 45kWh van"
     source: https://www.autoexpress.co.uk/renault/kangoo/361718/renault-kangoo-e-tech-long-term-test-surprisingly-sophisticated-small
     quote: "Power for the pair comes from a 120bhp electric motor connected to a 45kWh battery"
   - claim: "the van warranty is shorter than the Nissan twin's"
@@ -107,10 +107,10 @@ facts:
   - claim: "Renault builds it in France, at Maubeuge"
     source: https://media.renault.com/renault-kangoo-van-and-renault-kangoo-improvements-in-range-and-performance-with-new-onboard-technologies/?lang=eng
     quote: "have been built at the Maubeuge plant"
-  - claim: "the three share their underpinnings"
+  - claim: "it shares its underpinnings with the"
     source: https://www.parkers.co.uk/vans-pickups/nissan/townstar/2023-townstar-ev-review/
     quote: "the Townstar is a collaborative effort that shares its underpinnings with the latest Renault Kangoo and Mercedes Citan"
-  - claim: "the same body"
+  - claim: "the eCitan shares its body too"
     source: https://www.autoexpress.co.uk/renault/kangoo/361718/renault-kangoo-e-tech-long-term-test-surprisingly-sophisticated-small
     quote: "because they share the same bodyshell and running gear"
   # Load area and payload
@@ -215,10 +215,10 @@ facts:
     source: https://media.renault.com/renault-kangoo-van-and-renault-kangoo-improvements-in-range-and-performance-with-new-onboard-technologies/?lang=eng
     quote: "Renault Kangoo VAN and Kangoo E-Tech electric also maintain their heat pump"
   # On the road
-  - claim: "Published road tests so far are of the older 45kWh van"
+  - claim: "The road tests we've drawn on are of the older 45kWh van"
     source: https://www.autoexpress.co.uk/renault/kangoo/361718/renault-kangoo-e-tech-long-term-test-surprisingly-sophisticated-small
     quote: "Power for the pair comes from a 120bhp electric motor connected to a 45kWh battery"
-  - claim: "Published road tests so far are of the older"
+  - claim: "The road tests we've drawn on are of the older"
     source: https://www.parkers.co.uk/vans-pickups/renault/kangoo/2022-e-tech-review/
     quote: "03 October 2024"
   - claim: "a reputation for being smooth, easy to drive and comfortable"
@@ -425,11 +425,11 @@ facts:
     quote: "44 kWh battery(3) 44 kWh battery(3) 52 kWh battery(3) 44 kWh battery(3)"
 ---
 
-The Kangoo E-Tech is the electric version of Renault's small van, and it's the van the [Nissan Townstar EV](/vans/nissan-townstar/) and [Mercedes-Benz eCitan](/vans/mercedes-benz-citan/) are based on. Renault builds it in France, at Maubeuge, and the three share their underpinnings and the same body. So the real question is which badge gives you the best price, warranty and dealer.
+The Kangoo E-Tech is the electric version of Renault's small van, and it shares its underpinnings with the [Nissan Townstar EV](/vans/nissan-townstar/) and [Mercedes-Benz eCitan](/vans/mercedes-benz-citan/). Renault builds it in France, at Maubeuge, and the eCitan shares its body too. So the real question is which badge gives you the best price, warranty and dealer.
 
 ### Who it's for
 
-Trades, couriers and service fleets doing local and regional work. It's at its best around town, and long motorway days aren't its strength.
+Trades, couriers and service fleets doing local and regional work.
 
 ### Load area and payload
 
@@ -449,7 +449,7 @@ On the old 45kWh van, a long-term test managed around 130 miles in winter, dippi
 
 ### On the road
 
-Published road tests so far are of the older 45kWh van, so treat what follows as a guide to the new one. The Kangoo E-Tech has a reputation for being smooth, easy to drive and comfortable, with a quiet motor, though reports differ on how much road noise gets in at speed. On the 45kWh van, brake energy recovery was gentle: even the strongest setting wouldn't bring it to a stop, so there was no one-pedal driving. Renault says the updated van gets four levels of regenerative braking, up from three, chosen with paddles on the steering wheel, but Renault's current UK brochure still says three, so check on UK vans. No road test has yet said how strong the top setting is.
+The road tests we've drawn on are of the older 45kWh van, so treat what follows as a guide to the new one. The Kangoo E-Tech has a reputation for being smooth, easy to drive and comfortable, with a quiet motor, though reports differ on how much road noise gets in at speed. On the 45kWh van, brake energy recovery was gentle: even the strongest setting wouldn't bring it to a stop, so there was no one-pedal driving. Renault says the updated van gets four levels of regenerative braking, up from three, chosen with paddles on the steering wheel, but Renault's current UK brochure still says three, so check on UK vans.
 
 ### Cab and kit
 
