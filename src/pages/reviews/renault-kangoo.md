@@ -88,8 +88,8 @@ facts:
     archive: sources/renault-kangoo-van-brochure-2026-10.pdf
     quote: "Kangoo Van Long Wheelbase"
   - claim: "Heat pump as standard"
-    source: https://www.autoexpress.co.uk/renault/kangoo/van
-    quote: "it comes with a heat pump as standard"
+    source: https://www.autoexpress.co.uk/renault/kangoo/361718/renault-kangoo-e-tech-long-term-test-surprisingly-sophisticated-small
+    quote: "this latest version gets a heat pump as standard"
   - claim: "Long LL van has 4.2 cubic metres"
     calc: "Renault's UK Kangoo brochure (sources/renault-kangoo-van-brochure-2026-10.pdf, p15) gives a load volume of 4,200 dm3 with a fixed bulkhead for the Kangoo Van Long Wheelbase: 4,200 dm3 = 4.2 cubic metres"
   - claim: "Long LL van has"
@@ -119,7 +119,10 @@ facts:
     quote: "Standard load volume: 3.3 cubic metres Renault Kangoo E-Tech LL load space dimensions: Maximum load length to bulkhead: 2,230mm Maximum load height: 1,215mm Maximum load width: 1,517mm Width between the wheelarches: 1,247mm Standard load volume: 4.2 cubic metres"
   - claim: "the standard ML has 3.3 cubic metres and the longer LL has 4.2 cubic metres"
     calc: "Renault's UK Kangoo brochure (sources/renault-kangoo-van-brochure-2026-10.pdf, p15) gives load volumes with a fixed bulkhead of 3,300 dm3 for the Medium Wheelbase van and 4,200 dm3 for the Long Wheelbase van: 3,300 dm3 = 3.3 cubic metres, 4,200 dm3 = 4.2 cubic metres"
-  - claim: "with a sliding door on each side"
+  - claim: "on the ML the right-hand one is a £250 option"
+    archive: sources/renault-van-price-guide-2026-11.pdf
+    quote: "Right side loading door O • - O • O • - O • £250"
+  - claim: "The LL has a sliding door on each side"
     source: https://www.autoexpress.co.uk/renault/kangoo/van
     quote: "the long-wheelbase version has twin sliding doors, one on either side"
   - claim: "It can tow up to 1,500kg"
@@ -206,8 +209,11 @@ facts:
     source: https://www.autoexpress.co.uk/renault/kangoo/361718/renault-kangoo-e-tech-long-term-test-surprisingly-sophisticated-small
     quote: "the van's range has taken a turn for the better, with 140 miles easily achievable on a full charge"
   - claim: "had a heat pump as standard"
-    source: https://www.autoexpress.co.uk/renault/kangoo/van
-    quote: "it comes with a heat pump as standard"
+    source: https://www.autoexpress.co.uk/renault/kangoo/361718/renault-kangoo-e-tech-long-term-test-surprisingly-sophisticated-small
+    quote: "this latest version gets a heat pump as standard"
+  - claim: "Renault says the updated van keeps it"
+    source: https://media.renault.com/renault-kangoo-van-and-renault-kangoo-improvements-in-range-and-performance-with-new-onboard-technologies/?lang=eng
+    quote: "Renault Kangoo VAN and Kangoo E-Tech electric also maintain their heat pump"
   # On the road
   - claim: "Published road tests so far are of the older 45kWh van"
     source: https://www.autoexpress.co.uk/renault/kangoo/361718/renault-kangoo-e-tech-long-term-test-surprisingly-sophisticated-small
@@ -236,7 +242,10 @@ facts:
   - claim: "Smooth, comfortable drive"
     source: https://www.parkers.co.uk/vans-pickups/renault/kangoo/2022-e-tech-review/
     quote: "Comfortable and easy to drive"
-  - claim: "even the strongest setting won't bring it to a stop"
+  - claim: "On the 45kWh van, brake energy recovery was gentle"
+    source: https://www.autoexpress.co.uk/renault/kangoo/361718/renault-kangoo-e-tech-long-term-test-surprisingly-sophisticated-small
+    quote: "Power for the pair comes from a 120bhp electric motor connected to a 45kWh battery"
+  - claim: "even the strongest setting wouldn't bring it to a stop"
     source: https://www.parkers.co.uk/vans-pickups/renault/kangoo/2022-e-tech-review/
     quote: "Even in the strongest setting, there isn't enough engine braking to take the Kangoo to a standstill"
   - claim: "Renault says the updated van gets four levels of regenerative braking, up from three"
@@ -251,7 +260,7 @@ facts:
   - claim: "chosen with paddles on the steering wheel"
     source: https://media.renault.com/renault-kangoo-van-and-renault-kangoo-improvements-in-range-and-performance-with-new-onboard-technologies/?lang=eng
     quote: "The new steering wheel paddles allow the driver to select the required level directly"
-  - claim: "so there's no one-pedal driving"
+  - claim: "so there was no one-pedal driving"
     source: https://www.autoexpress.co.uk/renault/kangoo/van
     quote: "No one-pedal driving for EV"
   # Cab and kit
@@ -424,7 +433,7 @@ Trades, couriers and service fleets doing local and regional work. It's at its b
 
 ### Load area and payload
 
-There are two lengths: the standard ML has 3.3 cubic metres and the longer LL has 4.2 cubic metres, with a sliding door on each side. On the 45kWh van, oddly, the longer van carried more, because it gets a heavier-duty rear axle that the short electric van can't have, according to Parkers.
+There are two lengths: the standard ML has 3.3 cubic metres and the longer LL has 4.2 cubic metres. The LL has a sliding door on each side; on the ML the right-hand one is a £250 option. On the 45kWh van, oddly, the longer van carried more, because it gets a heavier-duty rear axle that the short electric van can't have, according to Parkers.
 
 Renault's current UK brochure no longer gives payloads, and its gross and kerb weights are unchanged from its brochure for the 45kWh van, which rated that van at 608kg (ML) and 764kg (LL). We can't confirm the 52kWh van's payload, so check the plated figure on the exact van. It can tow up to 1,500kg.
 
@@ -436,11 +445,11 @@ In October 2026 Renault announced an updated Kangoo E-Tech with a 52kWh battery,
 
 Renault's current UK brochure, for model year 27 and dated 26 October 2026, lists the E-Tech with the 52kWh battery, a 155hp motor, up to 214 miles on the official WLTP test and DC charging at up to 100kW. Its charging table gives 30 minutes for 20 to 80 per cent on a 100kW charger, but the table's footnote says its times are for the older 80kW van, and Renault's October announcement said 15 to 80 per cent in 30 minutes, so treat the charge time as unconfirmed. Other parts haven't caught up either: one page still says up to 190 miles, and the same charging table still lists a 44kWh battery. Renault's price guide, valid from 3 November 2026, lists model-year-26.5 and model-year-27 Kangoo E-Tech vans at the same prices, without saying which battery each has. The older 45kWh van charged at up to 80kW, so check which van you're quoted. Renault also announced vehicle-to-load (V2L) power, but we couldn't confirm it on UK vans, or whether the Nissan and Mercedes versions get the same upgrade.
 
-On the old 45kWh van, a long-term test managed around 130 miles in winter, dipping to about 100 miles in freezing weather, and around 140 miles as spring arrived. Expect more from the new battery, but we haven't seen tested figures. The 45kWh van had a heat pump as standard, which helps in the cold; Renault's current brochure doesn't mention one. More in our [charging guide](/guides/charging-an-electric-van/).
+On the old 45kWh van, a long-term test managed around 130 miles in winter, dipping to about 100 miles in freezing weather, and around 140 miles as spring arrived. Expect more from the new battery, but we haven't seen tested figures. The 45kWh van had a heat pump as standard, which helps in the cold. Renault says the updated van keeps it, but its current UK brochure doesn't mention one, so check on UK vans. More in our [charging guide](/guides/charging-an-electric-van/).
 
 ### On the road
 
-Published road tests so far are of the older 45kWh van, so treat what follows as a guide to the new one. The Kangoo E-Tech has a reputation for being smooth, easy to drive and comfortable, with a quiet motor, though reports differ on how much road noise gets in at speed. The brake energy recovery is gentle: even the strongest setting won't bring it to a stop, so there's no one-pedal driving. Renault says the updated van gets four levels of regenerative braking, up from three, chosen with paddles on the steering wheel, but Renault's current UK brochure still says three, so check on UK vans. No road test has yet said how strong the top setting is.
+Published road tests so far are of the older 45kWh van, so treat what follows as a guide to the new one. The Kangoo E-Tech has a reputation for being smooth, easy to drive and comfortable, with a quiet motor, though reports differ on how much road noise gets in at speed. On the 45kWh van, brake energy recovery was gentle: even the strongest setting wouldn't bring it to a stop, so there was no one-pedal driving. Renault says the updated van gets four levels of regenerative braking, up from three, chosen with paddles on the steering wheel, but Renault's current UK brochure still says three, so check on UK vans. No road test has yet said how strong the top setting is.
 
 ### Cab and kit
 
