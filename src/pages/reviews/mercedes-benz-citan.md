@@ -15,7 +15,7 @@ good: ["Plenty of safety kit as standard", "Smarter cabin than its twins", "Unli
 bad: ["Highest starting price of the three twins", "176-mile official range", "Modest payloads"]
 factCheck:
   by: "independent fact-checker"
-  date: 2026-10-30
+  date: 2026-12-07
 sources:
   - sources/mercedes-ecitan-price-list-2025-01.pdf
   - https://www.autoexpress.co.uk/mercedes/citan
