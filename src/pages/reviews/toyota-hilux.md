@@ -19,7 +19,7 @@ factCheck:
 sources:
   - https://www.toyota.co.uk/new-cars/hilux
   - https://www.toyota.co.uk/owners/toyota-warranty
-  - https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/261012-Toyota-Media-Site-price-list.pdf
+  - https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/261201-Toyota-Media-Site-Price-List.pdf
   - https://media.toyota.co.uk/the-all-new-toyota-hilux-model-range-and-prices-revealed/
   - https://media.toyota.co.uk/tailor-made-for-business-all-new-toyota-hilux-now-available-with-two-seat-conversion/
   - https://www.autoexpress.co.uk/toyota/hilux/bev
@@ -62,7 +62,7 @@ facts:
     source: https://www.autoexpress.co.uk/toyota/hilux/bev
     quote: "10-year/100,000-mile service-activated warranty"
   - claim: "59.2kWh"
-    source: https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/261012-Toyota-Media-Site-price-list.pdf
+    source: https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/261201-Toyota-Media-Site-Price-List.pdf
     quote: "Icon Double Cab Electric 59.2 kWh Auto HE1 F1T 196 hp 0 g/km 4% LCV £ 360 £ 47,170.00 £ 9,434.00"
   - claim: "the battery sits inside the chassis rails"
     source: https://www.autoexpress.co.uk/toyota/hilux/bev
@@ -167,19 +167,19 @@ facts:
     source: https://www.gov.uk/plug-in-vehicle-grants/vans
     quote: "Maxus E Terron 9 Luxury"
   - claim: "£47,170"
-    calc: "Toyota UK price list effective from 1 October 2026 (https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/261012-Toyota-Media-Site-price-list.pdf), All-New Hilux Electric, Icon Double Cab (model code HE1 F1T): Basic Price £47,170.00, VAT £9,434.00, list price £56,604.00; the grant is deducted only in a separate 'On the Road with OZEV GRANT' column, so the basic price is before VAT and before the grant. £47,170.00 = £47,170, the lowest basic price of the four electric versions listed."
+    calc: "Toyota UK price list effective from 1 December 2026 (https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/261201-Toyota-Media-Site-Price-List.pdf), All-New Hilux Electric, Icon Double Cab (model code HE1 F1T): Basic Price £47,170.00, VAT £9,434.00, list price £56,604.00; the grant is deducted only in a separate 'On the Road with OZEV GRANT' column, so the basic price is before VAT and before the grant. £47,170.00 = £47,170, the lowest basic price of the four electric versions listed."
   - claim: "for the Icon double cab"
-    source: https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/261012-Toyota-Media-Site-price-list.pdf
+    source: https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/261201-Toyota-Media-Site-Price-List.pdf
     quote: "Icon Double Cab Electric 59.2 kWh Auto HE1 F1T 196 hp 0 g/km 4% LCV £ 360 £ 47,170.00 £ 9,434.00"
-  - claim: "Toyota's UK price list, effective from 1 October 2026"
-    source: https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/261012-Toyota-Media-Site-price-list.pdf
-    quote: "Toyota All-NEW Hilux Electric LCV PRICE LIST 2026 Model Year Price list effective from - 1st October 2026"
+  - claim: "Toyota's UK price list, effective from 1 December 2026"
+    source: https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/261201-Toyota-Media-Site-Price-List.pdf
+    quote: "New Toyota Hilux EV LCV PRICE LIST 2026 Model Year Price list effective from - 1st December 2026"
   - claim: "the Invincible is £49,545"
     calc: "Same price list: Invincible Double Cab Electric (HE1 F2T) Basic Price £49,545.00 = £49,545 ex VAT, before the grant."
   - claim: "The two-seat Icon is listed at £48,253"
     calc: "Same price list: Icon 2-seats Double Cab Electric (HE1 F3T) Basic Price £48,253.33, rounded to the nearest pound = £48,253 ex VAT, before the grant."
   - claim: "two-seat Icon is listed"
-    source: https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/261012-Toyota-Media-Site-price-list.pdf
+    source: https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/261201-Toyota-Media-Site-Price-List.pdf
     quote: "Icon 2-seats Double Cab Electric 59.2 kWh Auto HE1 F3T 196 hp 0 g/km £4,020.00 LCV £ 360 £ 48,253.33"
   - claim: "Toyota's own figures disagree on whether its quoted on-the-road price for the conversion includes the grant"
     calc: "Toyota's 6 August 2026 release (https://media.toyota.co.uk/tailor-made-for-business-all-new-toyota-hilux-now-available-with-two-seat-conversion/) says: 'Commercial vehicle on-the-road prices (excluding VAT) are from £36,815 for the Diesel 48V and £49,356 for the battery electric model, including a £5,000 discount funded by the Government's OZEV large electric van grant.' But in the 1 October 2026 price list, the Icon 2-seats electric (HE1 F3T) has On the Road £59,145.00, On the Road with OZEV grant £54,145.00, Maximum Reclaimable VAT £9,788.34 and Commercial Vehicle On Road £49,356.66; £59,145.00 - £9,788.34 = £49,356.66, so the list's £49,356 figure is before the grant, not after it."
@@ -282,4 +282,4 @@ The [Isuzu D-Max EV](/vans/isuzu-d-max/) carries over a tonne and tows 3.5 tonne
 
 ### Price
 
-Toyota's UK price list, effective from 1 October 2026, starts the electric Hilux at £47,170 excluding VAT and before the grant, for the Icon double cab; the Invincible is £49,545. On the road with VAT, Toyota gives £57,845 for the Icon and £60,695 for the Invincible, both before the £5,000 Plug-in Van Grant. Both electric trims are on the government's approved list for the Plug-in Van Grant. The two-seat Icon is listed at £48,253 excluding VAT and before the grant. Toyota's own figures disagree on whether its quoted on-the-road price for the conversion includes the grant, so ask for a written breakdown.
+Toyota's UK price list, effective from 1 December 2026, starts the electric Hilux at £47,170 excluding VAT and before the grant, for the Icon double cab; the Invincible is £49,545. On the road with VAT, Toyota gives £57,845 for the Icon and £60,695 for the Invincible, both before the £5,000 Plug-in Van Grant. Both electric trims are on the government's approved list for the Plug-in Van Grant. The two-seat Icon is listed at £48,253 excluding VAT and before the grant. Toyota's own figures disagree on whether its quoted on-the-road price for the conversion includes the grant, so ask for a written breakdown.

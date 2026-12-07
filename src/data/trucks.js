@@ -33,7 +33,7 @@ export const TRUCKS = [
   t('FUSO', 'eCanter', 'light', 'The longest-running electric light truck in the UK, sold through Mercedes-Benz truck dealers. Payload of up to about 4.5 tonnes depending on body.'),
   t('Iveco', 'eDaily (up to 7.2t)', 'light', 'The heaviest versions of the eDaily van range, built as chassis cabs for bodies like tippers and Lutons.'),
   t('Magtec', 'MEV75', 'light', 'A UK-built 7.5-tonne electric truck on an Isuzu-based chassis, with a choice of 80, 120 or 160kWh batteries.'),
-  t('Yutong', 'T75e', 'light', 'A new 7.5-tonne electric truck imported by Pelican Engineering, with up to about 180 miles of official range.'),
+  t('Yutong', 'TE7', 'light', 'A 7.5-tonne electric truck imported by Pelican Engineering, with up to about 180 miles of official range.'),
 
   // Medium
   t('DAF', 'XB Electric', 'medium', "DAF's smallest electric truck, for city and regional distribution from around 12 tonnes. DAF was reported to lead the UK electric truck market in early 2026."),

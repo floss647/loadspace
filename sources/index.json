@@ -286,5 +286,37 @@
     "received": "2026-11-11",
     "via": "Supplied by the editor, downloaded from Fiat Professional's UK website",
     "sha256": "af19941bb83f64915ddfd7efad9e726df65c2f34882170898e5b0185561a6a1d"
+  },
+  "renault-van-price-guide-2026-11.pdf": {
+    "title": "Renault Van Price eGuide (includes Kangoo E-Tech and Master E-Tech)",
+    "publisher": "renault.co.uk",
+    "effective": "valid from 3 November 2026",
+    "received": "2026-12-07",
+    "via": "Downloaded from the maker's UK website by our fact-checker (honest user agent)",
+    "sha256": "6ec2f9072a7dcb945457241da4d7c048a0a00230aafb0c42cd28fa0ceb2d54fe"
+  },
+  "toyota-uk-price-list-all-models-2026-12.pdf": {
+    "title": "Toyota UK media site price list, all models (includes Proace City Electric, Proace Max Electric, Hilux Electric)",
+    "publisher": "media.toyota.co.uk",
+    "effective": "1 December 2026",
+    "received": "2026-12-07",
+    "via": "Downloaded from the maker's UK website by our fact-checker (honest user agent)",
+    "sha256": "9296dc8c202219b61d20292d2fafb427db3765c9321b4d2df434f092b617e0cc"
+  },
+  "ford-transit-price-list-2026-11.pdf": {
+    "title": "Ford Transit 27MY UK price list, revised (includes E-Transit)",
+    "publisher": "ford.co.uk",
+    "effective": "6 November 2026",
+    "received": "2026-12-07",
+    "via": "Downloaded from the maker's UK website by our fact-checker (honest user agent)",
+    "sha256": "2e070d6e89961a72c8d04c38a9830e6a60378877d96aa6848b1f49b2487c5cd8"
+  },
+  "renault-kangoo-van-brochure-2026-10.pdf": {
+    "title": "Renault Kangoo Van eBrochure",
+    "publisher": "renault.co.uk",
+    "effective": "26 October 2026 (model year 27)",
+    "received": "2026-12-07",
+    "via": "Downloaded from the maker's UK website by our fact-checker (honest user agent)",
+    "sha256": "3bebdc60230bfaba5388c4de7a194ff8987841f200633ff0c9a4200811594a5f"
   }
 }
