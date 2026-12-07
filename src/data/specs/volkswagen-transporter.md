@@ -2,18 +2,18 @@
 van: volkswagen-transporter
 title: "Volkswagen e-Transporter specs"
 summary: "Load space, payload, range, towing and charging for each e-Transporter panel van, with standard kit and options, from Volkswagen UK's own brochure and price list."
-date: 2026-11-01T09:00:00Z
-sourceLabel: "Volkswagen UK Transporter brochure, 20 July 2026, including its price list (prices valid from January 2026)"
+date: 2026-12-07T09:00:00Z
+sourceLabel: "Volkswagen UK Transporter brochure (data correct at 1 October 2026), including its price list issued 3 November 2026 (prices valid from 3 November 2026)"
 tables:
   - title: "Range, payload and weight"
     head: ["Version", "Trims", "Official range", "Payload", "Gross weight", "Top speed"]
     rows:
-      - ["SWB, 136PS", "Commerce Plus, Commerce Pro", "224.9 to 225.6 miles", "1,071 to 1,076kg", "3,225kg", "70mph"]
-      - ["SWB, 218PS", "Commerce Pro, Commerce Pro S", "213.1 to 213.8 miles", "1,026 to 1,071kg", "3,225kg", "93mph"]
-      - ["SWB, 286PS", "Commerce Pro S", "213.1 miles", "1,026kg", "3,225kg", "93mph"]
-      - ["LWB, 136PS", "Commerce Plus, Commerce Pro", "221.8 to 223.1 miles", "1,151 to 1,156kg", "3,350kg", "70mph"]
-      - ["LWB, 218PS", "Commerce Pro", "210.6 miles", "1,151kg", "3,350kg", "93mph"]
-      - ["LWB, 218PS or 286PS", "Commerce Pro S", "210.0 miles", "Not confirmed (see notes)", "Not confirmed (see notes)", "93mph"]
+      - ["SWB, 136PS", "Commerce Plus, Commerce Pro", "231.8 to 232.4 miles", "1,076 to 1,081kg", "3,225kg", "70mph"]
+      - ["SWB, 218PS", "Commerce Pro, Commerce Pro S", "220.6 miles", "1,030 to 1,076kg", "3,225kg", "93mph"]
+      - ["SWB, 286PS", "Commerce Pro S", "220.6 miles", "1,030kg", "3,225kg", "93mph"]
+      - ["LWB, 136PS", "Commerce Plus, Commerce Pro", "228.7 to 229.3 miles", "1,153 to 1,158kg", "3,350kg", "70mph"]
+      - ["LWB, 218PS", "Commerce Pro", "217.5 miles", "1,153kg", "3,350kg", "93mph"]
+      - ["LWB, 218PS or 286PS", "Commerce Pro S", "217.5 miles", "Not confirmed (see notes)", "Not confirmed (see notes)", "93mph"]
   - title: "Load space"
     head: ["", "SWB", "LWB"]
     rows:
@@ -31,24 +31,23 @@ tables:
     rows:
       - ["Battery", "70kWh"]
       - ["Rapid charging (DC)", "Up to 125kW"]
-      - ["Rapid charge, 10 to 80%", "29 minutes"]
+      - ["Rapid charge, 10 to 80%", "34 minutes"]
       - ["Home and depot charging (AC)", "Up to 11kW, 0 to 100% in 7.1 hours"]
       - ["7.4kW wallbox, 0 to 100%", "10.5 hours"]
       - ["Battery warranty", "8 years or 100,000 miles (at least 70% capacity)"]
       - ["Towing (braked)", "2,300kg"]
       - ["Gross train weight", "5,350kg"]
 notes:
-  - "Some Commerce Pro S vans are Model Year 2025 stock with a 65kWh battery. VW's brochure only gives figures for the 70kWh battery."
   - "VW's kerb weights don't include a driver, so the driver's weight comes out of the payload. Options and accessories also reduce payload."
-  - "VW's weights for the long-wheelbase Commerce Pro S don't add up: it lists a 3,225kg gross weight and a 2,245kg kerb weight, which leaves 980kg, but gives the payload as 1,105kg. We've left its payload and gross weight out until VW confirms them, so check both with the dealer."
+  - "VW's weights for the long-wheelbase Commerce Pro S don't add up: it lists a 3,225kg gross weight and a 2,242kg kerb weight, which leaves 983kg, but gives the payload as 1,108kg. We've left its payload and gross weight out until VW confirms them, so check both with the dealer."
   - "VW's weights table calls the entry-level electric van 'Commerce' and gives the long-wheelbase Commerce Pro a T32 code. The price list sells the entry-level electric van as Commerce Plus and codes long-wheelbase vans T34, so we've matched the weights by trim and wheelbase."
   - "Towing is also limited by the gross train weight, so a fully loaded van can't tow the full braked trailer weight."
 versions:
   - name: "SWB, 136PS"
     figures:
-      range: "224.9 to 225.6 miles"
+      range: "231.8 to 232.4 miles"
       battery: "70kWh"
-      payload: "1,071 to 1,076kg"
+      payload: "1,076 to 1,081kg"
       volume: "5.8m³"
       loadLength: "2,602mm"
       loadWidth: "1,392mm"
@@ -57,9 +56,9 @@ versions:
       topSpeed: "70mph"
   - name: "SWB, 218PS or 286PS"
     figures:
-      range: "213.1 to 213.8 miles"
+      range: "220.6 miles"
       battery: "70kWh"
-      payload: "1,026 to 1,071kg"
+      payload: "1,030 to 1,076kg"
       volume: "5.8m³"
       loadLength: "2,602mm"
       loadWidth: "1,392mm"
@@ -68,9 +67,9 @@ versions:
       topSpeed: "93mph"
   - name: "LWB, 136PS"
     figures:
-      range: "221.8 to 223.1 miles"
+      range: "228.7 to 229.3 miles"
       battery: "70kWh"
-      payload: "1,151 to 1,156kg"
+      payload: "1,153 to 1,158kg"
       volume: "6.8m³"
       loadLength: "3,002mm"
       loadWidth: "1,392mm"
@@ -79,9 +78,9 @@ versions:
       topSpeed: "70mph"
   - name: "LWB, 218PS, Commerce Pro"
     figures:
-      range: "210.6 miles"
+      range: "217.5 miles"
       battery: "70kWh"
-      payload: "1,151kg"
+      payload: "1,153kg"
       volume: "6.8m³"
       loadLength: "3,002mm"
       loadWidth: "1,392mm"
@@ -90,7 +89,7 @@ versions:
       topSpeed: "93mph"
   - name: "LWB, Commerce Pro S (218PS or 286PS)"
     figures:
-      range: "210.0 miles"
+      range: "217.5 miles"
       battery: "70kWh"
       volume: "6.8m³"
       loadLength: "3,002mm"
@@ -100,11 +99,11 @@ versions:
 shared:
   battery: "70kWh"
   rapid: "Up to 125kW"
-  rapidTime: "29 minutes, 10 to 80%"
+  rapidTime: "34 minutes, 10 to 80%"
   ac: "Up to 11kW, 0 to 100% in 7.1 hours"
   warranty: "8 years or 100,000 miles (at least 70% capacity)"
   train: "5,350kg"
-archive: sources/vw-transporter-brochure-2026-07.pdf
+archive: sources/vw-transporter-brochure-2026-10.pdf
 equipment:
   - trim: "Commerce Plus"
     groups:
@@ -667,170 +666,170 @@ factCheck:
   date: 2026-11-01
 facts:
   - claim: "20 July 2026"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "Issue: 20 July 2026"
   - claim: "70kWh"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "T32 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.8 225.6"
   - claim: "136PS"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "T32 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.8 225.6"
   - claim: "218PS"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "218PS 70 kWh Electric 1-Speed Automatic 218 0 2.6 213.8"
   - claim: "286PS"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "286PS 70 kWh Electric 1-Speed Automatic 286 0 2.6 213.1"
   - claim: "218PS or 286PS"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "T32 218PS 70 kWh Electric 1-Speed Automatic 218 0 2.6 213.1 303.2 (488) 8.6 93 286PS 70 kWh Electric 1-Speed Automatic 286 0 2.6 213.1"
   - claim: "224.9 to 225.6 miles"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "PV Electric Commerce Plus - short wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.8 225.6 315.0 (507) 12.8 70 PV Electric Commerce Plus - long wheelbase T34 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.7 223.1 306.3 (493) 12.8 70 PV Electric Commerce Pro - short wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.8 224.9"
   - claim: "221.8 to 223.1 miles"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "T34 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.7 223.1 306.3 (493) 12.8 70 PV Electric Commerce Pro - short wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.8 224.9 314.4 (506) 12.8 70 218PS 70 kWh Electric 1-Speed Automatic 218 0 2.6 213.8 307.6 (495) 8.6 93 PV Electric Commerce Pro - long wheelbase T34 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.7 221.8"
   - claim: "213.1 to 213.8 miles"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "218PS 70 kWh Electric 1-Speed Automatic 218 0 2.6 213.8 307.6 (495) 8.6 93 PV Electric Commerce Pro - long wheelbase T34 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.7 221.8 305.1 (491) 12.8 70 218PS 70 kWh Electric 1-Speed Automatic 218 0 2.6 210.6 298.3 (480) 8.6 93 PV Electric Commerce Pro S - short wheelbase T32 218PS 70 kWh Electric 1-Speed Automatic 218 0 2.6 213.1"
   - claim: "213.1 miles"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "286PS 70 kWh Electric 1-Speed Automatic 286 0 2.6 213.1"
   - claim: "210.0 miles"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "286PS 70 kWh Electric 1-Speed Automatic 286 0 2.5 210.0"
   - claim: "70mph"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "T32 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.8 225.6 315.0 (507) 12.8 70"
   - claim: "93mph"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "218PS 70 kWh Electric 1-Speed Automatic 218 0 2.6 213.8 307.6 (495) 8.6 93"
   - claim: "1,071 to 1,076kg"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "PV Electric Commerce - short wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,149 1,076 PV Electric Commerce - long wheelbase T34 136PS 70 kWh Electric 1-Speed Automatic 3,350 1,525 / 2,000 2,300 5,350 2,194 1,156 PV Electric Commerce Pro - short wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,154 1,071"
   - claim: "1,151 to 1,156kg"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "T34 136PS 70 kWh Electric 1-Speed Automatic 3,350 1,525 / 2,000 2,300 5,350 2,194 1,156 PV Electric Commerce Pro - short wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,154 1,071 218PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,154 1,071 PV Electric Commerce Pro - long wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 3,350 1,525 / 2,000 2,300 5,350 2,199 1,151"
   - claim: "1,026 to 1,071kg"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "218PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,154 1,071 PV Electric Commerce Pro - long wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 3,350 1,525 / 2,000 2,300 5,350 2,199 1,151 218PS 70 kWh Electric 1-Speed Automatic 3,350 1,525 / 2,000 2,300 5,350 2,199 1,151 PV Electric Commerce Pro S - short wheelbase T32 218PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,199 1,026"
   - claim: "1,026kg"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "286PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,199 1,026"
   - claim: "3,225kg"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "T32 136PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,149 1,076"
   - claim: "3,350kg"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "T34 136PS 70 kWh Electric 1-Speed Automatic 3,350 1,525 / 2,000 2,300 5,350 2,194 1,156"
   - claim: "2,300kg"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "T32 136PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,149 1,076"
   - claim: "5,350kg"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "T32 136PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,149 1,076"
   - claim: "210.6 miles"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "PV Electric Commerce Pro - long wheelbase T34 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.7 221.8 305.1 (491) 12.8 70 218PS 70 kWh Electric 1-Speed Automatic 218 0 2.6 210.6"
   - claim: "1,151kg"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "218PS 70 kWh Electric 1-Speed Automatic 3,350 1,525 / 2,000 2,300 5,350 2,199 1,151 PV Electric Commerce Pro S - short wheelbase"
   - claim: "3,225kg gross weight and a 2,245kg kerb weight"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "PV Electric Commerce Pro S - long wheelbase T34 218PS 70 kWh Electric 1-Speed Automatic 3,225 1,525 / 2,000 2,300 5,350 2,245 1,105"
   - claim: "payload as 1,105kg"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "PV Electric Commerce Pro S - long wheelbase T34 218PS 70 kWh Electric 1-Speed Automatic 3,225 1,525 / 2,000 2,300 5,350 2,245 1,105"
   - claim: "which leaves 980kg"
     calc: "3,225kg gross weight - 2,245kg kerb weight = 980kg"
   - claim: "calls the entry-level electric van 'Commerce'"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "PV Electric Commerce - short wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 3,225"
   - claim: "gives the long-wheelbase Commerce Pro a T32 code"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "PV Electric Commerce Pro - long wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 3,350"
   - claim: "sells the entry-level electric van as Commerce Plus and codes long-wheelbase vans T34"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "e-Transporter PV Commerce Plus - long wheelbase T34 Panel Van Commerce Plus LWB 136PS 70 kWh Electric 1-Speed Automatic"
   - claim: "prices valid from January 2026"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "Pricing valid from 15th January 2026."
   - claim: "kerb weights don't include a driver"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "Kerb weight includes 90% fuel load with no driver or passengers."
   - claim: "Options and accessories also reduce payload"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "Kerb weight and payload may be influenced by trimline, factory options and Van Centre fitted accessories."
   - claim: "Model Year 2025 stock with a 65kWh battery"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "e-Transporter PV Commerce Pro S - short wheelbase (Model Year 2025 stock only) T32 Panel Van Commerce Pro S SWB 218PS 65 kWh Electric 1-Speed Automatic"
   - claim: "Model Year 2025"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "e-Transporter PV Commerce Pro S - short wheelbase (Model Year 2025 stock only)"
   - claim: "Towing is also limited by the gross train weight"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "Maximum combination weight and, therefore, maximum gross trailer load is dependent on maximum gross vehicle weight and will vary."
   - claim: "2,602mm"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "load length, with tailgate/with wing doors 2,602 3,002"
   - claim: "3,002mm"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "load length, with tailgate/with wing doors 2,602 3,002"
   - claim: "3,050mm"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "floor length with load-through bulkhead 3,050 3,450"
   - claim: "3,450mm"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "floor length with load-through bulkhead 3,050 3,450"
   - claim: "1,392mm"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "width, max./width between the wheel arches 1,777/1,392* 1,777/1,392*"
   - claim: "1,777mm"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "width, max./width between the wheel arches 1,777/1,392* 1,777/1,392*"
   - claim: "5.8m³"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "load volume, m 3 5.8 6.8"
   - claim: "6.8m³"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "load volume, m 3 5.8 6.8"
   - claim: "1,030mm x 1,301mm"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "width x height, mm 1,030 x 1,301 1,030 x 1,301"
   - claim: "1,316mm"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "maximum loading height, mm 1,316 1,316"
   - claim: "170kg"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "load limit, kg 170 170"
   - claim: "11.9m"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "Turning circle (wall to wall), m 11.9 13.0"
   - claim: "13.0m"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "Turning circle (wall to wall), m 11.9 13.0"
   - claim: "Up to 125kW"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "DC current – Rapid charger (up to 125kW) CCS 29 minutes"
   - claim: "29 minutes"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "DC current – Rapid charger (up to 125kW) CCS 29 minutes"
   - claim: "10 to 80%"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "29 minutes e-Transporter, service is required every 24 months—making it a 10-80%"
   - claim: "29 minutes, 10 to 80%"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "29 minutes e-Transporter, service is required every 24 months—making it a 10-80%"
   - claim: "Up to 11kW, 0 to 100% in 7.1 hours"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "AC current – Public charger (up to 11kW) Type 2 7.1 hours Keep Your EV Running Smoothly 0-100%"
   - claim: "7.4kW wallbox, 0 to 100%"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "AC current – Home wallbox or public charger (up to 7.4kW) Type 2 10.5 hours AC—perfect for convenient top-ups at home, work, or public 0-100%"
   - claim: "10.5 hours"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "AC current – Home wallbox or public charger (up to 7.4kW) Type 2 10.5 hours"
   - claim: "8 years or 100,000 miles (at least 70% capacity)"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "8 years or 100,000 miles (whichever comes first) from first registration. This guarantees your battery retains at least 70%"
 ---

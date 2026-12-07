@@ -306,7 +306,7 @@
   "ford-transit-price-list-2026-11.pdf": {
     "title": "Ford Transit 27MY UK price list, revised (includes E-Transit)",
     "publisher": "ford.co.uk",
-    "effective": "6 November 2026",
+    "effective": "28 August 2026, revised November 2026 (cover: \"Updated: 2nd November 2026\"; page footers: \"Effective: 6th November 2026\")",
     "received": "2026-12-07",
     "via": "Downloaded from the maker's UK website by our fact-checker (honest user agent)",
     "sha256": "2e070d6e89961a72c8d04c38a9830e6a60378877d96aa6848b1f49b2487c5cd8"
@@ -318,5 +318,21 @@
     "received": "2026-12-07",
     "via": "Downloaded from the maker's UK website by our fact-checker (honest user agent)",
     "sha256": "3bebdc60230bfaba5388c4de7a194ff8987841f200633ff0c9a4200811594a5f"
+  },
+  "vw-transporter-price-guide-2026-11.pdf": {
+    "title": "Volkswagen Transporter price guide (includes e-Transporter)",
+    "publisher": "volkswagen-vans.co.uk",
+    "effective": "issue 3 November 2026, pricing valid from 3 November 2026",
+    "received": "2026-12-07",
+    "via": "Downloaded from the maker's UK website by our fact-checker (honest user agent)",
+    "sha256": "282ab6393c87dc4c0f77a6c942a0030f5bbb803574c751d64be649e3de6d8165"
+  },
+  "vw-transporter-brochure-2026-10.pdf": {
+    "title": "Volkswagen Transporter panel van and Kombi brochure (includes e-Transporter and its price list)",
+    "publisher": "volkswagen-vans.co.uk",
+    "effective": "data correct at 1 October 2026; price pages issue 3 November 2026",
+    "received": "2026-12-07",
+    "via": "Downloaded from the maker's UK website by our fact-checker (honest user agent)",
+    "sha256": "eae2f332659e15d43cbb6e4c187ac678920f140f50c484fcb64786baddc2e7b6"
   }
 }

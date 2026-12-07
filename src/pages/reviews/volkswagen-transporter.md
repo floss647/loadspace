@@ -3,12 +3,12 @@ layout: ../../layouts/Review.astro
 title: "Volkswagen e-Transporter review"
 van: volkswagen-transporter
 date: 2026-10-30T08:00:00Z
-summary: "Volkswagen's electric Transporter shares its platform with the Ford E-Transit Custom and has a reputation for driving well. Volkswagen now sells it with a 70kWh battery, quotes up to 225.6 miles of official range and prices it from £42,260 ex VAT before the grant. Its own case rests on a five-year warranty."
+summary: "Volkswagen's electric Transporter shares its platform with the Ford E-Transit Custom and has a reputation for driving well. Volkswagen now sells it with a 70kWh battery, quotes up to 232.4 miles of official range and prices it from £42,740 ex VAT before the grant. Its own case rests on a five-year warranty."
 specs:
-  price: "£42,260"
-  range: "225.6 miles"
+  price: "£42,740"
+  range: "232.4 miles"
   charging: "125kW"
-  payload: "1,156 kg (no driver)"
+  payload: "1,158 kg (no driver)"
   batteryWarranty: "8 years or 100,000 miles"
 verdict: "One published review rates this one of the two best electric medium vans, alongside its Ford twin. It's said to drive well, the cab is cleverly laid out and the best versions carry more than a tonne. The VW's five-year warranty is the main reason to pick it over the Ford, while the Ford has a few clever extras the VW lacks. Get quotes for both, and ask which battery the van you're offered has."
 good:
@@ -16,7 +16,7 @@ good:
   - "A reputation for driving well"
   - "Flat cab floor and a usable middle seat"
 bad:
-  - "Over £10,000 dearer than the cheapest diesel Transporter"
+  - "About £10,000 dearer than the cheapest diesel Transporters"
   - "Most controls are on the touchscreen"
   - "Misses some of the Ford's clever extras"
 factCheck:
@@ -32,32 +32,32 @@ sources:
   - https://www.autoexpress.co.uk/volkswagen/transporter
   - https://vanfleetworld.co.uk/road-test-volkswagen-etransporter-l1h1/
   - https://vanfleetworld.co.uk/sutties-seven-days-with-a-volkswagen-e-transporter/
-  - https://www.gov.uk/plug-in-vehicle-grants/vans
+  - https://www.gov.uk/zero-emission-vehicle-grants/vans
   - https://www.ford.co.uk/content/dam/guxeu/uk/documents/price-list/commercial-vehicles/PL-New_Transit_Custom.pdf
 facts:
   # Specs
-  - claim: "£42,260"
-    calc: "VW's price list gives the T32 Panel Van Commerce Plus SWB 136PS 70 kWh Electric a basic RRP exc. VAT of £42,260.00 (quoted in the Price facts below), written as £42,260. This is the cheapest electric panel van in the list, and the PiVG is deducted only in a separate column."
+  - claim: "£42,740"
+    calc: "VW's price guide (issue 3 November 2026) gives the T32 Panel Van Commerce Plus SWB 136PS 70 kWh Electric a basic RRP exc. VAT of £42,740.00 (quoted in the Price facts below), written as £42,740. This is the cheapest electric panel van in the list (the others run from £43,605.00 to £55,625.00), and the PiVG is deducted only in a separate column."
   - claim: "ex VAT before the grant"
     source: https://www.volkswagen-vans.co.uk/idhub/content/dam/onehub_nfz/importers/gb/downloads/price-guides/transporter/transporters-pl.pdf
     quote: "Basic RRP Total RRP Total RRP inc. OTR* Total RRP inc. OTR* inc. VAT with Model description exc. VAT VAT inc. VAT exc. VAT inc. VAT PiVG** deducted"
-  - claim: "225.6 miles"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "PV Electric Commerce Plus - short wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.8 225.6"
+  - claim: "232.4 miles"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "PV Electric Commerce Plus - short wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.9 232.4"
   - claim: "a 70kWh battery"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "T32 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.8 225.6"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "T32 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.9 232.4"
   - claim: "125kW"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "DC current - Rapid charger (up to 125kW)"
-  - claim: "1,156 kg"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "T34 136PS 70 kWh Electric 1-Speed Automatic 3,350 1,525 / 2,000 2,300 5,350 2,194 1,156"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "(up to 125kW) 10-80%"
+  - claim: "1,158 kg"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "T34 136PS 70 kWh Electric 1-Speed Automatic 3,350 1,525 / 2,000 2,300 5,350 2,192 1,158"
   - claim: "no driver"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "Kerb weight includes 90% fuel load with no driver or passengers."
   - claim: "no driver"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
+    archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "Payload is Gross vehicle weight minus Kerb weight."
   - claim: "8 years or 100,000 miles"
     source: https://www.volkswagen-vans.co.uk/idhub/content/dam/onehub_nfz/importers/gb/downloads/brochures/transporter-panel-van/transporter-brochure.pdf
@@ -88,16 +88,16 @@ facts:
     source: https://www.parkers.co.uk/vans-pickups/volkswagen/transporter/2025-e-transporter-review/
     quote: "The Volkswagen eTransporter has a cabin that is one of the more cleverly designed in the van sector at the moment"
   - claim: "the best versions carry more than a tonne"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "T34 136PS 70 kWh Electric 1-Speed Automatic 3,350 1,525 / 2,000 2,300 5,350 2,194 1,156"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "T34 136PS 70 kWh Electric 1-Speed Automatic 3,350 1,525 / 2,000 2,300 5,350 2,192 1,158"
   - claim: "The VW's five-year warranty is the main reason to pick it over the Ford"
     source: https://www.volkswagen-vans.co.uk/idhub/content/dam/onehub_nfz/importers/gb/downloads/brochures/transporter-panel-van/transporter-brochure.pdf
     quote: "Warranty: earlier of 5 years or 124,000 miles."
   - claim: "Five-year, 124,000-mile warranty"
     source: https://www.volkswagen-vans.co.uk/idhub/content/dam/onehub_nfz/importers/gb/downloads/brochures/transporter-panel-van/transporter-brochure.pdf
     quote: "Warranty: earlier of 5 years or 124,000 miles."
-  - claim: "Over £10,000 dearer than the cheapest diesel Transporter"
-    calc: "Cheapest e-Transporter panel van £42,260 ex VAT minus cheapest diesel panel van (T28 Commerce SWB 110PS) £31,710 ex VAT, both from VW's price list (facts above and below) = £10,550, so over £10,000."
+  - claim: "About £10,000 dearer than the cheapest diesel Transporters"
+    calc: "Cheapest e-Transporter panel van £42,740 ex VAT minus cheapest diesel panel van (T28 Commerce SWB 110PS, stock only) £32,065 ex VAT = £10,675; minus the cheapest diesel panel van not marked stock only (T28 Commerce Plus SWB 110PS) £33,305 ex VAT = £9,435. All basic RRP ex VAT from VW's November 2026 price guide (facts below). Both gaps are about £10,000."
   - claim: "the Ford has a few clever extras the VW lacks"
     source: https://www.parkers.co.uk/vans-pickups/volkswagen/transporter/2025-e-transporter-review/
     quote: "Doesn't have all the innovations of key rivals"
@@ -145,19 +145,22 @@ facts:
   - claim: "an 8ft by 4ft board fits between the wheel arches"
     source: https://www.parkers.co.uk/vans-pickups/volkswagen/transporter/2025-e-transporter-dimensions/
     quote: "with the longer model able to take three Euro pallets and the space between the wheelarches wide enough to take the commonly used 8ft by 4ft board"
-  - claim: "Volkswagen's July 2026 brochure"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "Issue: 20 July 2026"
-  - claim: "gives electric panel van payloads of 1,026kg to 1,156kg"
-    calc: "VW's July 2026 brochure, page 26, electric panel van weights (checked on the rendered page): payloads of 1,076kg (SWB Commerce), 1,156kg (LWB Commerce), 1,071kg (SWB Commerce Pro, 136PS and 218PS), 1,151kg (LWB Commerce Pro, 136PS and 218PS) and 1,026kg (SWB Commerce Pro S, 218PS and 286PS). Lowest 1,026kg, highest 1,156kg. Each is gross vehicle weight minus kerb weight, e.g. 3,350 - 2,194 = 1,156 and 3,225 - 2,199 = 1,026. The LWB Commerce Pro S row (3,225kg gross, 2,245kg kerb, 1,105kg payload) doesn't add up (3,225 - 2,245 = 980), so it isn't used; our spec file leaves it out too and gives the same 1,026kg to 1,156kg spread."
-  - claim: "gives electric panel van payloads of 1,026kg to 1,156kg"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "PV Electric Commerce - long wheelbase T34 136PS 70 kWh Electric 1-Speed Automatic 3,350 1,525 / 2,000 2,300 5,350 2,194 1,156 PV Electric Commerce Pro - short wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,154 1,071 218PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,154 1,071 PV Electric Commerce Pro - long wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 3,350 1,525 / 2,000 2,300 5,350 2,199 1,151 218PS 70 kWh Electric 1-Speed Automatic 3,350 1,525 / 2,000 2,300 5,350 2,199 1,151 PV Electric Commerce Pro S - short wheelbase T32 218PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,199 1,026"
-  - claim: "with the best of 1,156kg"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "T34 136PS 70 kWh Electric 1-Speed Automatic 3,350 1,525 / 2,000 2,300 5,350 2,194 1,156"
+  - claim: "Volkswagen's current brochure"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "Data correct at 01.10.2026."
+  - claim: "gives electric panel van payloads of 1,030kg to 1,158kg"
+    calc: "VW's current brochure (data correct at 1 October 2026), electric panel van weights table: payloads of 1,081kg (SWB Commerce), 1,158kg (LWB Commerce), 1,076kg (SWB Commerce Pro, 136PS and 218PS), 1,153kg (LWB Commerce Pro, 136PS and 218PS) and 1,030kg (SWB Commerce Pro S, 218PS and 286PS). Lowest 1,030kg, highest 1,158kg. Each is gross vehicle weight minus kerb weight, e.g. 3,350 - 2,192 = 1,158 and 3,225 - 2,195 = 1,030. The LWB Commerce Pro S row (3,225kg gross, 2,242kg kerb, 1,108kg payload) doesn't add up (3,225 - 2,242 = 983), so it isn't used; our spec file leaves it out too and gives the same 1,030kg to 1,158kg spread."
+  - claim: "1,030kg"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "PV Electric Commerce Pro S - short wheelbase T32 218PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,195 1,030"
+  - claim: "1,158kg for the entry-level"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "T34 136PS 70 kWh Electric 1-Speed Automatic 3,350 1,525 / 2,000 2,300 5,350 2,192 1,158"
+  - claim: "with the best of 1,158kg"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "T34 136PS 70 kWh Electric 1-Speed Automatic 3,350 1,525 / 2,000 2,300 5,350 2,192 1,158"
   - claim: "for the entry-level long-wheelbase 136hp van"
-    calc: "The 1,156kg row in VW's brochure weights table (page 26) is 'PV Electric Commerce - long wheelbase', T34 136PS 70 kWh (fact above). The brochure's weights table calls the entry-level electric trim 'Commerce'; VW's price guide sells the entry-level electric panel van as Commerce Plus, including the 'T34 Panel Van Commerce Plus LWB 136PS 70 kWh Electric 1-Speed Automatic' at £43,115.00 basic ex VAT (page 6), so this version is on sale. The long-wheelbase 136PS Commerce Pro is 1,151kg. 136PS is the motor this review, like other published reviews, calls 136hp (fact below)."
+    calc: "The 1,158kg row in VW's brochure weights table is 'PV Electric Commerce - long wheelbase', T34 136PS 70 kWh (fact above). The brochure's weights table calls the entry-level electric trim 'Commerce'; VW's price guide sells the entry-level electric panel van as Commerce Plus, including the 'T34 Panel Van Commerce Plus LWB 136PS 70 kWh Electric 1-Speed Automatic' at £43,605.00 basic ex VAT, so this version is on sale. The long-wheelbase 136PS Commerce Pro is 1,153kg. 136PS is the motor this review, like other published reviews, calls 136hp (fact below)."
   - claim: "worked out as gross weight minus kerb weight with no driver aboard"
     source: https://www.volkswagen-vans.co.uk/idhub/content/dam/onehub_nfz/importers/gb/downloads/brochures/transporter-panel-van/transporter-brochure.pdf
     quote: "Payload is Gross vehicle weight minus Kerb weight."
@@ -169,20 +172,19 @@ facts:
     quote: "Every version of the Volkswagen e-Transporter has the same towing capacity, being able to tow a 2,300kg trailer."
   # Range and charging
   - claim: "a 70kWh battery for every trim"
-    archive: sources/vw-transporter-price-guide-2026-01.pdf
+    calc: "Every e-Transporter panel van row in VW's November 2026 price guide (Commerce Plus, Commerce Pro and Commerce Pro S, both wheelbases) is a 70 kWh Electric version; the guide lists no other battery for the panel van (quotes below)."
+  - claim: "a 70kWh battery for every trim"
+    archive: sources/vw-transporter-price-guide-2026-11.pdf
     quote: "T34 Panel Van Commerce Plus LWB 136PS 70 kWh Electric 1-Speed Automatic"
   - claim: "a 70kWh battery for every trim"
-    archive: sources/vw-transporter-price-guide-2026-01.pdf
-    quote: "e-Transporter PV BEV Commerce Pro S - short wheelbase (Model Year 2026 onwards) T32 Panel Van Commerce Pro S SWB 218PS 70 kWh Electric 1-Speed Automatic"
-  - claim: "a few older 65kWh Commerce Pro S vans are listed as stock"
-    archive: sources/vw-transporter-price-guide-2026-01.pdf
-    quote: "e-Transporter PV BEV Commerce Pro S - short wheelbase (Model Year 2025 stock only) T32 Panel Van Commerce Pro S SWB 218PS 65 kWh Electric 1-Speed Automatic"
-  - claim: "VW's brochure gives up to 225.6 miles on the official WLTP test for the short-wheelbase 136hp Commerce Plus"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "PV Electric Commerce Plus - short wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.8 225.6"
-  - claim: "210.6 miles for the long-wheelbase 218hp Commerce Pro"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "PV Electric Commerce Pro - long wheelbase T34 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.7 221.8 305.1 (491) 12.8 70 218PS 70 kWh Electric 1-Speed Automatic 218 0 2.6 210.6"
+    archive: sources/vw-transporter-price-guide-2026-11.pdf
+    quote: "T32 Panel Van Commerce Pro S SWB 218PS 70 kWh Electric 1-Speed Automatic"
+  - claim: "VW's brochure gives up to 232.4 miles on the official WLTP test for the short-wheelbase 136hp Commerce Plus"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "PV Electric Commerce Plus - short wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.9 232.4"
+  - claim: "217.5 miles for the long-wheelbase 218hp Commerce Pro"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "PV Electric Commerce Pro - long wheelbase T34 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.8 228.7 314.4 (506) 12.4 70 218PS 70 kWh Electric 1-Speed Automatic 218 0 2.7 217.5"
   - claim: "Launch vans had a smaller battery and were reported at up to 201 miles"
     source: https://vanfleetworld.co.uk/road-test-volkswagen-etransporter-l1h1/
     quote: "RANGE? Up to 201 miles (WLTP combined)"
@@ -195,9 +197,9 @@ facts:
   - claim: "gave up to 237 miles"
     source: https://www.parkers.co.uk/vans-pickups/news/2026/volkswagen-e-transporter-updates/
     quote: "driving range goes up to 237 miles on the WLTP cycle"
-  - claim: "VW's own brochure gives 225.6"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "T32 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.8 225.6"
+  - claim: "VW's own brochure gives 232.4"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "T32 136PS 70 kWh Electric 1-Speed Automatic 136 0 2.9 232.4"
   - claim: "the dash showed 160 miles to empty at 99% charge"
     source: https://vanfleetworld.co.uk/sutties-seven-days-with-a-volkswagen-e-transporter/
     quote: "with 99% showing on the dash, it was reading 160 miles to empty when the van arrived a week ago"
@@ -205,13 +207,16 @@ facts:
     source: https://vanfleetworld.co.uk/sutties-seven-days-with-a-volkswagen-e-transporter/
     quote: "That seems borne out after using it on a variety of roads, albeit only every lightly loaded"
   - claim: "a 10 to 80% rapid charge"
-    calc: "VW's July 2026 brochure, page 17, charging data table (checked on the rendered page): the row 'DC current - Rapid charger (up to 125kW)' gives a charge time of '29 minutes 10-80%'. The text layout splits that cell, so the 10-80% part can't be quoted in one piece."
-  - claim: "rapid charge in 29 minutes at up to 125kW"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "DC current - Rapid charger (up to 125kW) CCS 29 minutes"
+    calc: "VW's current brochure, charging data table: the row 'DC current - Rapid charger (up to 125kW)', socket CCS, gives a charge time of '34 minutes 10-80%'. The text layout interleaves that table with the next column, so the quote below runs across it."
+  - claim: "a 10 to 80% rapid charge"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "DC current - Rapid charger 34 minutes CCS service is required every 24 months-making it a smart, efficient choice (up to 125kW) 10-80%"
+  - claim: "rapid charge in 34 minutes at up to 125kW"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "DC current - Rapid charger 34 minutes CCS service is required every 24 months-making it a smart, efficient choice (up to 125kW) 10-80%"
   - claim: "10.5 hours for a full charge on a 7.4kW wallbox"
-    archive: sources/vw-transporter-brochure-2026-07.pdf
-    quote: "AC current - Home wallbox or public charger (up to 7.4kW) Type 2 10.5 hours"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "AC current - Home wallbox or 10.5 hours perfect for convenient top-ups at home, work, or public charging points. Type 2 public charger (up to 7.4kW) 0-100%"
   # On the road
   - claim: "One review found it easy to handle in town, with light steering"
     source: https://www.parkers.co.uk/vans-pickups/volkswagen/transporter/2025-e-transporter-review/
@@ -299,40 +304,49 @@ facts:
     source: https://www.parkers.co.uk/vans-pickups/volkswagen/transporter/2025-e-transporter-review/
     quote: "most of the Commerce Pro bits are nice to have but ones you can live and work without"
   - claim: "It's also the cheapest version and has VW's longest official range"
-    calc: "VW's price guide (issue 20 July 2026, page 6): the short-wheelbase Commerce Plus 136PS 70 kWh panel van is £42,260.00 basic ex VAT, the lowest e-Transporter panel van price (the others run from £43,115.00 to £55,625.00). VW's July 2026 brochure (page 21) gives it 225.6 miles (WLTP), the highest of the electric panel van rows (the others run from 210.0 to 224.9 miles)."
+    calc: "VW's price guide (issue 3 November 2026): the short-wheelbase Commerce Plus 136PS 70 kWh panel van is £42,740.00 basic ex VAT, the lowest e-Transporter panel van price (the others run from £43,605.00 to £55,625.00). VW's current brochure (data correct at 1 October 2026) gives it 232.4 miles (WLTP), the highest of the electric panel van rows (the others run from 217.5 to 231.8 miles)."
   # Price, grant and warranty
-  - claim: "issued 20 July 2026"
-    archive: sources/vw-transporter-price-guide-2026-01.pdf
-    quote: "Issue: 20 July 2026"
-  - claim: "electric van prices valid from 15 January 2026"
-    archive: sources/vw-transporter-price-guide-2026-01.pdf
-    quote: "Pricing valid from 15th January 2026."
+  - claim: "issued 3 November 2026"
+    calc: "VW's price guide prints 'Issue: 03 November 2026' (quote below), i.e. issued 3 November 2026."
+  - claim: "UK price list (issued"
+    archive: sources/vw-transporter-price-guide-2026-11.pdf
+    quote: "Issue: 03 November 2026"
+  - claim: "issued 3 November 2026, with prices valid from that date"
+    archive: sources/vw-transporter-price-guide-2026-11.pdf
+    quote: "Pricing valid from 3rd November 2026."
   - claim: "for the short-wheelbase Commerce Plus with the 136hp motor"
-    archive: sources/vw-transporter-price-guide-2026-01.pdf
-    quote: "T32 Panel Van Commerce Plus SWB 136PS 70 kWh Electric 1-Speed Automatic £42,260.00 £8,452.00 £50,712.00"
-  - claim: "starts the e-Transporter panel van at £42,260 ex VAT before the grant"
-    calc: "Basic RRP exc. VAT £42,260.00 for the T32 Commerce Plus SWB 136PS 70 kWh, the lowest e-Transporter panel van price in VW's list (fact above), written as £42,260. The grant-deducted price is a separate column."
-  - claim: "£10,550 more than the cheapest diesel Transporter panel van"
-    calc: "£42,260 (cheapest e-Transporter panel van, fact above) minus £31,710 (cheapest diesel panel van, fact below) = £10,550. Both basic RRP ex VAT from VW's price list."
-  - claim: "the cheapest diesel Transporter panel van"
-    archive: sources/vw-transporter-price-guide-2026-01.pdf
-    quote: "T28 Panel Van Commerce SWB 110PS 2.0 TDI 6-Speed Manual £31,710.00"
-  - claim: "£31,710"
-    calc: "VW price list basic RRP exc. VAT £31,710.00 for the T28 Panel Van Commerce SWB 110PS (fact above), the lowest panel van price in the list, written as £31,710."
+    archive: sources/vw-transporter-price-guide-2026-11.pdf
+    quote: "T32 Panel Van Commerce Plus SWB 136PS 70 kWh Electric 1-Speed Automatic £42,740.00 £8,548.00 £51,288.00"
+  - claim: "starts the e-Transporter panel van at £42,740 ex VAT before the grant"
+    calc: "Basic RRP exc. VAT £42,740.00 for the T32 Commerce Plus SWB 136PS 70 kWh, the lowest e-Transporter panel van price in VW's November 2026 list (fact above), written as £42,740. The grant-deducted price is a separate column."
+  - claim: "£10,675 more than the cheapest diesel Transporter panel van"
+    calc: "£42,740 (cheapest e-Transporter panel van, fact above) minus £32,065 (cheapest diesel panel van, fact below) = £10,675. Both basic RRP ex VAT from VW's November 2026 price guide."
+  - claim: "the cheapest diesel Transporter panel van, a stock-only van"
+    archive: sources/vw-transporter-price-guide-2026-11.pdf
+    quote: "T28 Panel Van Commerce SWB 110PS 2.0 TDI 6-Speed Manual (Stock only) £32,065.00"
+  - claim: "a stock-only van at £32,065"
+    calc: "VW price guide basic RRP exc. VAT £32,065.00 for the T28 Panel Van Commerce SWB 110PS, marked (Stock only) (fact above), the lowest panel van price in the list, written as £32,065."
+  - claim: "£9,435 more than the cheapest diesel that isn't listed as stock only"
+    calc: "£42,740 minus £33,305 (T28 Panel Van Commerce Plus SWB 110PS, the cheapest diesel panel van in the guide without a (Stock only) label; the three cheaper rows, £32,065, £32,530 and £32,945, are all marked Stock only) = £9,435."
+  - claim: "the cheapest diesel that isn't listed as stock only"
+    archive: sources/vw-transporter-price-guide-2026-11.pdf
+    quote: "T28 Panel Van Commerce Plus SWB 110PS 2.0 TDI 6-Speed Manual £33,305.00"
+  - claim: "at £33,305"
+    calc: "VW price guide basic RRP exc. VAT £33,305.00 for the T28 Panel Van Commerce Plus SWB 110PS (fact above), written as £33,305."
   - claim: "Commerce Pro starts"
-    archive: sources/vw-transporter-price-guide-2026-01.pdf
-    quote: "T32 Panel Van Commerce Pro SWB 136PS 70 kWh Electric 1-Speed Automatic £44,475.00"
-  - claim: "£44,475"
-    calc: "VW price list basic RRP exc. VAT £44,475.00 for the cheapest e-Transporter Commerce Pro panel van (fact above), written as £44,475."
+    archive: sources/vw-transporter-price-guide-2026-11.pdf
+    quote: "T32 Panel Van Commerce Pro SWB 136PS 70 kWh Electric 1-Speed Automatic £44,980.00"
+  - claim: "£44,980"
+    calc: "VW price guide basic RRP exc. VAT £44,980.00 for the cheapest e-Transporter Commerce Pro panel van (fact above), written as £44,980."
   - claim: "VW says the panel van qualifies for the government's van grant, a discount of 35% of the price, up to £5,000"
-    archive: sources/vw-transporter-price-guide-2026-01.pdf
-    quote: "The e-Transporter Panel Van is eligible for the PiVG, meaning customers purchasing an e-Transporter Panel Van will receive 35% off the purchase price, up to a maximum of £5,000"
+    archive: sources/vw-transporter-price-guide-2026-11.pdf
+    quote: "The e-Transporter Panel Van is eligible for the PiVG, meaning customers purchasing an e-Transporter Panel Van will receive 35% off the purchase price, up to e-Transporter Kombi BEV Commerce Pro S - short wheelbase a maximum of £5,000"
   - claim: "GOV.UK lists the e-Transporter panel van"
-    source: https://www.gov.uk/plug-in-vehicle-grants/vans
+    source: https://www.gov.uk/zero-emission-vehicle-grants/vans
     quote: "Volkswagen E-Transporter Panel Van"
-  - claim: "Commerce Pro S was still awaiting approval"
-    archive: sources/vw-transporter-price-guide-2026-01.pdf
-    quote: "The e-Transporter Commerce Pro S is currently pending eligibility approval for this scheme."
+  - claim: "and the Commerce Pro S"
+    source: https://www.gov.uk/zero-emission-vehicle-grants/vans
+    quote: "Volkswagen Commerce Pro S"
   - claim: "five years or 124,000 miles"
     source: https://www.volkswagen-vans.co.uk/idhub/content/dam/onehub_nfz/importers/gb/downloads/brochures/transporter-panel-van/transporter-brochure.pdf
     quote: "Warranty: earlier of 5 years or 124,000 miles."
@@ -374,13 +388,13 @@ The e-Transporter is Volkswagen's electric medium van, developed jointly with Fo
 
 There are two lengths, both with a roof comfortably under 2 metres, and the battery costs nothing in load space compared with the diesel: Volkswagen quotes 5.8 cubic metres in the short van and 6.8 in the long one. The long van takes three Euro pallets, and an 8ft by 4ft board fits between the wheel arches.
 
-Volkswagen's July 2026 brochure gives electric panel van payloads of 1,026kg to 1,156kg, depending on specification, with the best of 1,156kg for the entry-level long-wheelbase 136hp van. Those figures are worked out as gross weight minus kerb weight with no driver aboard, so check the plated figure for your exact van. Every version can tow a 2,300kg trailer.
+Volkswagen's current brochure gives electric panel van payloads of 1,030kg to 1,158kg, depending on specification, with the best of 1,158kg for the entry-level long-wheelbase 136hp van. Those figures are worked out as gross weight minus kerb weight with no driver aboard, so check the plated figure for your exact van. Every version can tow a 2,300kg trailer.
 
 ### Range and charging in the real world
 
-Volkswagen's UK price list offers a 70kWh battery for every trim, though a few older 65kWh Commerce Pro S vans are listed as stock. VW's brochure gives up to 225.6 miles on the official WLTP test for the short-wheelbase 136hp Commerce Plus, and 210.6 miles for the long-wheelbase 218hp Commerce Pro. Launch vans had a smaller battery and were reported at up to 201 miles. Reports of the bigger battery in January 2026 gave up to 237 miles, but VW's own brochure gives 225.6.
+Volkswagen's UK price list offers a 70kWh battery for every trim. VW's brochure gives up to 232.4 miles on the official WLTP test for the short-wheelbase 136hp Commerce Plus, and 217.5 miles for the long-wheelbase 218hp Commerce Pro. Launch vans had a smaller battery and were reported at up to 201 miles. Reports of the bigger battery in January 2026 gave up to 237 miles, but VW's own brochure gives 232.4.
 
-In one week-long test of a launch van, the dash showed 160 miles to empty at 99% charge, and that looked about right over a week of light loads. VW's brochure gives a 10 to 80% rapid charge in 29 minutes at up to 125kW, and 10.5 hours for a full charge on a 7.4kW wallbox. Our [charging guide](/guides/charging-an-electric-van/) covers the rest.
+In one week-long test of a launch van, the dash showed 160 miles to empty at 99% charge, and that looked about right over a week of light loads. VW's brochure gives a 10 to 80% rapid charge in 34 minutes at up to 125kW, and 10.5 hours for a full charge on a 7.4kW wallbox. Our [charging guide](/guides/charging-an-electric-van/) covers the rest.
 
 ### On the road
 
@@ -398,7 +412,7 @@ Commerce Plus is the one: the 136hp motor looks enough for most buyers, and the 
 
 ### Price
 
-Volkswagen's UK price list (issued 20 July 2026, with electric van prices valid from 15 January 2026) starts the e-Transporter panel van at £42,260 ex VAT before the grant, for the short-wheelbase Commerce Plus with the 136hp motor. That's £10,550 more than the cheapest diesel Transporter panel van, at £31,710. Commerce Pro starts at £44,475. VW says the panel van qualifies for the government's van grant, a discount of 35% of the price, up to £5,000, though Commerce Pro S was still awaiting approval. GOV.UK lists the e-Transporter panel van too (see our [grants and tax guide](/guides/grants-and-tax/)).
+Volkswagen's UK price list (issued 3 November 2026, with prices valid from that date) starts the e-Transporter panel van at £42,740 ex VAT before the grant, for the short-wheelbase Commerce Plus with the 136hp motor. That's £10,675 more than the cheapest diesel Transporter panel van, a stock-only van at £32,065, and £9,435 more than the cheapest diesel that isn't listed as stock only, at £33,305. Commerce Pro starts at £44,980. VW says the panel van qualifies for the government's van grant, a discount of 35% of the price, up to £5,000. GOV.UK lists the e-Transporter panel van and the Commerce Pro S (see our [grants and tax guide](/guides/grants-and-tax/)).
 
 The warranty is where the VW pulls ahead: it covers the van for five years or 124,000 miles, with three services and three MOTs and five years of roadside assistance. Ford's own price list gives its van 3 years or 100,000 miles. VW covers the battery for 8 years or 100,000 miles, and says it should keep at least 70% of its original capacity over that time. Compare costs with our [electric vs diesel calculator](/tools/electric-vs-diesel/).
 
