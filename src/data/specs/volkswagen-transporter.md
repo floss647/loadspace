@@ -722,12 +722,12 @@ facts:
   - claim: "1,076"
     archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "PV Electric Commerce Pro - short wheelbase T32 136PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,149 1,076"
-  - claim: "1,030"
+  - claim: "1,030 to 1,076kg"
     calc: "Lowest and highest of the brochure rows quoted in the two facts below (1,030 and 1,076)."
   - claim: "1,076"
     archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "218PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,149 1,076"
-  - claim: "1,030 to 1,076kg"
+  - claim: "1,030"
     archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "PV Electric Commerce Pro S - short wheelbase T32 218PS 70 kWh Electric 1-Speed Automatic 3,225 1,400 / 2,000 2,300 5,350 2,195 1,030"
   - claim: "1,030kg"

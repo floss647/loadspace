@@ -139,6 +139,9 @@ facts:
   - claim: "5.8 cubic metres in the short van and 6.8 in the long one"
     source: https://www.volkswagen-vans.co.uk/idhub/content/dam/onehub_nfz/importers/gb/downloads/brochures/transporter-panel-van/transporter-brochure.pdf
     quote: "Increased load compartment of 5.8 m3 (6.8 m3 on longer wheelbase model)"
+  - claim: "the dimensions table in its current brochure gives 5.9 and 6.6"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "load volume, m3 5.9 6.6"
   - claim: "the long van takes three Euro pallets"
     source: https://www.parkers.co.uk/vans-pickups/volkswagen/transporter/2025-e-transporter-dimensions/
     quote: "with the longer model able to take three Euro pallets and the space between the wheelarches wide enough to take the commonly used 8ft by 4ft board"
@@ -386,7 +389,7 @@ The e-Transporter is Volkswagen's electric medium van, developed jointly with Fo
 
 ### Load area and payload
 
-There are two lengths, both with a roof comfortably under 2 metres, and the battery costs nothing in load space compared with the diesel: Volkswagen quotes 5.8 cubic metres in the short van and 6.8 in the long one. The long van takes three Euro pallets, and an 8ft by 4ft board fits between the wheel arches.
+There are two lengths, both with a roof comfortably under 2 metres, and the battery costs nothing in load space compared with the diesel: Volkswagen quotes 5.8 cubic metres in the short van and 6.8 in the long one, though the dimensions table in its current brochure gives 5.9 and 6.6. The long van takes three Euro pallets, and an 8ft by 4ft board fits between the wheel arches.
 
 Volkswagen's current brochure gives electric panel van payloads of 1,030kg to 1,158kg, depending on specification, with the best of 1,158kg for the entry-level long-wheelbase 136hp van. Those figures are worked out as gross weight minus kerb weight with no driver aboard, so check the plated figure for your exact van. Every version can tow a 2,300kg trailer.
 
