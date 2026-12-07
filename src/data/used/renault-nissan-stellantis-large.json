@@ -13,7 +13,7 @@
       "Kangoo E-Tech (2020-21 rebadge of the old Z.E.)",
       "Kangoo E-Tech Electric"
     ],
-    "summary": "Two very different vans share the name. The old Kangoo Z.E. (2011-2021) is one of the cheapest electric vans you can buy used, but range is short and many were sold with the battery on a separate monthly lease, so check that first. The current Kangoo E-Tech (from 2022) is a modern small van with a 45kWh battery, rapid charging and about 180 miles official range.",
+    "summary": "Two very different vans share the name. The old Kangoo Z.E. (2011-2021) is one of the cheapest electric vans you can buy used, but range is short and many were sold with the battery on a separate monthly lease, so check that first. The Kangoo E-Tech from 2022 is a modern small van with a 45kWh battery, rapid charging and about 180 miles official range, and most used ones are this version. Renault's model-year-27 van (brochure dated October 2026) has the same body with a 52kWh battery and 100kW charging.",
     "generations": [
       {
         "years": "2011-2017",
@@ -56,12 +56,18 @@
             "wltpMiles": "186 (Parkers; up to 285km)",
             "realWorldMiles": "not confirmed (sister eCitan managed about 135 miles in Honest John's test)",
             "notes": ""
+          },
+          {
+            "kWh": "52 (model-year-27 van, Renault UK brochure dated 26 October 2026)",
+            "wltpMiles": "up to 214 (Renault UK brochure, October 2026)",
+            "realWorldMiles": "not confirmed",
+            "notes": "115kW (155hp) motor. Check which battery a van has before you buy."
           }
         ],
         "acKw": "22 at UK launch, per launch reports. Parkers' valuation list labels some versions '[22kW Ch]', which suggests not every UK van has it, so check (some markets 11)",
-        "dcKw": "80 (Renault press material also says 75). Parkers says rapid charging is standard on all UK versions",
+        "dcKw": "80 on 45kWh vans (Renault press material also says 75), 100 on the 52kWh van. Parkers says rapid charging is standard on all UK versions",
         "connector": "CCS",
-        "notes": "UK prices announced July 2022, Start and Advance trims, from £26,500 + VAT after the grant. 90kW (120-121hp) motor. Same underpinnings as the Nissan Townstar EV and Mercedes eCitan."
+        "notes": "UK prices announced July 2022, Start and Advance trims, from £26,500 + VAT after the grant. 90kW (120-121hp) motor on 45kWh vans; Renault's model-year-27 52kWh van has a 115kW (155hp) motor. Same underpinnings as the Nissan Townstar EV and Mercedes eCitan, which keep the 45kWh battery and 90kW motor."
       }
     ],
     "batteryWarranty": "Old Z.E. on battery lease: the battery belongs to Renault/RCI and is covered by the lease agreement against faults and capacity loss while the lease runs. Old Z.E. with owned battery: 5 years / 60,000 miles, whichever comes first (Parkers; Renault quoted 5 years / 100,000km elsewhere). Most are now out of battery cover. New Kangoo E-Tech: 8 years, and Renault replaces any battery that drops below 70% capacity with a brand-new one (Parkers). Renault's non-UK sites give 160,000km (100,000 miles); the UK mileage limit and whether cover transfers to a new owner were not confirmed. The van itself has 3 years / 100,000 miles (Parkers).",
@@ -146,7 +152,7 @@
       "Townstar EV Visia/Acenta/Tekna",
       "Townstar Evalia EV (passenger)"
     ],
-    "summary": "Nissan's version of the Renault Kangoo E-Tech, launched in 2022 to replace the e-NV200. It has the same 45kWh battery and motor, about 180 miles official range and CCS rapid charging. Used ones are fairly cheap because there are plenty around, and the 8-year battery warranty means most still have cover left.",
+    "summary": "Nissan's version of the Renault Kangoo E-Tech, launched in 2022 to replace the e-NV200. It has a 45kWh battery and 90kW motor, as the Kangoo E-Tech did before Renault's 52kWh update, with about 180 miles official range and CCS rapid charging. Used ones are fairly cheap because there are plenty around, and the 8-year battery warranty means most still have cover left.",
     "generations": [
       {
         "years": "2022-present",
@@ -210,7 +216,7 @@
       "Mercedes Citan Electric",
       "EQT (passenger version)"
     ],
-    "summary": "A Mercedes-badged sister to the Renault Kangoo E-Tech and Nissan Townstar EV, with the same 45kWh battery and about 175 miles official range. It reached the UK late, in autumn 2023, so used examples are young and fairly few.",
+    "summary": "A Mercedes-badged sister to the Renault Kangoo E-Tech and Nissan Townstar EV, with a 45kWh battery, like the Townstar and the pre-update Kangoo, and about 175 miles official range. It reached the UK late, in autumn 2023, so used examples are young and fairly few.",
     "generations": [
       {
         "years": "2023-2026 (UK; dates per Parkers)",
@@ -245,7 +251,7 @@
     ],
     "usedPrices": "Approximate: Parkers' used valuation range for the eCitan (2023-2026) is £7,125-£21,500 (checked October 2026, covering all years, versions and mileages). There are very few used listings, and asking prices are likely to sit above an equivalent Townstar or Kangoo.",
     "bestBuy": "Any eCitan with full Mercedes service history and the lighting and control-unit recall work done. They're all the same 45kWh / 22kW AC / 75kW DC spec, so choose on mileage and trim.",
-    "avoid": "Paying a big premium over an identical-under-the-skin Kangoo E-Tech or Townstar EV unless you want the Mercedes dealer network.",
+    "avoid": "Paying a big premium over a 45kWh Kangoo E-Tech or Townstar EV, which share its underpinnings, unless you want the Mercedes dealer network.",
     "checks": [
       "Ask Mercedes, using the VIN, whether the lighting and control-unit recalls have been done.",
       "Check the indicators and dipped headlights work (subject of a recall).",

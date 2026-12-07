@@ -43,6 +43,7 @@ const groups = Object.entries(TWINS).map(([key, t]) => ({ ...t, vans: VANS.filte
           <h3>{g.name} <span class="tag">{SIZES[g.vans[0].size].short}</span></h3>
           <p class="muted">{g.note}</p>
           <p>{g.vans.map((v, i) => <>{i > 0 && ' · '}<a href={`/vans/${v.slug}/`}>{v.name}</a></>)}</p>
+          {g.differs && <p class="small">These share a body and chassis, but the battery, motor and charging can differ by badge, so compare the specs as well as the deal.</p>}
         </section>
       ))}
 

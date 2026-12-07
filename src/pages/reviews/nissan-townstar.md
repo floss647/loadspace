@@ -278,7 +278,7 @@ facts:
     quote: "The maximum discount available for some small vans is £2,500"
 ---
 
-The Townstar EV is Nissan's version of Renault's Kangoo E-Tech. It shares its underpinnings with the Renault Kangoo and Mercedes Citan, and the Nissan's cabin and touchscreen are nearly identical to the Renault's. The Townstar has a 45kWh battery and front-mounted motor, while Renault's current UK Kangoo brochure is for an updated 52kWh van. It replaces the e-NV200, Nissan's earlier small electric van. So beyond the battery, what you're choosing here is the badge, and with it the warranty, the price and the dealer.
+The Townstar EV is Nissan's version of Renault's Kangoo E-Tech. It shares its underpinnings with the Renault Kangoo and Mercedes Citan, and the Nissan's cabin and touchscreen are nearly identical to the Renault's. The Townstar has a 45kWh battery and front-mounted motor, while Renault's current UK Kangoo brochure is for an updated 52kWh van. It replaces the e-NV200, Nissan's earlier small electric van. So beyond the battery, motor and charging speed, what you're choosing here is the badge, and with it the warranty, the price and the dealer.
 
 ### Who it's for
 
