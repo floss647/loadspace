@@ -3,11 +3,14 @@ layout: ../../layouts/NewsPost.astro
 title: "Electric van sales still less than half the target"
 date: 2026-12-07T09:00:00Z
 tag: Sales
-summary: "3,622 electric vans were registered in November, up 24.5%, according to SMMT, but most of the growth came from heavier vans. Electric vans up to 3.5 tonnes fell from 11.8% to 10.6% of all registrations. So far this year the share is 11.1%, less than half the 24% target, with a 34% target due from January under the current rules."
+summary: "3,622 electric vans were registered in November, up 24.5%, according to SMMT, but most of the growth came from heavier vans. Electric vans up to 3.5 tonnes fell from 11.8% to 10.6% of SMMT's total registrations. So far this year the share is 11.1%, less than half the 24% target, with a 34% target due from January under the current rules."
 stat: "12.4%"
 statLabel: "of the new van market in November was electric. So far this year it's 11.1%, against a 24% target."
 photo: ford-transit
 photoCaption: "An electric Ford E-Transit large van, on German plates. UK vans are right-hand drive."
+factCheck:
+  by: "independent fact-checker"
+  date: 2026-12-07
 sources:
   - https://www.smmt.co.uk/van-market-recovery-continues-but-electric-uptake-still-only-half-of-target/
   - https://www.gov.uk/zero-emission-vehicle-grants/vans
@@ -157,7 +160,7 @@ facts:
   - claim: "their share of SMMT's total fell from 11.8% to 10.6%"
     source: https://www.smmt.co.uk/van-market-recovery-continues-but-electric-uptake-still-only-half-of-target/
     quote: "BEV < 3.5t 3,101 2,799 10.8% 10.6% 11.8%"
-  - claim: "fell from 11.8% to 10.6% of all registrations"
+  - claim: "fell from 11.8% to 10.6% of SMMT's total registrations"
     calc: "SMMT fuel-type table: BEV < 3.5t share of total registrations (including heavier electric vans) 10.6% in November 2026 against 11.8% a year earlier: 3,101 / 29,163 = 10.6%; 2,799 / 23,681 = 11.8%"
   - claim: "10.6%"
     source: https://www.smmt.co.uk/van-market-recovery-continues-but-electric-uptake-still-only-half-of-target/
