@@ -284,7 +284,7 @@ options:
         quote: "Metallic paint (please note Agave Blue and Energy red are priced as metallic) o o o £750.00"
 factCheck:
   by: "independent fact-checker"
-  date: 2026-11-01
+  date: 2026-12-07
 facts:
   - claim: "3 November 2026"
     archive: sources/renault-van-price-guide-2026-11.pdf

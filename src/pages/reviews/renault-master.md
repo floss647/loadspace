@@ -21,7 +21,7 @@ bad:
   - "Three-year van warranty, where the Nissan twin gets five"
 factCheck:
   by: "independent fact-checker"
-  date: 2026-11-23
+  date: 2026-12-07
 sources:
   - sources/renault-van-price-guide-2026-11.pdf
   - sources/renault-master-van-brochure-2026-06.pdf
