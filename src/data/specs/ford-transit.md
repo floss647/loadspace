@@ -3,7 +3,7 @@ van: ford-transit
 title: "Ford E-Transit specs"
 summary: "Body sizes, batteries, motors, standard equipment and options for each E-Transit panel van and double cab-in-van, from Ford UK's own price list."
 date: 2026-11-01T09:00:00Z
-sourceLabel: "Ford UK Transit price list, 6 November 2026"
+sourceLabel: "Ford UK Transit price list, effective 28 August 2026, revised November 2026"
 tables:
   - title: "Versions and batteries"
     head: ["Version", "Trims", "Battery", "Motor"]
@@ -756,9 +756,12 @@ factCheck:
   by: "independent fact-checker"
   date: 2026-11-01
 facts:
-  - claim: "6 November 2026"
+  - claim: "28 August 2026"
     archive: sources/ford-transit-price-list-2026-11.pdf
-    quote: "Effective: 6th November 2026"
+    quote: "This price list is effective from 28th August 2026"
+  - claim: "revised November 2026"
+    archive: sources/ford-transit-price-list-2026-11.pdf
+    quote: "Updated: 2nd November 2026"
   - claim: "68kWh"
     archive: sources/ford-transit-price-list-2026-11.pdf
     quote: "Van Trend 350M MWB / L2 H2 Electric Motor [198kW/269PS] 1-speed automatic Electric Drive N/A ZERO Standard Range 68kWh RWD"
