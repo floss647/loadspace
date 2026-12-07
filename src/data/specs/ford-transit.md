@@ -754,7 +754,7 @@ options:
         quote: "Vehicle Integration System JRSAB 51I O O O O £400.00"
 factCheck:
   by: "independent fact-checker"
-  date: 2026-11-01
+  date: 2026-12-07
 facts:
   - claim: "28 August 2026"
     archive: sources/ford-transit-price-list-2026-11.pdf

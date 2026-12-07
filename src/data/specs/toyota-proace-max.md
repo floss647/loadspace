@@ -244,7 +244,7 @@ options:
         quote: "Nextbase Front-facing Dash Camera (Centre m m m £ 249.17"
 factCheck:
   by: "independent fact-checker"
-  date: 2026-11-01
+  date: 2026-12-07
 facts:
   - claim: "1 December 2026"
     archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
