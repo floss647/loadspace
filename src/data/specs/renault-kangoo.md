@@ -29,7 +29,6 @@ notes:
   - "These figures are for the model-year-27 Kangoo E-Tech in Renault UK's brochure dated 26 October 2026. Parts of that brochure haven't been updated: one page still says up to 190 miles, and its charging-time page still refers to a 44kWh battery and to the older 80kW-charging van, so we don't show its charging times. We show the figures from its specification table."
   - "Renault's price guide lists model-year-26.5 and model-year-27 Kangoo E-Tech vans at the same prices, without saying which battery each has, so check which van you're quoted."
   - "Renault's current brochure gives no payload, and its gross and kerb weights are the same as in its brochure for the 45kWh van, so we can't confirm the 52kWh van's payload. Check the plated figure with the dealer."
-  - "Renault's price guide says the optional Rough Terrain Pack cuts payload by around 250kg."
   - "Renault also sells an LL21 Kangoo E-Tech crew van, which is not covered here."
 versions:
   - name: "ML19 panel van (medium wheelbase)"
@@ -214,7 +213,7 @@ options:
         quote: "Comfort and Safety pack 360o degree parking sensors Adaptive cruise control Blind spot warning 10'' openR link multimedia system with navigation & apps - - - - - O O - - - £750 £150 £900 Heated leather steering wheel Rear cross trafic alert Glossy Black Wing Mirrors LED lateral indictators"
       - name: "Rough Terrain Pack"
         price: "£300"
-        note: "Advance E-Tech ML19 only. 20mm more ground clearance, underbody protection, all-weather tyres and Grip Xtend. Reduces payload"
+        note: "Advance E-Tech ML19 only. 20mm more ground clearance, underbody protection, all-weather tyres and Grip Xtend"
         quote: "Rough Terrain Pack(9) 20 mm + of ground clearance Steel protection under engine O O - O O O - - - - £300 £60 £360 All-weather tyres Grip Xtend*"
       - name: "Spare wheel"
         price: "£150"
@@ -327,9 +326,6 @@ facts:
   - claim: "83mph"
     archive: sources/renault-kangoo-van-brochure-2026-10.pdf
     quote: "83 mph / 135 km/h"
-  - claim: "around 250kg"
-    archive: sources/renault-van-price-guide-2026-11.pdf
-    quote: "Removes increase payload, payload will reduce by circa 250kg"
   - claim: "Renault's current brochure gives no payload"
     archive: sources/renault-kangoo-van-brochure-2026-10.pdf
     quote: "weights and loads (kg)* internal combustion engine electric version advance extra E-Tech max. gross vehicle weight 2,260 2,235 2,230 max. unladen kerb weight 1,464 1,434 1,622 max. trailer weight"

@@ -21,7 +21,7 @@ bad:
   - "Misses some of the Ford's clever extras"
 factCheck:
   by: "independent fact-checker"
-  date: 2026-11-06
+  date: 2026-12-07
 sources:
   - https://www.volkswagen-vans.co.uk/idhub/content/dam/onehub_nfz/importers/gb/downloads/price-guides/transporter/transporters-pl.pdf
   - https://www.volkswagen-vans.co.uk/idhub/content/dam/onehub_nfz/importers/gb/downloads/brochures/transporter-panel-van/transporter-brochure.pdf

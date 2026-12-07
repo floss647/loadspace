@@ -32,7 +32,9 @@ export const TWINS = {
   },
   'renault-small': {
     name: 'Renault Kangoo family',
-    note: 'Built by Renault. Nissan and Mercedes versions share the body and powertrains.',
+    note: 'Built by Renault. All three share their underpinnings, but the battery and charging can differ by badge, so compare the specs.',
+    // Set when the badges no longer have identical drivetrains, so pages don't call them the same van.
+    differs: true,
   },
   'vw-ford-small': {
     name: 'VW Caddy family',

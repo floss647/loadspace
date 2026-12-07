@@ -47,7 +47,7 @@ export const CAVEATS = {
   'peugeot-boxer': { range: 'so it calculates these ranges using the WLTP method instead', payload: 'so the driver counts against these figures' },
   'peugeot-expert': { payload: "so the driver's weight comes out of the payload" },
   'peugeot-partner': { payload: ["Payloads are Peugeot's maximum indicative figures", "The driver's weight counts towards them"] },
-  'renault-kangoo': { range: 'without splitting it by version', payload: 'Rough Terrain Pack' },
+  'renault-kangoo': { range: 'without splitting it by version', payload: "so we can't confirm the 52kWh van's payload" },
   'renault-master': { range: 'without saying which versions fall into each class', payload: 'without saying which gross weight it applies to' },
   'toyota-proace-city': { range: 'so check them with a dealer', payload: 'so check them with a dealer' },
   'toyota-proace-max': { range: 'so check them with a dealer', payload: "so we've left payload out" },
@@ -200,7 +200,9 @@ export function quickAnswers(van, specs, review) {
   // Rebadged twins, from the same data as the page's "Same van, other badges" section.
   const twins = twinsOf(van).filter((t) => t.electric);
   if (twins.length && TWINS[van.twin]) {
-    qa.push({ key: 'twins', q: `Is the ${van.name} the same as another ${kind}?`, a: `Yes, the same ${kind} is also sold as the ${list(twins.map((t) => t.name))}. ${TWINS[van.twin].note}` });
+    qa.push({ key: 'twins', q: `Is the ${van.name} the same as another ${kind}?`, a: TWINS[van.twin].differs
+      ? `It's closely related to the ${list(twins.map((t) => t.name))}. ${TWINS[van.twin].note}`
+      : `Yes, the same ${kind} is also sold as the ${list(twins.map((t) => t.name))}. ${TWINS[van.twin].note}` });
   }
 
   return qa.slice(0, 6);

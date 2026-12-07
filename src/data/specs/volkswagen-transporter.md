@@ -651,7 +651,7 @@ options:
         quote: "Second battery (80 Ah, AGM). Not available in combination with Second battery (95 Ah, AGM) (8FF). 8FB PV/K £190.00 £228.00 £190.00 £228.00 £190.00 £228.00 £190.00 £228.00"
 factCheck:
   by: "independent fact-checker"
-  date: 2026-11-01
+  date: 2026-12-07
 facts:
   - claim: "data correct at 1 October 2026"
     calc: "VW's brochure prints 'Data correct at 01.10.2026.' (quote below), i.e. 1 October 2026."
