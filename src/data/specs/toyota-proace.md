@@ -287,19 +287,10 @@ facts:
     quote: "Price list effective from - 1st December 2026"
   - claim: "the 2026 model year vans are the 50kWh medium Icon, the 75kWh medium Icon or Sport and the 75kWh long Icon"
     archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
-    quote: "Icon Ply Lining 50kWh Medium Electric 50kWh Auto PE457P"
-  - claim: "the 2026 model year vans are the 50kWh medium Icon, the 75kWh medium Icon or Sport and the 75kWh long Icon"
-    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
-    quote: "Icon Ply Lining 75kWh Medium Electric 75kWh Auto PE457R"
-  - claim: "the 2026 model year vans are the 50kWh medium Icon, the 75kWh medium Icon or Sport and the 75kWh long Icon"
-    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
-    quote: "Icon Ply Lining 75kWh Long Electric 75kWh Auto PE457W"
-  - claim: "the 2026 model year vans are the 50kWh medium Icon, the 75kWh medium Icon or Sport and the 75kWh long Icon"
-    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
-    quote: "Sport Ply Lining 75kWh Medium Electric 75kWh Auto PE457T"
+    quote: "Toyota Proace EV LCV PRICE LIST 2026 Model Year Price list effective from - 1st December 2026 VED On the Road Maximum Commercial Battery Electric Delivery & Retail / Grade Body Engine Trans Model Code CO2 Basic Price VAT On the Road with OZEV Reclaimable Vehicle On Size Motor Band £ Plates List Price # GRANT * VAT # Road Active Platform Cab 75kWh Medium Electric 75kWh Auto PE458D 100 kW 0 g/km LCV £ 360 £ 39,878.33 £ 7,975.67 £ 826.00 £ 47,854.00 £ 49,095.00 £ 44,095.00 £ 8,113.34 £ 40,981.66 Icon Ply Lining 50kWh Medium Electric 50kWh Auto PE457P 100 kW 0 g/km LCV £ 360 £ 37,128.33 £ 7,425.67 £ 826.00 £ 44,554.00 £ 45,795.00 £ 40,795.00 £ 7,563.34 £ 38,231.66 Icon Ply Lining 75kWh Medium Electric 75kWh Auto PE457R 100 kW 0 g/km LCV £ 360 £ 41,836.67 £ 8,367.33 £ 826.00 £ 50,204.00 £ 51,445.00 £ 46,445.00 £ 8,505.00 £ 42,940.00 Icon Ply Lining 75kWh Long Electric 75kWh Auto PE457W 100 kW 0 g/km LCV £ 360 £ 42,461.67 £ 8,492.33 £ 826.00 £ 50,954.00 £ 52,195.00 £ 47,195.00 £ 8,630.00 £ 43,565.00 Sport Ply Lining 75kWh Medium Electric 75kWh Auto PE457T"
   - claim: "The 2027 model year list has 75kWh Icon vans only, medium or long"
     archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
-    quote: "Icon Load Lining 75kWh Medium Electric 75kWh Auto PE557R 100 kW 0 g/km LCV £ 360 £ 42,086.67 £ 8,417.33 £ 826.00 £ 50,504.00 £ 51,745.00 £ 46,745.00 £ 8,555.00 £ 43,190.00 Icon Load Lining 75kWh Long Electric 75kWh Auto PE557W"
+    quote: "Toyota Proace EV LCV PRICE LIST 2027 Model Year Price list effective from - 1st December 2026 VED Maximum Battery Electric Delivery & Retail / On the Road with Commercial Grade Body Engine Trans Model Code CO2 Basic Price VAT On the Road Reclaimable Size Motor Plates List Price # OZEV GRANT * Vehicle On Road Band £ VAT # Active Platform Cab 75kWh Medium Electric 75kWh Auto PE558D 100 kW 0 g/km LCV £ 360 £ 39,878.33 £ 7,975.67 £ 826.00 £ 47,854.00 £ 49,095.00 £ 44,095.00 £ 8,113.34 £ 40,981.66 Icon Load Lining 75kWh Medium Electric 75kWh Auto PE557R 100 kW 0 g/km LCV £ 360 £ 42,086.67 £ 8,417.33 £ 826.00 £ 50,504.00 £ 51,745.00 £ 46,745.00 £ 8,555.00 £ 43,190.00 Icon Load Lining 75kWh Long Electric 75kWh Auto PE557W"
   - claim: "The 2027 model year list"
     archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
     quote: "Toyota Proace EV LCV PRICE LIST 2027 Model Year"
