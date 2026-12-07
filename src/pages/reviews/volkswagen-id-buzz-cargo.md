@@ -315,10 +315,10 @@ facts:
   - claim: "It comes with the 86kWh battery as standard"
     source: https://www.volkswagen-vans.co.uk/en/about-us/news/new-id-buzz-cargo-with-long-wheelbase-expands-the-electric-van-range.html
     quote: "86 kWh battery as standard"
-  - claim: "brings back buttons on the steering wheel"
+  - claim: "has buttons on the steering wheel"
     source: https://www.volkswagen-vans.co.uk/en/about-us/news/new-id-buzz-cargo-with-long-wheelbase-expands-the-electric-van-range.html
     quote: "buttons on the steering wheel make it easier to operate important vehicle, cockpit and infotainment functions"
-  - claim: "Volkswagen says UK order books are expected to open in early 2027, with the van going on sale in spring 2027"
+  - claim: "Volkswagen says UK order books are expected to open in early 2027, with UK market introduction planned for spring 2027"
     source: https://www.volkswagen-vans.co.uk/en/about-us/news/new-id-buzz-cargo-with-long-wheelbase-expands-the-electric-van-range.html
     quote: "Order books are expected to open in early 2027, with UK market introduction planned for spring 2027."
   - claim: "Its current UK price guide doesn't list it yet"
@@ -374,7 +374,7 @@ The Cargo's cab is plainer than the MPV's, with darker, harder plastics. The low
 
 The 58kWh Commerce is the one to buy for most businesses: it's the cheapest, and 218 miles is plenty for local work. Pick a 79kWh van only if you regularly cover long distances. Every version has a three-year, 100,000-mile warranty, and the battery is covered for eight years or 100,000 miles.
 
-If you need more room, it may be worth waiting. In August 2026 Volkswagen UK announced a long-wheelbase Cargo with a load compartment 250mm longer (up to 4.4 cubic metres in all), a payload of up to 700kg (rear-wheel drive) or 606kg (all-wheel drive), and a wider sliding door opening, so a Euro pallet can be loaded through the side door. It comes with the 86kWh battery as standard and brings back buttons on the steering wheel. Volkswagen says UK order books are expected to open in early 2027, with the van going on sale in spring 2027. Its current UK price guide doesn't list it yet.
+If you need more room, it may be worth waiting. In August 2026 Volkswagen UK announced a long-wheelbase Cargo with a load compartment 250mm longer (up to 4.4 cubic metres in all), a payload of up to 700kg (rear-wheel drive) or 606kg (all-wheel drive), and a wider sliding door opening, so a Euro pallet can be loaded through the side door. It comes with the 86kWh battery as standard and has buttons on the steering wheel. Volkswagen says UK order books are expected to open in early 2027, with UK market introduction planned for spring 2027. Its current UK price guide doesn't list it yet.
 
 ### Alternatives
 

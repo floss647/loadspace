@@ -151,6 +151,9 @@ facts:
   - claim: "Volkswagen's current brochure"
     archive: sources/vw-transporter-brochure-2026-10.pdf
     quote: "Data correct at 01.10.2026."
+  - claim: "electric versions carry up to 1 tonne"
+    archive: sources/vw-transporter-brochure-2026-10.pdf
+    quote: "Up to 1.28 tonnes maximum payload (for TDI models and up to 1 tonne for BEV models)"
   - claim: "gives electric panel van payloads of 1,030kg to 1,158kg"
     calc: "VW's current brochure (data correct at 1 October 2026), electric panel van weights table: payloads of 1,081kg (SWB Commerce), 1,158kg (LWB Commerce), 1,076kg (SWB Commerce Pro, 136PS and 218PS), 1,153kg (LWB Commerce Pro, 136PS and 218PS) and 1,030kg (SWB Commerce Pro S, 218PS and 286PS). Lowest 1,030kg, highest 1,158kg. Each is gross vehicle weight minus kerb weight, e.g. 3,350 - 2,192 = 1,158 and 3,225 - 2,195 = 1,030. The LWB Commerce Pro S row (3,225kg gross, 2,242kg kerb, 1,108kg payload) doesn't add up (3,225 - 2,242 = 983), so it isn't used; our spec file leaves it out too and gives the same 1,030kg to 1,158kg spread."
   - claim: "1,030kg"
@@ -391,7 +394,7 @@ The e-Transporter is Volkswagen's electric medium van, developed jointly with Fo
 
 There are two lengths, both with a roof comfortably under 2 metres, and the battery costs nothing in load space compared with the diesel: Volkswagen quotes 5.8 cubic metres in the short van and 6.8 in the long one, though the dimensions table in its current brochure gives 5.9 and 6.6. The long van takes three Euro pallets, and an 8ft by 4ft board fits between the wheel arches.
 
-Volkswagen's current brochure gives electric panel van payloads of 1,030kg to 1,158kg, depending on specification, with the best of 1,158kg for the entry-level long-wheelbase 136hp van. Those figures are worked out as gross weight minus kerb weight with no driver aboard, so check the plated figure for your exact van. Every version can tow a 2,300kg trailer.
+Volkswagen's current brochure gives electric panel van payloads of 1,030kg to 1,158kg, depending on specification, with the best of 1,158kg for the entry-level long-wheelbase 136hp van. Those figures are worked out as gross weight minus kerb weight with no driver aboard, so check the plated figure for your exact van. The same brochure's introduction says electric versions carry up to 1 tonne, which doesn't match its own weights table; we use the table, whose figures add up. Every version can tow a 2,300kg trailer.
 
 ### Range and charging in the real world
 

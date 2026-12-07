@@ -3,7 +3,7 @@ layout: ../../layouts/Review.astro
 title: "Toyota Proace Electric review"
 van: toyota-proace
 date: 2026-10-30T08:00:00Z
-summary: "Toyota's version of the Stellantis electric medium van is sold on its warranty, which keeps renewing with each Toyota service for up to 10 years. Toyota quotes up to 217 miles, and its December 2026 price list starts the electric van at £37,003 excluding VAT, for a 2026 model year 50kWh van."
+summary: "Toyota's version of the Stellantis electric medium van is sold on its warranty, which keeps renewing with each Toyota service for up to 10 years. Toyota quotes up to 217 miles (75kWh battery), and its December 2026 price list starts the electric van at £37,003 excluding VAT, for a 2026 model year 50kWh van."
 specs:
   price: "£37,003"
   range: "217 miles"
