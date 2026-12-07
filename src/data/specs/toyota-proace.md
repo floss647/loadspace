@@ -2,8 +2,8 @@
 van: toyota-proace
 title: "Toyota Proace Electric specs"
 summary: "Load space, payload, range, towing and charging for each Proace Electric panel van, plus Toyota's paid options and their prices before VAT."
-date: 2026-11-01T09:00:00Z
-sourceLabel: "Toyota UK Proace Electric price list, April 2026, and Toyota UK Proace brochure, April 2025"
+date: 2026-12-07T09:00:00Z
+sourceLabel: "Toyota UK price list effective from 1 December 2026 (Proace EV, 2026 model year), and Toyota UK Proace brochure, April 2025"
 tables:
   - title: "Range, payload and weight"
     head: ["Version", "Battery", "Range", "Payload", "Gross weight"]
@@ -31,11 +31,11 @@ tables:
       - ["Gross train weight", "4,100kg", "4,021kg (medium), 4,053kg (long)"]
       - ["Top speed", "80mph", "80mph"]
 notes:
-  - "The range, payload, load space, charging and towing figures come from Toyota's UK Proace brochure dated April 2025, which is older than the April 2026 price list, so check them with a dealer."
+  - "The range, payload, load space, charging and towing figures come from Toyota's UK Proace brochure dated April 2025, which is older than the December 2026 price list, so check them with a dealer."
   - "For the 50kWh van, the brochure's WLTP table gives 133 miles, but another page says up to 143 miles. We show the WLTP table figure."
   - "For the 75kWh vans, Toyota gives one figure of up to 215 miles. Its WLTP table shows 132 to 215 miles across all 75kWh bodies, including the platform cab, without splitting them."
-  - "The 50kWh and long 75kWh vans come as Icon only. The medium 75kWh van comes as Icon or Sport, and Toyota doesn't list a separate payload for the Sport."
-  - "Option prices are from the April 2026 price list. Standard equipment comes from the equipment table in the older brochure. The brochure's grade pages don't match that table, so check equipment with a dealer."
+  - "In Toyota's December 2026 price list, the 2026 model year vans are the 50kWh medium Icon, the 75kWh medium Icon or Sport and the 75kWh long Icon. The 2027 model year list has 75kWh Icon vans only, medium or long. Toyota doesn't list a separate payload for the Sport."
+  - "Option prices are from Toyota's price list effective from 1 December 2026, for 2026 model year vans. On 2027 model year vans, metallic paint is £583.33; the other options listed here cost the same. Standard equipment comes from the equipment table in the older brochure. The brochure's grade pages don't match that table, so check equipment with a dealer."
 versions:
   - name: "Medium, 50kWh"
     figures:
@@ -69,7 +69,7 @@ versions:
       towing: "1,000kg"
 shared:
   ac: "11kW"
-archive: sources/toyota-proace-electric-price-list-2026-04.pdf
+archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
 equipment:
   - trim: "Icon"
     archive: sources/toyota-proace-brochure-2025-04.pdf
@@ -237,48 +237,75 @@ options:
       - name: "Metallic paint"
         price: "£608.33"
         note: "Icon and Sport"
-        quote: "Metallic Paint \uF0A1 \uF0A1 \uF0A1 £608.33"
+        quote: "Metallic Paint Metallic Black, Silver Shadow & Falcon Grey m m m £ 608.33"
   - category: "Load area"
     items:
       - name: "Premium racking, right side (medium van, without ply lining only)"
-        price: "£1,037.50"
+        price: "£1,104.17"
         note: "Icon and Sport"
-        quote: "Premium Racking, Right Side (Medium – Non Ply Lined only) – \uF0A1 \uF0A1 £1,037.50"
+        quote: "Premium Racking, Right Side Medium - Non Ply Lined only - m m £ 1,104.17"
       - name: "Premium racking, left side (long van, without ply lining only)"
-        price: "£1,049.17"
+        price: "£1,104.17"
         note: "Icon"
-        quote: "Premium Racking, Left Side (Long – Non Ply Lined only) – \uF0A1 \uF0A1 £1,049.17"
+        quote: "Premium Racking, Left Side Long - Non Ply Lined only - m m £ 1,104.17"
       - name: "Premium racking, both sides (medium van, without ply lining only)"
-        price: "£1,565.83"
+        price: "£1,607.50"
         note: "Icon and Sport"
-        quote: "Premium Racking, Both Sides (Medium – Non Ply Lined only) – \uF0A1 \uF0A1 £1,565.83"
+        quote: "Premium Racking, Both Sides Medium - Non Ply Lined only - m m £ 1,607.50"
       - name: "Premium racking, both sides (long van, without ply lining only)"
-        price: "£1,582.50"
+        price: "£1,607.50"
         note: "Icon"
-        quote: "Premium Racking, Both Sides (Long – Non Ply Lined only) – \uF0A1 – £1,582.50"
+        quote: "Premium Racking, Both Sides Long - Non Ply Lined only - m - £ 1,607.50"
       - name: "Aluminium scuff plates"
         price: "£65.83"
         note: "Icon and Sport"
-        quote: "Aluminium Scuff Plates \uF0A1 \uF0A1 \uF0A1 £65.83"
+        quote: "Aluminium Scuff Plates m m m £ 65.83"
   - category: "Security"
     items:
       - name: "Meroni smart locks (three deadlocks or slam locks)"
-        price: "£665.83"
+        price: "£690.83"
         note: "Icon and Sport"
-        quote: "Meroni Smart Locks (3 Locks): Deadlock/Slamlock – \uF0A1 \uF0A1 £665.83"
+        quote: "Meroni Smart Locks (3 Locks) Deadlock / Slamlock - m m £ 690.83"
   - category: "Safety and driver assistance"
     items:
       - name: "Life Hammer Plus safety hammer"
         price: "£15.83"
         note: "Icon and Sport"
-        quote: "Safety Hammer - Life Hammer Plus \uF0A1 \uF0A1 \uF0A1 £15.83"
+        quote: "Safety Hammer - Life Hammer Plus m m m £ 15.83"
 factCheck:
   by: "independent fact-checker"
   date: 2026-11-01
 facts:
-  - claim: "April 2026"
-    archive: sources/toyota-proace-electric-price-list-2026-04.pdf
-    quote: "Offers available on Eligible Vehicles purchased between 1st April 2026"
+  - claim: "effective from 1 December 2026"
+    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
+    quote: "Toyota Proace EV LCV PRICE LIST 2026 Model Year Price list effective from - 1st December 2026"
+  - claim: "Proace EV, 2026 model year"
+    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
+    quote: "Toyota Proace EV LCV PRICE LIST 2026 Model Year"
+  - claim: "December 2026"
+    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
+    quote: "Price list effective from - 1st December 2026"
+  - claim: "the 2026 model year vans are the 50kWh medium Icon, the 75kWh medium Icon or Sport and the 75kWh long Icon"
+    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
+    quote: "Icon Ply Lining 50kWh Medium Electric 50kWh Auto PE457P"
+  - claim: "the 2026 model year vans are the 50kWh medium Icon, the 75kWh medium Icon or Sport and the 75kWh long Icon"
+    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
+    quote: "Icon Ply Lining 75kWh Medium Electric 75kWh Auto PE457R"
+  - claim: "the 2026 model year vans are the 50kWh medium Icon, the 75kWh medium Icon or Sport and the 75kWh long Icon"
+    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
+    quote: "Icon Ply Lining 75kWh Long Electric 75kWh Auto PE457W"
+  - claim: "the 2026 model year vans are the 50kWh medium Icon, the 75kWh medium Icon or Sport and the 75kWh long Icon"
+    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
+    quote: "Sport Ply Lining 75kWh Medium Electric 75kWh Auto PE457T"
+  - claim: "The 2027 model year list has 75kWh Icon vans only, medium or long"
+    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
+    quote: "Icon Load Lining 75kWh Medium Electric 75kWh Auto PE557R 100 kW 0 g/km LCV £ 360 £ 42,086.67 £ 8,417.33 £ 826.00 £ 50,504.00 £ 51,745.00 £ 46,745.00 £ 8,555.00 £ 43,190.00 Icon Load Lining 75kWh Long Electric 75kWh Auto PE557W"
+  - claim: "The 2027 model year list"
+    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
+    quote: "Toyota Proace EV LCV PRICE LIST 2027 Model Year"
+  - claim: "metallic paint is £583.33"
+    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
+    quote: "Metallic Paint Metallic Black, Silver Shadow & Falcon Grey m m £ 583.33"
   - claim: "50kWh"
     archive: sources/toyota-proace-brochure-2025-04.pdf
     quote: "Battery energy 50 kWh Battery energy 75 kWh"
