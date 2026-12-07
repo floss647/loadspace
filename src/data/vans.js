@@ -32,7 +32,7 @@ export const TWINS = {
   },
   'renault-small': {
     name: 'Renault Kangoo family',
-    note: 'Built by Renault. The Kangoo, Townstar and eCitan share their underpinnings, but the battery, motor and charging can differ by badge, so compare the specs.',
+    note: 'The Kangoo, Townstar and eCitan are all built by Renault and share their underpinnings, but the battery, motor and charging can differ by badge, so compare the specs.',
     // Set when the badges no longer have identical drivetrains, so pages don't call them the same van.
     differs: true,
   },

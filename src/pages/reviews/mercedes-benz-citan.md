@@ -10,7 +10,7 @@ specs:
   charging: "Not confirmed (Mercedes' January 2025 list says 75kW; a May 2025 review said 80kW)"
   payload: "616kg (with driver, L2 BASE van)"
   batteryWarranty: "8 years or 100,000 miles"
-verdict: "The eCitan is a well-made small electric van that the one full UK road test we found rated smooth and quiet to drive, and it comes with plenty of standard safety kit. You pay for the badge, though: it has the highest starting price of the three twins, and its 176-mile official range is shorter than the Kangoo's. Choose it if the Mercedes dealer, the cabin or a fleet policy matters to you; otherwise the Nissan Townstar EV gives you the same van with a longer warranty."
+verdict: "The eCitan is a well-made small electric van that the one full UK road test we found rated smooth and quiet to drive, and it comes with plenty of standard safety kit. You pay for the badge, though: it has the highest starting price of the three twins, and its 176-mile official range is shorter than the Kangoo's. Choose it if the Mercedes dealer, the cabin or a fleet policy matters to you; otherwise the Nissan Townstar EV, which shares its underpinnings and 45kWh battery, comes with a longer warranty."
 good: ["Plenty of safety kit as standard", "Smarter cabin than its twins", "Unlimited-mileage van warranty"]
 bad: ["Highest starting price of the three twins", "176-mile official range", "Modest payloads"]
 factCheck:
@@ -108,7 +108,7 @@ facts:
   - claim: "It shares its bodyshell and running gear"
     source: https://www.autoexpress.co.uk/renault/kangoo/361718/renault-kangoo-e-tech-long-term-test-surprisingly-sophisticated-small
     quote: "because they share the same bodyshell and running gear"
-  - claim: "with the 45kWh Kangoo"
+  - claim: "with the original Kangoo E-Tech"
     source: https://www.autoexpress.co.uk/renault/kangoo/361718/renault-kangoo-e-tech-long-term-test-surprisingly-sophisticated-small
     quote: "Power for the pair comes from a 120bhp electric motor connected to a 45kWh battery"
   - claim: "Renault's current UK Kangoo brochure is for an updated 52kWh van"
@@ -329,7 +329,7 @@ facts:
     quote: "battery capacity is increased from 45 to 52 kWh"
 ---
 
-The eCitan is the Mercedes-Benz version of the Renault Kangoo E-Tech. It shares its bodyshell and running gear with the 45kWh Kangoo, including a 45kWh battery and a single motor, while Renault's current UK Kangoo brochure is for an updated 52kWh van. The [Nissan Townstar EV](/vans/nissan-townstar/) is the third twin. Mercedes gives it its own interior and a different aftersales package, and it has some of its own suspension parts. Few UK road tests of the eCitan have been published, so this review leans mostly on published figures, chiefly Mercedes' January 2025 UK price list, the latest we have. Treat its figures as a guide and confirm them with a dealer.
+The eCitan is the Mercedes-Benz version of the Renault Kangoo E-Tech. It shares its bodyshell and running gear, including a 45kWh battery and a single motor, with the original Kangoo E-Tech, while Renault's current UK Kangoo brochure is for an updated 52kWh van. The [Nissan Townstar EV](/vans/nissan-townstar/) is the third twin. Mercedes gives it its own interior and a different aftersales package, and it has some of its own suspension parts. Few UK road tests of the eCitan have been published, so this review leans mostly on published figures, chiefly Mercedes' January 2025 UK price list, the latest we have. Treat its figures as a guide and confirm them with a dealer.
 
 ### Who it's for
 

@@ -67,7 +67,7 @@
         "acKw": "22 at UK launch, per launch reports. Parkers' valuation list labels some versions '[22kW Ch]', which suggests not every UK van has it, so check (some markets 11)",
         "dcKw": "80 on 45kWh vans (Renault press material also says 75), 100 on the 52kWh van. Parkers says rapid charging is standard on all UK versions",
         "connector": "CCS",
-        "notes": "UK prices announced July 2022, Start and Advance trims, from £26,500 + VAT after the grant. 90kW (120-121hp) motor on 45kWh vans; Renault's model-year-27 52kWh van has a 115kW (155hp) motor. Same underpinnings as the Nissan Townstar EV and Mercedes eCitan, which keep the 45kWh battery and 90kW motor."
+        "notes": "UK prices announced July 2022, Start and Advance trims, from £26,500 + VAT after the grant. 90kW (120-121hp) motor on 45kWh vans; Renault's model-year-27 52kWh van has a 115kW (155hp) motor. Same underpinnings as the Nissan Townstar EV and Mercedes eCitan, which have the 45kWh battery and 90kW motor."
       }
     ],
     "batteryWarranty": "Old Z.E. on battery lease: the battery belongs to Renault/RCI and is covered by the lease agreement against faults and capacity loss while the lease runs. Old Z.E. with owned battery: 5 years / 60,000 miles, whichever comes first (Parkers; Renault quoted 5 years / 100,000km elsewhere). Most are now out of battery cover. New Kangoo E-Tech: 8 years, and Renault replaces any battery that drops below 70% capacity with a brand-new one (Parkers). Renault's non-UK sites give 160,000km (100,000 miles); the UK mileage limit and whether cover transfers to a new owner were not confirmed. The van itself has 3 years / 100,000 miles (Parkers).",
@@ -118,7 +118,7 @@
       "Old Z.E.: make sure it's a 33kWh (2017-on, 7kW charger) not a 22kWh (3.5kW). The model year and charging rate tell them apart.",
       "Old Z.E.: test the cabin heater and check the front charge flap isn't broken.",
       "Old Z.E.: remember there's no rapid charging at all, so it must charge at base.",
-      "New E-Tech: check the 80kW CCS rapid charging works, whether it has the 22kW AC charger (Parkers lists some versions separately as '22kW'), and that the touchscreen and phone connection are stable.",
+      "New E-Tech: check the CCS rapid charging works (up to 80kW on 45kWh vans, 100kW on the 52kWh van), whether it has the 22kW AC charger (Parkers lists some versions separately as '22kW'), and that the touchscreen and phone connection are stable.",
       "New E-Tech: check how much of the 8-year battery warranty is left (Renault replaces packs below 70% capacity), and confirm the mileage limit with a Renault dealer."
     ],
     "sources": [
