@@ -3,7 +3,7 @@ layout: ../../layouts/Review.astro
 title: "Renault Kangoo E-Tech review"
 van: renault-kangoo
 date: 2026-10-30T08:00:00Z
-summary: "The van the Nissan and Mercedes versions are built from: sensibly sized, with a heat pump as standard and a reputation for a smooth, comfortable drive. Renault's current UK brochure is for the updated 52kWh van, with up to 214 miles and 100kW charging, but the van warranty is shorter than the Nissan twin's."
+summary: "The van the Nissan and Mercedes versions are built from: sensibly sized, with a reputation for a smooth, comfortable drive. Renault's current UK brochure is for the updated 52kWh van, with up to 214 miles and 100kW charging, but the van warranty is shorter than the Nissan twin's."
 specs:
   price: "£26,850"
   range: "214 miles (52kWh van)"
@@ -11,8 +11,8 @@ specs:
   payload: "Not confirmed (Renault's model-year-27 brochure gives no payload, and its weights are unchanged from the 45kWh van's)"
   batteryWarranty: "8 years or 100,000 miles"
 verdict: "The Kangoo E-Tech is a capable, likeable small electric van for local work, with a reputation for a smooth, comfortable drive and a load bay of more than 4 cubic metres in the long version. Renault's current UK brochure is for the updated 52kWh van, with faster 100kW charging, but its price guide doesn't say which battery each van has, and the road reports so far are for the older 45kWh van. Renault's three-year van warranty looks thin next to the five years Nissan gives the same van. Buy the long LL version for the extra space and, going by the 45kWh van, more payload, but get a quote on the Townstar EV first."
-good: ["Smooth, comfortable drive, judging by tests of the 45kWh van", "Heat pump as standard", "Long LL van has 4.2 cubic metres and is on the large-van grant list"]
-bad: ["Three-year van warranty, where the Nissan twin gets five", "Short ML van carried only 608kg in 45kWh form", "No through-load bulkhead or pillarless side door in the UK"]
+good: ["Smooth, comfortable drive, judging by tests of the 45kWh van", "Heat pump as standard on the 45kWh van", "Long LL van has 4.2 cubic metres and is on the large-van grant list"]
+bad: ["Three-year van warranty, where the Nissan twin gets five", "Charge time for the 52kWh van not yet confirmed by Renault UK", "No through-load bulkhead or pillarless side door in the UK"]
 factCheck:
   by: "independent fact-checker"
   date: 2026-11-01
@@ -205,7 +205,7 @@ facts:
   - claim: "around 140 miles as spring arrived"
     source: https://www.autoexpress.co.uk/renault/kangoo/361718/renault-kangoo-e-tech-long-term-test-surprisingly-sophisticated-small
     quote: "the van's range has taken a turn for the better, with 140 miles easily achievable on a full charge"
-  - claim: "A heat pump is standard"
+  - claim: "had a heat pump as standard"
     source: https://www.autoexpress.co.uk/renault/kangoo/van
     quote: "it comes with a heat pump as standard"
   # On the road
@@ -242,6 +242,12 @@ facts:
   - claim: "Renault says the updated van gets four levels of regenerative braking, up from three"
     source: https://media.renault.com/renault-kangoo-van-and-renault-kangoo-improvements-in-range-and-performance-with-new-onboard-technologies/?lang=eng
     quote: "Renault Kangoo VAN and Kangoo E-Tech electric now offer four levels of regenerative braking, compared with three previously"
+  - claim: "Renault's current UK brochure still says three"
+    archive: sources/renault-kangoo-van-brochure-2026-10.pdf
+    quote: "When driving, three regenerative braking modes extend your vehicle's driving range"
+  - claim: "not yet confirmed by Renault UK"
+    archive: sources/renault-kangoo-van-brochure-2026-10.pdf
+    quote: "Figures quoted are for a new Kangoo Van E-Tech Electric EV45 DC80 kW Start or advance with a standard DC 80 kW charger"
   - claim: "chosen with paddles on the steering wheel"
     source: https://media.renault.com/renault-kangoo-van-and-renault-kangoo-improvements-in-range-and-performance-with-new-onboard-technologies/?lang=eng
     quote: "The new steering wheel paddles allow the driver to select the required level directly"
@@ -351,12 +357,6 @@ facts:
   # Payload (current brochure has none; 45kWh van figures from the superseded brochure)
   - claim: "Not confirmed (Renault's model-year-27 brochure gives no payload, and its weights are unchanged from the 45kWh van's)"
     calc: "Renault's model-year-27 brochure (sources/renault-kangoo-van-brochure-2026-10.pdf, p15) has no payload row. Its E-Tech weights (ML gross 2,230kg, kerb 1,622kg; LL gross 2,510kg, kerb 1,726-1,746kg) are the same as in the 45kWh van's brochure (sources/renault-kangoo-van-brochure-2026-06.pdf). Model year 27 per the brochure cover; 45kWh per the older brochure's specification table"
-  - claim: "Short ML van carried only 608kg"
-    archive: sources/renault-kangoo-van-brochure-2026-06.pdf
-    quote: "max. payload 836 836 608"
-  - claim: "in 45kWh form"
-    archive: sources/renault-kangoo-van-brochure-2026-06.pdf
-    quote: "45 kWh lithium-ion battery with cooling system"
   - claim: "going by the 45kWh van"
     archive: sources/renault-kangoo-van-brochure-2026-06.pdf
     quote: "45 kWh lithium-ion battery with cooling system"
@@ -436,11 +436,11 @@ In October 2026 Renault announced an updated Kangoo E-Tech with a 52kWh battery,
 
 Renault's current UK brochure, for model year 27 and dated 26 October 2026, lists the E-Tech with the 52kWh battery, a 155hp motor, up to 214 miles on the official WLTP test and DC charging at up to 100kW. Its charging table gives 30 minutes for 20 to 80 per cent on a 100kW charger, but the table's footnote says its times are for the older 80kW van, and Renault's October announcement said 15 to 80 per cent in 30 minutes, so treat the charge time as unconfirmed. Other parts haven't caught up either: one page still says up to 190 miles, and the same charging table still lists a 44kWh battery. Renault's price guide, valid from 3 November 2026, lists model-year-26.5 and model-year-27 Kangoo E-Tech vans at the same prices, without saying which battery each has. The older 45kWh van charged at up to 80kW, so check which van you're quoted. Renault also announced vehicle-to-load (V2L) power, but we couldn't confirm it on UK vans, or whether the Nissan and Mercedes versions get the same upgrade.
 
-On the old 45kWh van, a long-term test managed around 130 miles in winter, dipping to about 100 miles in freezing weather, and around 140 miles as spring arrived. Expect more from the new battery, but we haven't seen tested figures. A heat pump is standard, which helps in the cold. More in our [charging guide](/guides/charging-an-electric-van/).
+On the old 45kWh van, a long-term test managed around 130 miles in winter, dipping to about 100 miles in freezing weather, and around 140 miles as spring arrived. Expect more from the new battery, but we haven't seen tested figures. The 45kWh van had a heat pump as standard, which helps in the cold; Renault's current brochure doesn't mention one. More in our [charging guide](/guides/charging-an-electric-van/).
 
 ### On the road
 
-Published road tests so far are of the older 45kWh van, so treat what follows as a guide to the new one. The Kangoo E-Tech has a reputation for being smooth, easy to drive and comfortable, with a quiet motor, though reports differ on how much road noise gets in at speed. The brake energy recovery is gentle: even the strongest setting won't bring it to a stop, so there's no one-pedal driving. Renault says the updated van gets four levels of regenerative braking, up from three, chosen with paddles on the steering wheel, but no road test has yet said how strong the top setting is.
+Published road tests so far are of the older 45kWh van, so treat what follows as a guide to the new one. The Kangoo E-Tech has a reputation for being smooth, easy to drive and comfortable, with a quiet motor, though reports differ on how much road noise gets in at speed. The brake energy recovery is gentle: even the strongest setting won't bring it to a stop, so there's no one-pedal driving. Renault says the updated van gets four levels of regenerative braking, up from three, chosen with paddles on the steering wheel, but Renault's current UK brochure still says three, so check on UK vans. No road test has yet said how strong the top setting is.
 
 ### Cab and kit
 
