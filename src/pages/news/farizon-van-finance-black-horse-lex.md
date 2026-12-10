@@ -6,6 +6,9 @@ tag: Buying
 summary: "Farizon dealers can now offer hire purchase through Black Horse and business contract hire through Lex Autolease on the SV and V7E electric vans, under a deal between Lloyds Banking Group and Jameel Motors UK. The announcement gives no rates."
 stat: "2"
 statLabel: "finance options now offered by Farizon dealers through Lloyds: hire purchase (Black Horse) and business contract hire (Lex Autolease)."
+factCheck:
+  by: "independent fact-checker"
+  date: 2026-12-10
 sources:
   - https://farizonauto.co.uk/article/lloyds-and-jameel-motors-drive-electric-van-finance-to-new-farizons
   - https://greenfleet.net/news/08122026/more-leasing-and-finance-options-farizon-electric-vans
