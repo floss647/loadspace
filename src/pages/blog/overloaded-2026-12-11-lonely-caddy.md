@@ -3,12 +3,13 @@ layout: ../../layouts/BlogPost.astro
 title: "Five pounds under the luxury line, and one very lonely Caddy"
 date: 2026-12-11T06:00:00Z
 photo: vw-caddy-cargo-car-park
-photoCaption: "A Volkswagen Caddy Cargo in a customer car park, keeping a lorry company. Not one of Clarion's vans."
-summary: "MPs look under the bonnet of the switch to electric and find a driveway divide, Volkswagen slips an electric estate in just under the luxury car tax line, a housing association adopts almost 300 vans, one of them a lonely Caddy, and Ford names a pickup colour after a desert island. This week's Overloaded."
+photoCaption: "A new Volkswagen Caddy Cargo, parked next to a lorry. Not one of Clarion's vans."
+summary: "MPs look under the bonnet of the switch to electric and find a driveway divide, Volkswagen slips an electric estate in just under the luxury car tax line, a housing association adopts almost 300 vans, one of them a lonely Caddy, and Ford offers a pickup in Desert Island Blue. This week's Overloaded."
 sources:
   - https://evfleetworld.co.uk/first-drive-volkswagen-id-polo/
   - https://evfleetworld.co.uk/mps-call-for-ev-charging-vat-cut-and-eved-rethink-to-close-driveway-divide/
   - https://www.gov.uk/vehicle-tax-rate-tables
+  - https://www.gov.uk/government/publications/electric-vehicle-excise-duty-eved
   - https://evfleetworld.co.uk/volkswagen-cuts-id-7-prices-by-up-to-5750-to-swerve-50000-luxury-car-tax/
   - https://vanfleetworld.co.uk/clarion-housing-upgrades-maintenance-fleet-with-300-van-volkswagen-order/
   - https://vanfleetworld.co.uk/ford-reveals-desert-race-inspired-ranger-raptor-special-edition/
@@ -38,9 +39,9 @@ facts:
   - claim: "the home-versus-public VAT gap"
     source: https://evfleetworld.co.uk/mps-call-for-ev-charging-vat-cut-and-eved-rethink-to-close-driveway-divide/
     quote: "shutting down legal routes to closing the home-versus-public VAT gap"
-  - claim: "eVED, the pay-per-mile tax, is confirmed for April 2028"
-    source: https://evfleetworld.co.uk/mps-call-for-ev-charging-vat-cut-and-eved-rethink-to-close-driveway-divide/
-    quote: "On the subject of the upcoming mileage-based Electric Vehicle Excise Duty (eVED) - confirmed for an April 2028 start in the Budget"
+  - claim: "eVED, the pay-per-mile tax, starts in April 2028"
+    source: https://www.gov.uk/government/publications/electric-vehicle-excise-duty-eved
+    quote: "take effect from 1 April 2028"
   - claim: "a phased introduction or transitional relief"
     source: https://evfleetworld.co.uk/mps-call-for-ev-charging-vat-cut-and-eved-rethink-to-close-driveway-divide/
     quote: "it suggests the Department for Transport should consider the case for a phased introduction or transitional relief for the new scheme"
@@ -171,17 +172,17 @@ The House of Commons Transport Committee has published a report on the switch to
 
 Here's why. It's also reported that the Budget locked in 20% VAT on public and workplace charging, with Finance Bill legislation backdated to 1 November 2026, which shuts down legal routes to closing the home-versus-public VAT gap. So a kilowatt-hour at home is a mild-mannered reporter, and the moment it reaches a street charger it goes into a phone box and comes out wearing a cape and a 20% VAT badge.
 
-Then, on top, eVED, the pay-per-mile tax, is confirmed for April 2028. The committee says the Department for Transport should consider the case for a phased introduction or transitional relief. Paying VAT on the electricity and then paying again for the miles is like a pub that charges you for the walk to the bar.
+Then, according to GOV.UK, eVED, the pay-per-mile tax, starts in April 2028. The committee reportedly says the Department for Transport should consider the case for a phased introduction or transitional relief. Paying VAT on the electricity and then paying again for the miles is like a pub that charges you for the walk to the bar.
 
-Van people get their own chapter. The committee found barriers for commercial operators, from high purchase costs to a shortage of suitable charging, and challenges slowing the rollout of depot charging. You could grow a beard waiting for a depot grid connection. A long one. Our [depot charging guide](/guides/depot-charging/) has the steps.
+Van people get their own chapter. The committee reportedly found barriers for commercial operators, from high purchase costs to a shortage of suitable charging, and challenges slowing the rollout of depot charging. You could grow a beard waiting for a depot grid connection. A long one. Our [depot charging guide](/guides/depot-charging/) has the steps.
 
-The chair, Ruth Cadbury, said the committee "has looked under the bonnet" at the government's policies, and that the government "needs to put its foot down". Two motoring metaphors in one statement. I've never managed that before lunch. Respect.
+It's reported that the chair, Ruth Cadbury, said the committee "has looked under the bonnet" at the government's policies, and that the government "needs to put its foot down". Two motoring metaphors in one statement. I've never managed that before lunch. Respect.
 
 ## Five pounds of luxury
 
 According to GOV.UK, an electric car with a list price of more than £50,000 pays an extra £440 a year in vehicle tax, for 5 years. They call it the Expensive Car Supplement. Fair enough for a gold-plated limousine with a butler in the boot.
 
-It's reported that Volkswagen has cut the price of its electric ID.7 and ID.7 Tourer by up to £5,750, moving four of the six versions below the line. And the star of the show is the ID.7 Tourer Pro S Match Plus, now listed at a P11D price of £49,995, which the report says is the figure the supplement is judged on.
+It's reported that Volkswagen has cut the price of its electric ID.7 and ID.7 Tourer by up to £5,750, moving four of the six versions below the line. And the headliner is the ID.7 Tourer Pro S Match Plus, now listed at a P11D price of £49,995, which the report says is the figure the supplement is judged on.
 
 Five pounds under. Five pounds. Somewhere a calculator has been given the rest of the week off. Standard kit includes a head-up display and massage seats, and in the eyes of the tax rules that's not a luxury car, by a fiver. I've paid more than that for a sandwich I didn't enjoy. In fairness, the reported on-the-road list price is £50,060, so at full price you still hand over more than fifty grand. I'm not cross. I'm impressed. Mind you, a Transit with a massage seat would never leave the depot.
 
