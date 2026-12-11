@@ -4,6 +4,9 @@ title: "Five pounds under the luxury line, and one very lonely Caddy"
 date: 2026-12-11T06:00:00Z
 photo: vw-caddy-cargo-car-park
 photoCaption: "A new Volkswagen Caddy Cargo, parked next to a lorry. Not one of Clarion's vans."
+factCheck:
+  by: "independent fact-checker"
+  date: 2026-12-11
 summary: "MPs look under the bonnet of the switch to electric and find a driveway divide, Volkswagen slips an electric estate in just under the luxury car tax line, a housing association adopts almost 300 vans, one of them a lonely Caddy, and Ford offers a pickup in Desert Island Blue. This week's Overloaded."
 sources:
   - https://evfleetworld.co.uk/first-drive-volkswagen-id-polo/
