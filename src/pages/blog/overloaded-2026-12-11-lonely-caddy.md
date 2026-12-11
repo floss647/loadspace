@@ -184,7 +184,7 @@ According to GOV.UK, an electric car with a list price of more than £50,000 pay
 
 It's reported that Volkswagen has cut the price of its electric ID.7 and ID.7 Tourer by up to £5,750, moving four of the six versions below the line. And the headliner is the ID.7 Tourer Pro S Match Plus, now listed at a P11D price of £49,995, which the report says is the figure the supplement is judged on.
 
-Five pounds under. Five pounds. Somewhere a calculator has been given the rest of the week off. Standard kit, the report says, includes a head-up display and massage seats, and in the eyes of the tax rules that's not a luxury car, by a fiver. I've paid more than that for a sandwich I didn't enjoy. In fairness, the reported on-the-road list price is £50,060, so at full price you still hand over more than fifty grand. I'm not cross. I'm impressed. Mind you, a Transit with a massage seat would never leave the depot.
+Five pounds under. Five pounds. Somewhere a calculator has been given the rest of the week off. Standard kit, the report says, includes a head-up display and massage seats, and in the eyes of the tax rules that's not a luxury car, by a fiver. I've paid more than that for a sandwich I didn't enjoy. In fairness, the reported on-the-road price is £50,060, so at full price you still hand over more than fifty grand. I'm not cross. I'm impressed. Mind you, a Transit with a massage seat would never leave the depot.
 
 ## Almost 300 vans and one Caddy
 
