@@ -39,7 +39,7 @@ facts:
   - claim: "the home-versus-public VAT gap"
     source: https://evfleetworld.co.uk/mps-call-for-ev-charging-vat-cut-and-eved-rethink-to-close-driveway-divide/
     quote: "shutting down legal routes to closing the home-versus-public VAT gap"
-  - claim: "eVED, the pay-per-mile tax, starts in April 2028"
+  - claim: "eVED starts in April 2028"
     source: https://www.gov.uk/government/publications/electric-vehicle-excise-duty-eved
     quote: "take effect from 1 April 2028"
   - claim: "a phased introduction or transitional relief"
@@ -95,7 +95,7 @@ facts:
   - claim: "£50,060"
     source: https://evfleetworld.co.uk/volkswagen-cuts-id-7-prices-by-up-to-5750-to-swerve-50000-luxury-car-tax/
     quote: "£50,060"
-  - claim: "Standard kit includes a head-up display and massage seats"
+  - claim: "includes a head-up display and massage seats"
     source: https://evfleetworld.co.uk/volkswagen-cuts-id-7-prices-by-up-to-5750-to-swerve-50000-luxury-car-tax/
     quote: "Standard equipment includes a head-up display, IQ.Light LED matrix headlights, massage seats and intelligent parking assistance."
   - claim: "Somewhere a calculator has been given the rest of the week off"
@@ -172,7 +172,7 @@ The House of Commons Transport Committee has published a report on the switch to
 
 Here's why. It's also reported that the Budget locked in 20% VAT on public and workplace charging, with Finance Bill legislation backdated to 1 November 2026, which shuts down legal routes to closing the home-versus-public VAT gap. So a kilowatt-hour at home is a mild-mannered reporter, and the moment it reaches a street charger it goes into a phone box and comes out wearing a cape and a 20% VAT badge.
 
-Then, according to GOV.UK, eVED, the pay-per-mile tax, starts in April 2028. The committee reportedly says the Department for Transport should consider the case for a phased introduction or transitional relief. Paying VAT on the electricity and then paying again for the miles is like a pub that charges you for the walk to the bar.
+Then, according to GOV.UK, eVED starts in April 2028. The committee reportedly says the Department for Transport should consider the case for a phased introduction or transitional relief. Paying VAT on the electricity and then paying again for the miles is like a pub that charges you for the walk to the bar.
 
 Van people get their own chapter. The committee reportedly found barriers for commercial operators, from high purchase costs to a shortage of suitable charging, and challenges slowing the rollout of depot charging. You could grow a beard waiting for a depot grid connection. A long one. Our [depot charging guide](/guides/depot-charging/) has the steps.
 
@@ -184,7 +184,7 @@ According to GOV.UK, an electric car with a list price of more than £50,000 pay
 
 It's reported that Volkswagen has cut the price of its electric ID.7 and ID.7 Tourer by up to £5,750, moving four of the six versions below the line. And the headliner is the ID.7 Tourer Pro S Match Plus, now listed at a P11D price of £49,995, which the report says is the figure the supplement is judged on.
 
-Five pounds under. Five pounds. Somewhere a calculator has been given the rest of the week off. Standard kit includes a head-up display and massage seats, and in the eyes of the tax rules that's not a luxury car, by a fiver. I've paid more than that for a sandwich I didn't enjoy. In fairness, the reported on-the-road list price is £50,060, so at full price you still hand over more than fifty grand. I'm not cross. I'm impressed. Mind you, a Transit with a massage seat would never leave the depot.
+Five pounds under. Five pounds. Somewhere a calculator has been given the rest of the week off. Standard kit, the report says, includes a head-up display and massage seats, and in the eyes of the tax rules that's not a luxury car, by a fiver. I've paid more than that for a sandwich I didn't enjoy. In fairness, the reported on-the-road list price is £50,060, so at full price you still hand over more than fifty grand. I'm not cross. I'm impressed. Mind you, a Transit with a massage seat would never leave the depot.
 
 ## Almost 300 vans and one Caddy
 
