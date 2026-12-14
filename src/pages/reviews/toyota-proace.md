@@ -3,24 +3,24 @@ layout: ../../layouts/Review.astro
 title: "Toyota Proace Electric review"
 van: toyota-proace
 date: 2026-10-30T08:00:00Z
-summary: "Toyota's version of the Stellantis electric medium van is sold on its warranty, which keeps renewing with each Toyota service for up to 10 years. Toyota quotes up to 217 miles, but the electric van is missing from Toyota's current UK price list, so we couldn't confirm what it costs."
+summary: "Toyota's version of the Stellantis electric medium van is sold on its warranty, which keeps renewing with each Toyota service for up to 10 years. Toyota quotes up to 217 miles (75kWh battery), and its December 2026 price list starts the electric van at £37,003 excluding VAT, for a 2026 model year 50kWh van."
 specs:
-  price: "Not confirmed (not in Toyota's 1 October 2026 price list)"
+  price: "£37,003"
   range: "217 miles"
   charging: "Not confirmed (Toyota gives charge times but no kW rating)"
   payload: "Not confirmed (Toyota quotes the same 1,000–1,300kg for electric and diesel)"
   batteryWarranty: "Eight years or 100,000 miles"
-verdict: "The Proace Electric is the twin to pick if long-term peace of mind matters more than the lowest price. Toyota's cover starts at three years or 60,000 miles and is extended with every Toyota service, up to 10 years or 100,000 miles, and Toyota says the battery has its own eight-year, 100,000-mile warranty. The trade-off is a commitment to Toyota servicing and a price that is hard to pin down: the electric van isn't in Toyota's current UK price list, so get a full spec sheet and a written quote before comparing it with the others."
+verdict: "The Proace Electric is the twin to pick if long-term peace of mind matters more than the lowest price. Toyota's cover starts at three years or 60,000 miles and is extended with every Toyota service, up to 10 years or 100,000 miles, and Toyota says the battery has its own eight-year, 100,000-mile warranty. The trade-off is a commitment to Toyota servicing. Toyota's December 2026 price list starts it at £37,003 before VAT, but 2027 model year vans come only with the 75kWh battery, from £41,962, so check which van you're being quoted before comparing it with the others."
 good: ["Warranty can run to 10 years with Toyota servicing", "Five years of roadside assistance", "Shares a well-proven body and drivetrain"]
-bad: ["Reported to cost more than its twins", "Warranty cover depends on Toyota servicing", "Missing from Toyota's current price list"]
+bad: ["Reported to cost more than its twins", "Warranty cover depends on Toyota servicing", "50kWh battery listed only on 2026 model year vans"]
 factCheck:
   by: "independent fact-checker"
-  date: 2026-11-23
+  date: 2026-12-07
 sources:
   - https://www.toyota.co.uk/new-cars/proace
   - https://www.toyota.co.uk/owners/toyota-warranty
   - https://www.toyota.co.uk/content/dam/toyota/nmsc/united-kingdom/electric/Toyota-Battery-Care-Terms-and-Conditions-19th-Feb-2026.pdf
-  - https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/261012-Toyota-Media-Site-price-list.pdf
+  - https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/261201-Toyota-Media-Site-Price-List.pdf
   - https://media.toyota.co.uk/toyota-professional-forges-ahead-with-greater-product-power-and-dedicated-customer-service/
   - https://www.parkers.co.uk/vans-pickups/toyota/proace/2016-review/
   - https://www.parkers.co.uk/vans-pickups/toyota/proace/2021-electric-review/
@@ -28,16 +28,36 @@ sources:
   - https://www.autoexpress.co.uk/citroen/dispatch
   - https://www.autoexpress.co.uk/best/electric-vans
   - https://www.autoexpress.co.uk/peugeot/expert
-  - https://www.gov.uk/plug-in-vehicle-grants/vans
+  - https://www.gov.uk/zero-emission-vehicle-grants/vans
 facts:
-  - claim: "Not confirmed (not in Toyota's 1 October 2026 price list)"
-    calc: "Toyota UK price list effective from 1 October 2026 (https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/261012-Toyota-Media-Site-price-list.pdf), checked 30 October 2026 and rechecked in our saved copy (sources/toyota-uk-price-list-all-models-2026-10.pdf) on 6 November 2026: its 'Toyota PROACE LCV PRICE LIST' pages list only diesel 1.5 D and 2.2 D versions. The only electric Proace models in the list are the Proace City Verso EV and Proace Verso EV people carriers, the Proace City Electric and the Proace Max EV. Toyota's separate Proace Electric price list (sources/toyota-proace-electric-price-list-2026-04.pdf) is effective from 1 April 2026, over six months old, its offers ran only to 30 June 2026 and Toyota's October list doesn't include the van, so it can't be used as a current price."
-  - claim: "missing from Toyota's current UK price list"
-    calc: "As above: the Proace LCV pages of Toyota's price list effective from 1 October 2026 list only diesel versions."
-  - claim: "Missing from Toyota's current price list"
-    calc: "As above: the Proace LCV pages of Toyota's price list effective from 1 October 2026 list only diesel versions."
-  - claim: "the price list Toyota issued from 1 October 2026"
-    source: https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/261012-Toyota-Media-Site-price-list.pdf
+  - claim: "£37,003"
+    calc: "Toyota UK price list effective from 1 December 2026 (sources/toyota-uk-price-list-all-models-2026-12.pdf, live at https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/261201-Toyota-Media-Site-Price-List.pdf), 'Toyota Proace EV LCV PRICE LIST 2026 Model Year': option model code PE457A, Icon Medium, 50kWh, listed under 'Without Ply lining', Basic Price £37,003.33 (VAT £7,400.67). Basic price is before VAT and before the grant, which the list deducts in a separate 'On the Road with OZEV GRANT' column. £37,003.33 rounded to the nearest pound = £37,003. It is the lowest basic price of any Proace Electric panel van on the list: the ply-lined version (PE457P) is £37,128.33, and the Active Platform Cab (£39,878.33) is dearer and isn't a panel van. Same convention as our Proace City and Proace Max reviews (cheapest panel van, without lining, basic price)."
+  - claim: "starts the electric van at"
+    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
+    quote: "Icon Medium Medium Electric 50kWh PE457A Auto 0 g/km LCV £ 360 £ 37,003.33"
+  - claim: "its December 2026 price list"
+    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
+    quote: "Toyota Proace EV LCV PRICE LIST 2026 Model Year Price list effective from - 1st December 2026"
+  - claim: "for a 2026 model year"
+    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
+    quote: "Toyota Proace EV LCV PRICE LIST 2026 Model Year"
+  - claim: "50kWh van"
+    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
+    quote: "Icon Medium Medium Electric 50kWh PE457A"
+  - claim: "2027 model year vans come only with the 75kWh battery, from £41,962"
+    calc: "Toyota's December 2026 list, 'Toyota Proace EV LCV PRICE LIST 2027 Model Year': the vans are Icon Load Lining 75kWh Medium (PE557R, £42,086.67) and Long (PE557W, £42,711.67), plus option model codes without load lining PE557C (Medium, £41,961.67) and PE557N (Long, £42,586.67), all 75kWh. The only other row is the Active Platform Cab 75kWh, which isn't a van. Lowest van basic price £41,961.67, rounded to £41,962."
+  - claim: "2027 model year vans come only with the"
+    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
+    quote: "Toyota Proace EV LCV PRICE LIST 2027 Model Year"
+  - claim: "with the 75kWh battery, from"
+    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
+    quote: "Icon Medium Medium Electric 75kWh PE557C Auto 0 g/km LCV £ 360 £ 41,961.67"
+  - claim: "50kWh battery listed only on 2026 model year vans"
+    calc: "In Toyota's December 2026 list the only 50kWh Proace EV rows (PE457P and PE457A) are on the 2026 Model Year page; every 2027 Model Year row is 75kWh (facts above and below)."
+  - claim: "the October 2026 list showed only diesel Proace vans"
+    calc: "Toyota UK price list effective from 1 October 2026 (sources/toyota-uk-price-list-all-models-2026-10.pdf), checked 30 October 2026 and 6 November 2026: its 'Toyota PROACE LCV PRICE LIST' pages list only diesel 1.5 D and 2.2 D versions, and it has no Proace EV LCV pages."
+  - claim: "the October 2026 list"
+    archive: sources/toyota-uk-price-list-all-models-2026-10.pdf
     quote: "Toyota PROACE LCV PRICE LIST 2026 Model Year Price list effective from - 1st October 2026"
   - claim: "217 miles"
     source: https://www.toyota.co.uk/new-cars/proace
@@ -63,8 +83,6 @@ facts:
   - claim: "WLTP table gives 133 miles for the 50kWh van"
     archive: sources/toyota-proace-brochure-2025-04.pdf
     quote: "ENVIRONMENTAL PERFORMANCE 100 kW Electric Motor & 50 kWh Battery Automatic 100 kW Electric Motor & 75 kWh Battery Automatic CO₂ Combined WLTP (g/km) 0 0 Power Consumption WLTP (kWh/100 miles) 39.6 38.9*/39.3§/40.2◊/54.1** Electric Consumption (Wh/mile) 246 242*/244§/250◊/336** Pure Electric Range - Combined WLTP (miles) 133"
-  - claim: "Toyota's price list effective from 1 October 2026 leaves the electric van out"
-    calc: "As above: the Proace LCV pages of Toyota's price list effective from 1 October 2026 list only diesel versions."
   - claim: "0 to 80% in about 32 minutes"
     source: https://www.toyota.co.uk/new-cars/proace
     quote: "0-80% Charging time DC 32 minutes"
@@ -90,15 +108,41 @@ facts:
     quote: "Max Payload (Electric) 1,000 - 1,300kg"
   - claim: "towing is rated at 1,000kg"
     calc: "Toyota's Proace page (https://www.toyota.co.uk/new-cars/proace), electric powertrain panel: 'Payload 1000 - 1300kg Towing Capacity 1000 kg'. 1000 kg = 1,000kg."
-  - claim: "Icon and Sport"
-    archive: sources/toyota-proace-electric-price-list-2026-04.pdf
-    quote: "Icon Medium"
-  - claim: "Icon and Sport"
-    archive: sources/toyota-proace-electric-price-list-2026-04.pdf
-    quote: "Sport Medium"
-  - claim: "Toyota's electric price list for April to June 2026"
-    archive: sources/toyota-proace-electric-price-list-2026-04.pdf
-    quote: "Offers available on Eligible Vehicles purchased between 1st April 2026 – 30th June 2026"
+  - claim: "Toyota's price list effective from 1 December 2026 has the electric van back on its own pages"
+    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
+    quote: "Toyota Proace EV LCV PRICE LIST 2026 Model Year Price list effective from - 1st December 2026"
+  - claim: "It lists two model years"
+    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
+    quote: "Toyota Proace EV LCV PRICE LIST 2027 Model Year Price list effective from - 1st December 2026"
+  - claim: "The 2026 model year vans come in Icon and Sport trims, with 50kWh and 75kWh batteries"
+    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
+    quote: "Toyota Proace EV LCV PRICE LIST 2026 Model Year Price list effective from - 1st December 2026 VED On the Road Maximum Commercial Battery Electric Delivery & Retail / Grade Body Engine Trans Model Code CO2 Basic Price VAT On the Road with OZEV Reclaimable Vehicle On Size Motor Band £ Plates List Price # GRANT * VAT # Road Active Platform Cab 75kWh Medium Electric 75kWh Auto PE458D 100 kW 0 g/km LCV £ 360 £ 39,878.33 £ 7,975.67 £ 826.00 £ 47,854.00 £ 49,095.00 £ 44,095.00 £ 8,113.34 £ 40,981.66 Icon Ply Lining 50kWh Medium Electric 50kWh Auto PE457P 100 kW 0 g/km LCV £ 360 £ 37,128.33 £ 7,425.67 £ 826.00 £ 44,554.00 £ 45,795.00 £ 40,795.00 £ 7,563.34 £ 38,231.66 Icon Ply Lining 75kWh Medium Electric 75kWh Auto PE457R 100 kW 0 g/km LCV £ 360 £ 41,836.67 £ 8,367.33 £ 826.00 £ 50,204.00 £ 51,445.00 £ 46,445.00 £ 8,505.00 £ 42,940.00 Icon Ply Lining 75kWh Long Electric 75kWh Auto PE457W 100 kW 0 g/km LCV £ 360 £ 42,461.67 £ 8,492.33 £ 826.00 £ 50,954.00 £ 52,195.00 £ 47,195.00 £ 8,630.00 £ 43,565.00 Sport Ply Lining 75kWh Medium Electric 75kWh Auto PE457T"
+  - claim: "The 2027 model year vans are Icon only, with the 75kWh battery, and there's also a 75kWh platform cab in Active trim"
+    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
+    quote: "Toyota Proace EV LCV PRICE LIST 2027 Model Year Price list effective from - 1st December 2026 VED Maximum Battery Electric Delivery & Retail / On the Road with Commercial Grade Body Engine Trans Model Code CO2 Basic Price VAT On the Road Reclaimable Size Motor Plates List Price # OZEV GRANT * Vehicle On Road Band £ VAT # Active Platform Cab 75kWh Medium Electric 75kWh Auto PE558D 100 kW 0 g/km LCV £ 360 £ 39,878.33 £ 7,975.67 £ 826.00 £ 47,854.00 £ 49,095.00 £ 44,095.00 £ 8,113.34 £ 40,981.66 Icon Load Lining 75kWh Medium Electric 75kWh Auto PE557R 100 kW 0 g/km LCV £ 360 £ 42,086.67 £ 8,417.33 £ 826.00 £ 50,504.00 £ 51,745.00 £ 46,745.00 £ 8,555.00 £ 43,190.00 Icon Load Lining 75kWh Long Electric 75kWh Auto PE557W"
+  - claim: "Toyota's price list effective from 1 December 2026 starts the Proace Electric panel van at £37,003 before VAT and before the grant"
+    calc: "See the price slot fact above: PE457A Icon Medium 50kWh without ply lining, Basic Price £37,003.33, the lowest Proace Electric panel van basic price on the 1 December 2026 list, rounded to £37,003. The grant is deducted only in the separate 'On the Road with OZEV GRANT' column."
+  - claim: "medium Icon with the 50kWh battery, without the ply lining"
+    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
+    quote: "Icon Medium Medium Electric 50kWh PE457A Auto 0 g/km LCV £ 360 £ 37,003.33"
+  - claim: "without the ply lining"
+    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
+    quote: "Without Ply lining"
+  - claim: "£37,128 with it"
+    calc: "Icon Ply Lining 50kWh Medium (PE457P), Basic Price £37,128.33 (quote below), rounded to £37,128."
+  - claim: "with it"
+    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
+    quote: "Icon Ply Lining 50kWh Medium Electric 50kWh Auto PE457P 100 kW 0 g/km LCV £ 360 £ 37,128.33"
+  - claim: "The 2027 model year vans start at £41,962 without the load lining"
+    calc: "2027 Model Year option model code PE557C, Icon Medium 75kWh, listed under 'Without Load Lining', Basic Price £41,961.67 (quote in the verdict facts above), the lowest 2027 model year van price, rounded to £41,962."
+  - claim: "or £42,087 with it"
+    calc: "2027 Model Year Icon Load Lining 75kWh Medium (PE557R), Basic Price £42,086.67 (quote below), rounded to £42,087."
+  - claim: "with it"
+    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
+    quote: "Icon Load Lining 75kWh Medium Electric 75kWh Auto PE557R 100 kW 0 g/km LCV £ 360 £ 42,086.67"
+  - claim: "without the load lining"
+    archive: sources/toyota-uk-price-list-all-models-2026-12.pdf
+    quote: "Without Load Lining"
   - claim: "Toyota's website still promotes the Proace Electric"
     source: https://www.toyota.co.uk/new-cars/proace
     quote: "the Proace Electric is the smart solution to your transport needs"
@@ -187,10 +231,10 @@ facts:
     source: https://www.autoexpress.co.uk/peugeot/expert
     quote: "The Toyota comes with a better warranty than the others, though, so it tends to be pricier."
   - claim: "It is on the government's list of large vans eligible for the plug-in van grant, which is worth up to £5,000"
-    source: https://www.gov.uk/plug-in-vehicle-grants/vans
+    source: https://www.gov.uk/zero-emission-vehicle-grants/vans
     quote: "The maximum discount available for some large vans is £5,000."
   - claim: "on the government's list of large vans"
-    source: https://www.gov.uk/plug-in-vehicle-grants/vans
+    source: https://www.gov.uk/zero-emission-vehicle-grants/vans
     quote: "Toyota Hilux Electric Invincible Toyota Proace Electric"
 ---
 
@@ -202,7 +246,7 @@ We found no published UK road test of the current electric Proace, and we haven'
 
 ### Is it still on sale?
 
-Yes, but with a gap in the paperwork. Toyota's website still promotes the Proace Electric, yet the Proace pages in the price list Toyota issued from 1 October 2026 list only diesel vans. Ask the dealer for a current electric price list before you get too far.
+Yes. Toyota's website still promotes the Proace Electric, and after the October 2026 list showed only diesel Proace vans, Toyota's price list effective from 1 December 2026 has the electric van back on its own pages. It lists two model years. The 2026 model year vans come in Icon and Sport trims, with 50kWh and 75kWh batteries. The 2027 model year vans are Icon only, with the 75kWh battery, and there's also a 75kWh platform cab in Active trim.
 
 ### The warranty
 
@@ -212,7 +256,7 @@ In September 2024, Toyota's UK press office said the high-voltage battery on its
 
 ### Range, charging and kit
 
-In February 2024 Toyota launched the facelifted diesel Proace, with a 10-inch touchscreen even on the entry Active trim. Toyota's electric price list for April to June 2026 has the panel van in Icon and Sport trims, with 50kWh and 75kWh batteries.
+In February 2024 Toyota launched the facelifted diesel Proace, with a 10-inch touchscreen even on the entry Active trim.
 
 Toyota quotes up to 217 miles with the 75kWh battery, which it says is the maximum official (WLTP) figure, though its April 2025 brochure says up to 215; the brochure's WLTP table gives 133 miles for the 50kWh van, so the battery choice matters. On charging, Toyota quotes 0 to 80% in about 32 minutes on DC in one place and 20 to 80% in as little as 30 minutes in another, but doesn't give a kW rating. The earlier van had 100kW rapid charging, so ask what the current one takes. Our [charging guide](/guides/charging-an-electric-van/) explains what to look for.
 
@@ -220,4 +264,4 @@ Toyota's website gives the electric van a payload of 1,000kg to 1,300kg, dependi
 
 ### Price and alternatives
 
-We couldn't confirm a current list price: Toyota's price list effective from 1 October 2026 leaves the electric van out, so ask for a current written price. Two 2025 reviews say the Toyota tends to be pricier because of its warranty, so get quotes on all five badges and set the extra cost against the longer cover. It is on the government's list of large vans eligible for the plug-in van grant, which is worth up to £5,000; see our [grants guide](/guides/grants-and-tax/). Outside the family, compare the [Ford E-Transit Custom](/vans/ford-transit-custom/) and [Kia PV5 Cargo](/vans/kia-pv5-cargo/), and use our [electric vs diesel calculator](/tools/electric-vs-diesel/) to check the running costs.
+Toyota's price list effective from 1 December 2026 starts the Proace Electric panel van at £37,003 before VAT and before the grant. That's a 2026 model year medium Icon with the 50kWh battery, without the ply lining (£37,128 with it). The 2027 model year vans start at £41,962 without the load lining, or £42,087 with it, so ask which model year and battery you're being quoted. Two 2025 reviews say the Toyota tends to be pricier because of its warranty, so get quotes on all five badges and set the extra cost against the longer cover. It is on the government's list of large vans eligible for the plug-in van grant, which is worth up to £5,000; see our [grants guide](/guides/grants-and-tax/). Outside the family, compare the [Ford E-Transit Custom](/vans/ford-transit-custom/) and [Kia PV5 Cargo](/vans/kia-pv5-cargo/), and use our [electric vs diesel calculator](/tools/electric-vs-diesel/) to check the running costs.

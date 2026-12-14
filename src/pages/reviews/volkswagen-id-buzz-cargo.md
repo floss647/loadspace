@@ -15,14 +15,14 @@ good: ["Now from £29,995 ex VAT before the grant", "Up to 277 miles official ra
 bad: ["Low payload: 690kg at most, driver included", "Only 3.9 cubic metres of load space", "Touch controls criticised in tests of earlier vans"]
 factCheck:
   by: "independent fact-checker"
-  date: 2026-10-30
+  date: 2026-12-07
 sources:
   - https://www.volkswagen-vans.co.uk/idhub/content/dam/onehub_nfz/importers/gb/downloads/price-guides/id-buzz-cargo/id-buzz-cargo-pl.pdf
   - https://www.volkswagen-vans.co.uk/idhub/content/dam/onehub_nfz/importers/gb/downloads/brochures/id-buzz-cargo/id-buzz-cargo-brochure.pdf
   - https://www.volkswagen-vans.co.uk/en/electric-and-hybrid/electric-models/id-buzz-cargo.html
   - https://www.autoexpress.co.uk/volkswagen/id-buzz/370139/volkswagen-id-buzz-cargo-gets-new-battery-and-motor-see-kia-pv5
   - https://www.parkers.co.uk/vans-pickups/news/2026/volkswagen-id-buzz-cargo-58kwh-battery/
-  - https://www.autoexpress.co.uk/volkswagen/id-buzz/370499/new-volkswagen-id-buzz-cargo-lwb-250mm-longer-and-comes-real-buttons
+  - https://www.volkswagen-vans.co.uk/en/about-us/news/new-id-buzz-cargo-with-long-wheelbase-expands-the-electric-van-range.html
   - https://www.autoexpress.co.uk/volkswagen/id-buzz/id-buzz-cargo
   - https://www.autoexpress.co.uk/best/electric-vans
   - https://www.autoexpress.co.uk/volkswagen/id-buzz/366122/volkswagen-idbuzz-cargo-gets-new-59kwh-battery-and-lower-starting-price
@@ -298,36 +298,31 @@ facts:
   - claim: "three-year, 100,000-mile warranty"
     source: https://www.volkswagen-vans.co.uk/idhub/content/dam/onehub_nfz/importers/gb/downloads/brochures/id-buzz-cargo/id-buzz-cargo-brochure.pdf
     quote: "comprehensive three-year, 100,000 mile warranty"
-  - claim: "In September 2026 Volkswagen announced a long-wheelbase Cargo"
-    source: https://www.autoexpress.co.uk/volkswagen/id-buzz/370499/new-volkswagen-id-buzz-cargo-lwb-250mm-longer-and-comes-real-buttons
-    quote: "By: Jordan Katsianis 23 Sep 2026"
-  - claim: "on order in Germany"
-    source: https://www.autoexpress.co.uk/volkswagen/id-buzz/370499/new-volkswagen-id-buzz-cargo-lwb-250mm-longer-and-comes-real-buttons
-    quote: "Available to order now in Germany"
-  - claim: "a load area 250mm longer"
-    source: https://www.autoexpress.co.uk/volkswagen/id-buzz/370499/new-volkswagen-id-buzz-cargo-lwb-250mm-longer-and-comes-real-buttons
-    quote: "growing its cargo area by 250mm compared with the existing model"
-  - claim: "4.4 cubic metres in all"
-    source: https://www.autoexpress.co.uk/volkswagen/id-buzz/370499/new-volkswagen-id-buzz-cargo-lwb-250mm-longer-and-comes-real-buttons
-    quote: "which adds up to a total of 4.4m³"
-  - claim: "a reported payload of 700kg (single motor) or 606kg (dual motor)"
-    source: https://www.autoexpress.co.uk/volkswagen/id-buzz/370499/new-volkswagen-id-buzz-cargo-lwb-250mm-longer-and-comes-real-buttons
-    quote: "the payload is now 700kg for the single-motor model or 606kg for the dual-motor version"
-  - claim: "side doors 190mm longer, so a full-size Euro pallet fits through"
-    source: https://www.autoexpress.co.uk/volkswagen/id-buzz/370499/new-volkswagen-id-buzz-cargo-lwb-250mm-longer-and-comes-real-buttons
-    quote: "The standard twin sliding rear doors are also 190mm longer, which allows for a full-size European pallet to fit through the opening"
-  - claim: "only with the largest battery"
-    source: https://www.autoexpress.co.uk/volkswagen/id-buzz/370499/new-volkswagen-id-buzz-cargo-lwb-250mm-longer-and-comes-real-buttons
-    quote: "The long-wheelbase Cargo is available exclusively with the largest 86kWh battery pack"
-  - claim: "physical steering wheel buttons"
-    source: https://www.autoexpress.co.uk/volkswagen/id-buzz/370499/new-volkswagen-id-buzz-cargo-lwb-250mm-longer-and-comes-real-buttons
-    quote: "bringing back physical buttons for the steering wheel"
-  - claim: "due in the UK soon at a reported premium of around £2,000"
-    source: https://www.autoexpress.co.uk/volkswagen/id-buzz/370499/new-volkswagen-id-buzz-cargo-lwb-250mm-longer-and-comes-real-buttons
-    quote: "the ID. Buzz LWB will be available soon in the UK, and should come at a premium of around £2,000"
-  - claim: "UK prices haven't been confirmed"
-    source: https://www.autoexpress.co.uk/volkswagen/id-buzz/370499/new-volkswagen-id-buzz-cargo-lwb-250mm-longer-and-comes-real-buttons
-    quote: "Specific UK pricing has yet to be confirmed for the ID. Buzz Cargo LWB"
+  - claim: "In August 2026 Volkswagen UK announced a long-wheelbase Cargo"
+    source: https://www.volkswagen-vans.co.uk/en/about-us/news/new-id-buzz-cargo-with-long-wheelbase-expands-the-electric-van-range.html
+    quote: "New ID. Buzz Cargo with long wheelbase expands the electric van range Author Volkswagen Commercial Vehicles UK 23/08/2026"
+  - claim: "In August 2026"
+    calc: "Volkswagen UK's release is dated 23/08/2026 (fact above), i.e. 23 August 2026."
+  - claim: "a load compartment 250mm longer (up to 4.4 cubic metres in all)"
+    source: https://www.volkswagen-vans.co.uk/en/about-us/news/new-id-buzz-cargo-with-long-wheelbase-expands-the-electric-van-range.html
+    quote: "Up to 4.4m³ load volume 250 mm longer load compartment"
+  - claim: "a payload of up to 700kg (rear-wheel drive) or 606kg (all-wheel drive)"
+    source: https://www.volkswagen-vans.co.uk/en/about-us/news/new-id-buzz-cargo-with-long-wheelbase-expands-the-electric-van-range.html
+    quote: "Payload of up to 700 kg (RWD) or 606 kg (AWD)."
+  - claim: "a wider sliding door opening, so a Euro pallet can be loaded through the side door"
+    source: https://www.volkswagen-vans.co.uk/en/about-us/news/new-id-buzz-cargo-with-long-wheelbase-expands-the-electric-van-range.html
+    quote: "Wider sliding door opening, allowing a Euro pallet to be loaded through the side door"
+  - claim: "It comes with a bigger 86kWh battery as standard"
+    source: https://www.volkswagen-vans.co.uk/en/about-us/news/new-id-buzz-cargo-with-long-wheelbase-expands-the-electric-van-range.html
+    quote: "86 kWh battery as standard"
+  - claim: "has buttons on the steering wheel"
+    source: https://www.volkswagen-vans.co.uk/en/about-us/news/new-id-buzz-cargo-with-long-wheelbase-expands-the-electric-van-range.html
+    quote: "buttons on the steering wheel make it easier to operate important vehicle, cockpit and infotainment functions"
+  - claim: "Volkswagen says UK order books are expected to open in early 2027, with UK market introduction planned for spring 2027"
+    source: https://www.volkswagen-vans.co.uk/en/about-us/news/new-id-buzz-cargo-with-long-wheelbase-expands-the-electric-van-range.html
+    quote: "Order books are expected to open in early 2027, with UK market introduction planned for spring 2027."
+  - claim: "Its current UK price guide doesn't list it yet"
+    calc: "Volkswagen UK's ID. Buzz Cargo price guide (Issue: 21 July 2026), downloaded again on 7 December 2026 from the maker's site, is byte-identical to our saved copy sources/vw-id-buzz-cargo-price-guide-2026-07.pdf (same SHA-256) and has no long-wheelbase or LWB versions."
   # Price
   - claim: "Volkswagen's UK price list, issued 21 July 2026"
     source: https://www.volkswagen-vans.co.uk/idhub/content/dam/onehub_nfz/importers/gb/downloads/price-guides/id-buzz-cargo/id-buzz-cargo-pl.pdf
@@ -379,7 +374,7 @@ The Cargo's cab is plainer than the MPV's, with darker, harder plastics. The low
 
 The 58kWh Commerce is the one to buy for most businesses: it's the cheapest, and 218 miles is plenty for local work. Pick a 79kWh van only if you regularly cover long distances. Every version has a three-year, 100,000-mile warranty, and the battery is covered for eight years or 100,000 miles.
 
-If you need more room, it may be worth waiting. In September 2026 Volkswagen announced a long-wheelbase Cargo, on order in Germany, with a load area 250mm longer (4.4 cubic metres in all), a reported payload of 700kg (single motor) or 606kg (dual motor), and side doors 190mm longer, so a full-size Euro pallet fits through. It comes only with the largest battery and brings back physical steering wheel buttons. It's due in the UK soon at a reported premium of around £2,000, but UK prices haven't been confirmed.
+If you need more room, it may be worth waiting. In August 2026 Volkswagen UK announced a long-wheelbase Cargo with a load compartment 250mm longer (up to 4.4 cubic metres in all), a payload of up to 700kg (rear-wheel drive) or 606kg (all-wheel drive), and a wider sliding door opening, so a Euro pallet can be loaded through the side door. It comes with a bigger 86kWh battery as standard and has buttons on the steering wheel. Volkswagen says UK order books are expected to open in early 2027, with UK market introduction planned for spring 2027. Its current UK price guide doesn't list it yet.
 
 ### Alternatives
 

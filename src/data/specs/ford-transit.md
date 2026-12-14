@@ -3,12 +3,12 @@ van: ford-transit
 title: "Ford E-Transit specs"
 summary: "Body sizes, batteries, motors, standard equipment and options for each E-Transit panel van and double cab-in-van, from Ford UK's own price list."
 date: 2026-11-01T09:00:00Z
-sourceLabel: "Ford UK Transit price list, 28 August 2026"
+sourceLabel: "Ford UK Transit price list, effective 28 August 2026, revised November 2026"
 tables:
   - title: "Versions and batteries"
     head: ["Version", "Trims", "Battery", "Motor"]
     rows:
-      - ["L2H2 van", "Base, Trend", "68kWh", "135kW or 198kW"]
+      - ["L2H2 van", "Leader, Trend", "68kWh", "135kW or 198kW"]
       - ["L2H3 van", "Leader, Trend", "68kWh", "135kW or 198kW"]
       - ["L3H2 van", "Leader, Trend", "68kWh or 96kWh", "135kW or 198kW"]
       - ["L3H3 van", "Leader, Trend", "68kWh or 96kWh", "135kW or 198kW"]
@@ -28,7 +28,6 @@ notes:
   - "Not every battery is offered with every body and weight rating, and the larger 96kWh battery isn't listed for the L2 vans."
   - "Ford lists some equipment by vehicle category (N1 or N2), so check with the dealer which applies to the version you order."
   - "Ford's price list says N2 versions are limited to 56mph as standard."
-  - "On its L2H2 price page Ford calls the entry trim Base rather than Leader, so check with the dealer that its equipment matches the Leader list."
   - "Ford lists the double cab-in-van's equipment separately rather than as additions to the Trend van, so confirm its full specification with the dealer."
 versions:
   - name: "L2H2 van"
@@ -54,7 +53,7 @@ versions:
       battery: "68kWh or 96kWh"
 shared:
   ac: "11kW as standard, 22kW optional on some versions"
-archive: sources/ford-transit-price-list-2026-08.pdf
+archive: sources/ford-transit-price-list-2026-11.pdf
 equipment:
   - trim: "Leader"
     groups:
@@ -300,11 +299,11 @@ options:
       - name: "Driver Assistance Package #6P (Pre-Collision Assist, adaptive cruise control with Stop & Go, lane centring, blind spot information, front and rear sensors)"
         price: "£1,800"
         note: "Leader, N1 versions. Standard on N2 versions"
-        quote: "Driver Assistance Package #6P: Contains Pre-Collision Assist 2.2 (FBFAG), Adaptive Cruise Control (GTDAC) [requires Manual Transmission; for Bus M2], 1, for N2 Series Adaptive Cruise Control with Lane Centering and Stop & Go (GTDAK) [requires Automatic Transmission; except Bus M2], Lane 2, for N1 Series Keeping Aid and Warning (HLNAC) [requires Manual Transmission / for Bus M2], Lane Keeping Aid, Warning and Centering S1 S1 DBCBA 6853 Assist (HLNAE) [requires Automatic Transmission], Speed Speed Sign Recognition #3 (HLQAD), Reverse Parking Aid S - £1,800.00"
+        quote: "Driver Assistance Package #6P: Contains Pre-Collision Assist 2.2 (FBFAG), Adaptive Cruise Control (GTDAC) [requires Manual Transmission; for Bus M2], 1, for N2 Series Adaptive Cruise Control with Lane Centering and Stop & Go (GTDAK) [requires Automatic Transmission; except Bus M2], 2, for N1 Series Lane Keeping Aid and Warning (HLNAC) [requires Manual Transmission / for Bus M2], Lane Keeping Aid, Warning and S1 S1 DBCBA 6853 Centering Assist (HLNAE) [requires Automatic Transmission], Speed Speed Sign Recognition #3 (HLQAD), Reverse Parking S - £1,800.00"
       - name: "Driver Assistance Package #6P (Pre-Collision Assist, adaptive cruise control with Stop & Go, lane centring, blind spot information, front and rear sensors)"
         price: "£1,600"
         note: "Trend, N1 versions. Standard on N2 versions"
-        quote: "Driver Assistance Package #6P: Contains Pre-Collision Assist 2.2 (FBFAG), Adaptive Cruise Control (GTDAC) [requires Manual Transmission; for Bus M2], 1, for N2 Series Adaptive Cruise Control with Lane Centering and Stop & Go (GTDAK) [requires Automatic Transmission; except Bus M2], Lane 2, for N1 Series Keeping Aid and Warning (HLNAC) [requires Manual Transmission / for Bus M2], Lane Keeping Aid, Warning and Centering S1 S1 S1 DBCBA 6853 Assist (HLNAE) [requires Automatic Transmission], Speed Speed Sign Recognition #3 (HLQAD), Reverse Parking Aid S £1,600.00"
+        quote: "Driver Assistance Package #6P: Contains Pre-Collision Assist 2.2 (FBFAG), Adaptive Cruise Control (GTDAC) [requires Manual Transmission; for Bus M2], 1, for N2 Series Adaptive Cruise Control with Lane Centering and Stop & Go (GTDAK) [requires Automatic Transmission; except Bus M2], 2, for N1 Series Lane Keeping Aid and Warning (HLNAC) [requires Manual Transmission / for Bus M2], Lane Keeping Aid, Warning and S1 S1 S1 DBCBA 6853 Centering Assist (HLNAE) [requires Automatic Transmission], Speed Speed Sign Recognition #3 (HLQAD), Reverse Parking S £1,600.00"
       - name: "Delivery Assist Package (power-closing side load door, keyless entry)"
         price: "£400"
         note: "Leader and Trend vans"
@@ -322,7 +321,7 @@ options:
       - name: "Seat Pack 3A: heated 10-way power driver's seat, heated two-seat passenger bench, front side airbags"
         price: "£600"
         note: "Leader and Trend"
-        quote: "Seat Pack 3A: Fabric Capitol City material and Ebony coloured seats. Driver Heated seat with lumbar support, armrests and 10- Price is for BEV on Van Leader/Trend, DCiV Trend, Single BVFBA 761O way power seat adjuster. Dual passenger Heated seats without armrests and lumbar support. Tray Table, Passenger Air Bag O O O O £600.00"
+        quote: "Seat Pack 3A: Fabric Capitol City material and Ebony coloured seats. Driver Heated seat with lumbar support, armrests and Price is for BEV on Van Leader/Trend, DCiV Trend, Single BVFBA 761O 10-way power seat adjuster. Dual passenger Heated seats without armrests and lumbar support. Tray Table, Passenger Air O O O O £600.00"
       - name: "Seat Pack 7: heated driver's seat and heated single passenger seat"
         price: "£100"
         note: "Leader and Trend"
@@ -432,7 +431,7 @@ options:
       - name: "Loadspace Hooklock Security Pack, single side load door (special order)"
         price: "£600"
         note: "Leader and Trend"
-        quote: "Loadspace Hooklock Security Pack TVL™: Front Door Anti-Pick RepLock, Front Door Loom guards, Loom Guards RCD/Tailgate, Latch Shields (SSLD, DSLD & AAKAG 52S Price is for SSLD (Single-Side Load Door) O O O O £600.00"
+        quote: "Loadspace Hooklock Security Pack TVL™: Front Door Anti-Pick RepLock, Front Door Loom guards, Loom Guards RCD/Tailgate, Latch Shields (SSLD, DSLD & AAKAG. 52S Price is for SSLD (Single-Side Load Door) O O O O £600.00"
       - name: "Loadspace Armourshell Security Pack, dual side load doors (special order)"
         price: "£1,150"
         note: "Leader and Trend vans"
@@ -512,7 +511,7 @@ options:
       - name: "Direct access spare wheel carrier (special order)"
         price: "£315"
         note: "Leader and Trend. Not on L2 or L4 versions"
-        quote: "Specialist Direct Access Tyre Carrier <SVO> 1 1 CSGAB 60A 1, except BEV L2 and L4 Series O O O O £315.00"
+        quote: "Specialist Direct Access Tyre Carrier <SVO> CSGAB 60A 1, except BEV L2 and L4 Series O1 O1 O O £315.00"
   - category: "Load area"
     items:
       - name: "Dual sliding side load doors"
@@ -529,8 +528,8 @@ options:
         quote: "Magnetic Fold-Back Doors <SVO> A6KAP 53O 1, except L4 Series O1 O1 O1 - £265.00"
       - name: "Rear fold-back door (special order)"
         price: "£100"
-        note: "Selected L3 versions"
-        quote: "A6KAY 539 Rear Fold Back Door <SVO> O O O - £100.00"
+        note: "Leader and Trend L3 vans (Leader 350L; Trend 350L, 390L and 425L)"
+        quote: "1, for 350L Series A6KAY 539 Rear Fold Back Door <SVO> O1 O2 O1 - £100.00 £120.00 2, for 350L, 390L and 425L Series"
       - name: "Rear interior overhead stowage"
         price: "£450"
         note: "Leader and Trend vans"
@@ -538,7 +537,7 @@ options:
       - name: "LED load area light"
         price: "£165"
         note: "Leader and Trend"
-        quote: "Load Compartment Light - LED JCMAD 726 1, included in \"Marketing CV Pack #1\" (AGJAB) I1 O £165.00"
+        quote: "Load Compartment Light - LED O O JCMAD 726 Contains Led Cabin Lighting (JCFAL) [when equipped with Perimeter Anti-Theft (HNAAD), Less Anti-Theft System 1, included in \"Marketing CV Pack #1\" (AGJAB) I1 O £165.00"
       - name: "LED load area light rail"
         price: "£350"
         note: "Leader and Trend vans"
@@ -602,7 +601,7 @@ options:
       - name: "Wooden load floor cover"
         price: "£650"
         note: "Leader and Trend vans"
-        quote: "BDIBG 421M O O O - £650.00"
+        quote: "Load Floor Cover - Wood #2 BDIBG 421M O1 O O - £650.00"
       - name: "Access ladder"
         price: "£250"
         note: "Leader and Trend. Not on L4"
@@ -612,7 +611,7 @@ options:
       - name: "Power-folding heated door mirrors with indicators"
         price: "£125"
         note: "Leader"
-        quote: "BSHBJ 564 Contains Driver Large Head/Short Arm Mirror (BSDAK) [in case of Skeletal: when equipped with Skeletal Narrow Rear Track 5, included in DAT Pack #6P (DBCBA) O2,3 I5 S I5 £125.00"
+        quote: "Dual Power Heated Signal Mirrors with Power Fold 5, included in DAT Pack #6P (DBCBA), Std on N2 O3 BSHBJ 564 Contains Driver Large Head/Short Arm Mirror (BSDAK) [in case of Skeletal: when equipped with Skeletal Narrow Rear Track 8, Available upgrade within Electric Windshield Defroster I5 S I5 £125.00 £150.00 (C2CBN)]. (B3MAB) A8 A8 A8 Price is for TREND ICE/BEV & LEADER BEV"
       - name: "Privacy glass for rear windows"
         price: "£200"
         note: "Leader and Trend vans"
@@ -704,7 +703,7 @@ options:
       - name: "Speed limiter, 75mph"
         price: "£65"
         note: "N1 versions"
-        quote: "DCFAE 632 120 KPH Engine Governor [120KPH / 75MPH] O1,2 O1,2 O1 O1 £65.00"
+        quote: "1, for Diesel N1 Series 1,2 1,2 1 1 DCFAE 632 120 KPH Engine Governor [120KPH / 75MPH] O O O O £65.00 £78.00 2, for BEV N1 Series"
       - name: "Speed limiter, 70mph"
         price: "£65"
         note: "N1 versions"
@@ -755,36 +754,39 @@ options:
         quote: "Vehicle Integration System JRSAB 51I O O O O £400.00"
 factCheck:
   by: "independent fact-checker"
-  date: 2026-11-01
+  date: 2026-12-07
 facts:
   - claim: "28 August 2026"
-    archive: sources/ford-transit-price-list-2026-08.pdf
-    quote: "V363 - 27MY - UK - Effective: 28th August 2026"
+    archive: sources/ford-transit-price-list-2026-11.pdf
+    quote: "This price list is effective from 28th August 2026"
+  - claim: "revised November 2026"
+    archive: sources/ford-transit-price-list-2026-11.pdf
+    quote: "Updated: 2nd November 2026"
   - claim: "68kWh"
-    archive: sources/ford-transit-price-list-2026-08.pdf
+    archive: sources/ford-transit-price-list-2026-11.pdf
     quote: "Van Trend 350M MWB / L2 H2 Electric Motor [198kW/269PS] 1-speed automatic Electric Drive N/A ZERO Standard Range 68kWh RWD"
   - claim: "96kWh"
-    archive: sources/ford-transit-price-list-2026-08.pdf
+    archive: sources/ford-transit-price-list-2026-11.pdf
     quote: "Van Leader 350L LWB / L3 H2 Electric Motor [198kW/269PS] 1-speed automatic Electric Drive N/A ZERO Enhanced Range 96kWh RWD"
   - claim: "135kW"
-    archive: sources/ford-transit-price-list-2026-08.pdf
+    archive: sources/ford-transit-price-list-2026-11.pdf
     quote: "Electric Motor [135kW/184PS] 1-speed automatic"
   - claim: "198kW"
-    archive: sources/ford-transit-price-list-2026-08.pdf
+    archive: sources/ford-transit-price-list-2026-11.pdf
     quote: "Electric Motor [198kW/269PS] 1-speed automatic"
   - claim: "135kW (184PS)"
-    archive: sources/ford-transit-price-list-2026-08.pdf
+    archive: sources/ford-transit-price-list-2026-11.pdf
     quote: "Electric Motor [135kW/184PS] 1-speed automatic"
   - claim: "198kW (269PS)"
-    archive: sources/ford-transit-price-list-2026-08.pdf
+    archive: sources/ford-transit-price-list-2026-11.pdf
     quote: "Electric Motor [198kW/269PS] 1-speed automatic"
   - claim: "11kW"
-    archive: sources/ford-transit-price-list-2026-08.pdf
+    archive: sources/ford-transit-price-list-2026-11.pdf
     quote: "Battery Charger 2 Ver 1 - 11kW (for BEV) HVEAB"
   - claim: "22kW"
-    archive: sources/ford-transit-price-list-2026-08.pdf
+    archive: sources/ford-transit-price-list-2026-11.pdf
     quote: "HVEAC 47X Battery Charger 2 Ver 2 - 22kW Requires 4P BEV O O - O £1,250.00"
   - claim: "56mph"
-    archive: sources/ford-transit-price-list-2026-08.pdf
+    archive: sources/ford-transit-price-list-2026-11.pdf
     quote: "90KPH/56MPH Engine Governor (for N2 Series) DCFAH"
 ---

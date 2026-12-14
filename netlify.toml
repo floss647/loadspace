@@ -10,3 +10,9 @@
   from = "/vans/maxus-t60-t90/*"
   to = "/vans/maxus-eterron-9/"
   status = 301
+
+# The Yutong T75e launched in the UK as the TE7.
+[[redirects]]
+  from = "/trucks/yutong-t75e/*"
+  to = "/trucks/yutong-te7/"
+  status = 301

@@ -21,9 +21,9 @@ bad:
   - "Three-year van warranty, where the Nissan twin gets five"
 factCheck:
   by: "independent fact-checker"
-  date: 2026-11-23
+  date: 2026-12-07
 sources:
-  - sources/renault-van-price-guide-2026-09.pdf
+  - sources/renault-van-price-guide-2026-11.pdf
   - sources/renault-master-van-brochure-2026-06.pdf
   - https://www.nissan.co.uk/content/dam/Nissan/gb/brochures/Nissan_LCV_Customer_Price_List.pdf
   - https://www.nissan.co.uk/vehicles/new-vehicles/nissan-interstar.html
@@ -38,9 +38,9 @@ sources:
   - https://www.gov.uk/zero-emission-vehicle-grants/vans
   - https://www.parkers.co.uk/vans-pickups/nissan/interstar/2025-interstar-e-review/
 facts:
-  # Specs (Renault UK price guide valid from 1 September 2026; Master brochure dated 1 July 2026)
+  # Specs (Renault UK price guide valid from 3 November 2026; Master brochure dated 1 July 2026)
   - claim: "£42,500"
-    archive: sources/renault-van-price-guide-2026-09.pdf
+    archive: sources/renault-van-price-guide-2026-11.pdf
     quote: "MM35 Panel Van E-Tech Advance MY24 0 Electric 0.0 £42,500 £8,500 £51,000 £5,000 £360 £47,115"
   - claim: "285 miles"
     archive: sources/renault-master-van-brochure-2026-06.pdf
@@ -99,10 +99,10 @@ facts:
     source: https://www.autoexpress.co.uk/renault/master
     quote: "By using a relatively small 87kWh battery, Renault has managed to keep the weight of the Master E-Tech low"
   - claim: "Renault's price guide starts the panel van at £42,500 before VAT"
-    archive: sources/renault-van-price-guide-2026-09.pdf
+    archive: sources/renault-van-price-guide-2026-11.pdf
     quote: "MM35 Panel Van E-Tech Advance MY24 0 Electric 0.0 £42,500 £8,500 £51,000 £5,000 £360 £47,115"
   - claim: "before VAT"
-    archive: sources/renault-van-price-guide-2026-09.pdf
+    archive: sources/renault-van-price-guide-2026-11.pdf
     quote: "basic price VAT 20% total retail emission van"
   - claim: "the Nissan version has a longer warranty"
     source: https://www.parkers.co.uk/vans-pickups/nissan/interstar/2025-interstar-e-review/
@@ -282,17 +282,23 @@ facts:
   - claim: "An electronic parking brake was due on electric Masters by the end of 2025"
     source: https://www.parkers.co.uk/vans-pickups/renault/master/2024-e-tech-review/
     quote: "all electric Masters will get an electronic parking brake by the end of 2025"
-  - claim: "Renault's September 2026 price guide"
-    archive: sources/renault-van-price-guide-2026-09.pdf
-    quote: "prices valid from 1 September 2026"
+  - claim: "Renault's current price guide, valid from 3 November 2026"
+    archive: sources/renault-van-price-guide-2026-11.pdf
+    quote: "prices valid from 3 November 2026"
   - claim: "lists an electric parking brake as standard on the E-Tech panel van"
-    archive: sources/renault-van-price-guide-2026-09.pdf
+    archive: sources/renault-van-price-guide-2026-11.pdf
     quote: "Electric Parking Brake o • o £150.00 £30.00 £180.00"
   - claim: "lists an electric parking brake as standard on the E-Tech panel van"
-    archive: sources/renault-van-price-guide-2026-09.pdf
+    archive: sources/renault-van-price-guide-2026-11.pdf
+    quote: "Electric Parking Brake o o • o £150.00 £30.00 £180.00"
+  - claim: "lists an electric parking brake as standard on the E-Tech panel van"
+    archive: sources/renault-van-price-guide-2026-11.pdf
+    quote: "OPTIONS PRICING MY27"
+  - claim: "lists an electric parking brake as standard on the E-Tech panel van"
+    archive: sources/renault-van-price-guide-2026-11.pdf
     quote: "advance advance E-Tech extra"
   - claim: "lists an electric parking brake as standard"
-    archive: sources/renault-van-price-guide-2026-09.pdf
+    archive: sources/renault-van-price-guide-2026-11.pdf
     quote: "O option available; • standard; - not available"
   # Cab and kit
   - claim: "the E-Tech came only in Advance trim"
@@ -330,7 +336,7 @@ facts:
     source: https://www.autoexpress.co.uk/renault/master
     quote: "the Master E-Tech also benefits from a separate eight-year/100,000-mile battery warranty"
   - claim: "Servicing is every two years or 24,000 miles"
-    archive: sources/renault-van-price-guide-2026-09.pdf
+    archive: sources/renault-van-price-guide-2026-11.pdf
     quote: "Service: Year 2 / 24,000 miles and then every 2 years /"
   - claim: "Servicing is every two years or 24,000 miles"
     source: https://www.autoexpress.co.uk/renault/master
@@ -349,11 +355,11 @@ facts:
     source: https://www.parkers.co.uk/vans-pickups/nissan/interstar/2025-interstar-e-review/
     quote: "the five-year, 100,000-mile warranty. This is an improvement over Renault's fairly standard three-year offering"
   # Price and grant
-  - claim: "Renault's UK price guide, valid from 1 September 2026"
-    archive: sources/renault-van-price-guide-2026-09.pdf
-    quote: "prices valid from 1 September 2026"
+  - claim: "Renault's UK price guide, valid from 3 November 2026"
+    archive: sources/renault-van-price-guide-2026-11.pdf
+    quote: "prices valid from 3 November 2026"
   - claim: "starts the Master E-Tech panel van at £42,500 before VAT for the MM35"
-    archive: sources/renault-van-price-guide-2026-09.pdf
+    archive: sources/renault-van-price-guide-2026-11.pdf
     quote: "MM35 Panel Van E-Tech Advance MY24 0 Electric 0.0 £42,500 £8,500 £51,000 £5,000 £360 £47,115"
   - claim: "(3.5-tonne L2H2)"
     calc: "Renault's brochure (p21) lists the L2H2 as the 'MM35 and MM40 versions' with a gross vehicle weight of '3500 or 4000' kg: the 35 and 40 in the names are the two weights, so MM35 = 3,500kg = 3.5 tonnes and MM40 = 4,000kg = 4.0 tonnes"
@@ -361,20 +367,36 @@ facts:
     archive: sources/renault-master-van-brochure-2026-06.pdf
     quote: "L2H2 L3H2 L3H3 MM35 and MM40 LM35 and LM40 LH35 and LH40"
   - claim: "E-Tech Advance, or £47,115 on the road after the £5,000 van grant"
-    archive: sources/renault-van-price-guide-2026-09.pdf
+    archive: sources/renault-van-price-guide-2026-11.pdf
     quote: "MM35 Panel Van E-Tech Advance MY24 0 Electric 0.0 £42,500 £8,500 £51,000 £5,000 £360 £47,115"
   - claim: "The on-the-road price includes VAT"
     calc: "Price guide, MM35 Panel Van E-Tech Advance: basic £42,500 + VAT £8,500 = total retail £51,000; £51,000 - £5,000 grant + £360 VED + £55 first registration fee + £700 delivery and plates (price guide 'further information') = £47,115, the on-the-road price, so it includes VAT"
   - claim: "MM40 is £45,500 before VAT"
-    archive: sources/renault-van-price-guide-2026-09.pdf
+    archive: sources/renault-van-price-guide-2026-11.pdf
     quote: "MM40 Panel Van E-Tech Advance MY24 0 Electric 0.0 £45,500 £9,100 £54,600 £5,000 £360 £50,715"
   - claim: "The 4.0-tonne MM40"
     calc: "MM40 = the 4,000kg (4.0-tonne) L2H2, as above"
   - claim: "and V2L versions add £500"
     calc: "Price guide: MM35 Panel Van E-Tech Advance V2L MY26 £43,000 - MM35 Panel Van E-Tech Advance MY24 £42,500 = £500 (MM40 V2L £46,000 - £45,500 = £500)"
   - claim: "and V2L versions add"
-    archive: sources/renault-van-price-guide-2026-09.pdf
+    archive: sources/renault-van-price-guide-2026-11.pdf
     quote: "MM35 Panel Van E-Tech Advance V2L MY26 0 electric 0.0 £43,000 £8,600 £51,600 £5,000 £360 £47,715"
+  - claim: "These are listed as model-year-24 vans, and the V2L versions as model year 26"
+    calc: "Price guide valid from 3 November 2026: the rows read 'MM35 Panel Van E-Tech Advance MY24' (£42,500) and 'MM40 Panel Van E-Tech Advance MY24' (£45,500), and the V2L rows read 'MM35 Panel Van E-Tech Advance V2L MY26' (£43,000) and 'MM40 Panel Van E-Tech Advance V2L MY26' (£46,000). MY24 = model year 24, MY26 = model year 26"
+  - claim: "These are listed as"
+    archive: sources/renault-van-price-guide-2026-11.pdf
+    quote: "MM40 Panel Van E-Tech Advance MY24 0 Electric 0.0 £45,500"
+  - claim: "The guide also lists model-year-27 E-Tech panel vans"
+    calc: "Price guide valid from 3 November 2026, Master E-Tech section, heading 'Panel vans MY27': MY27 = model year 27"
+  - claim: "The guide also lists model-year"
+    archive: sources/renault-van-price-guide-2026-11.pdf
+    quote: "Panel vans MY27"
+  - claim: "from £43,250 before VAT for the MM35"
+    archive: sources/renault-van-price-guide-2026-11.pdf
+    quote: "MM35 Panel Van E-Tech Advance MY27 0 Electric 0.0 £43,250 £8,650 £51,900 £5,000 £360 £48,015"
+  - claim: "and £46,250 for the MM40"
+    archive: sources/renault-van-price-guide-2026-11.pdf
+    quote: "MM40 Panel Van E-Tech Advance MY27 0 Electric 0.0 £46,250 £9,250 £55,500 £5,000 £360 £51,615"
   - claim: "Nissan's price list, effective from 1 July 2026"
     source: https://www.nissan.co.uk/content/dam/Nissan/gb/brochures/Nissan_LCV_Customer_Price_List.pdf
     quote: "Prices effective from 1 st July 2026"
@@ -414,7 +436,7 @@ Rapid charging peaks at 130kW, and Renault's brochure says a DC rapid charger ca
 
 Treat the published road tests as a guide: one drive was in France and another was in a van that wasn't in final UK spec. The 138bhp motor means it isn't quick, though a 400kg load reportedly didn't trouble it. It has a reputation for a smooth, quiet drive, a comfortable ride, steering that is steady on the motorway and a tight turning circle. At more than two metres wide it can feel bulky on narrow streets. The B mode gives strong regenerative braking, but its strength can't be adjusted.
 
-Early vans also came with a key you turn in the ignition and a manual handbrake. An electronic parking brake was due on electric Masters by the end of 2025, and Renault's September 2026 price guide lists an electric parking brake as standard on the E-Tech panel van, but check what your van has.
+Early vans also came with a key you turn in the ignition and a manual handbrake. An electronic parking brake was due on electric Masters by the end of 2025, and Renault's current price guide, valid from 3 November 2026, lists an electric parking brake as standard on the E-Tech panel van, but check what your van has.
 
 ### Cab and kit
 
@@ -430,4 +452,4 @@ The [Nissan Interstar-e](/vans/nissan-interstar/) is the same van with a longer 
 
 ### Price
 
-Renault's UK price guide, valid from 1 September 2026, starts the Master E-Tech panel van at £42,500 before VAT for the MM35 (3.5-tonne L2H2) E-Tech Advance, or £47,115 on the road after the £5,000 van grant. The on-the-road price includes VAT. The 4.0-tonne MM40 is £45,500 before VAT, and V2L versions add £500. Nissan's price list, effective from 1 July 2026, starts the same van (as the Interstar-e) at £43,590 before VAT and the grant. Get a written quote. The E-Tech is on the government's list of large vans eligible for the van grant, worth up to £5,000 (see our [grants and tax guide](/guides/grants-and-tax/)). Our [electric vs diesel calculator](/tools/electric-vs-diesel/) helps with the sums.
+Renault's UK price guide, valid from 3 November 2026, starts the Master E-Tech panel van at £42,500 before VAT for the MM35 (3.5-tonne L2H2) E-Tech Advance, or £47,115 on the road after the £5,000 van grant. The on-the-road price includes VAT. The 4.0-tonne MM40 is £45,500 before VAT, and V2L versions add £500. These are listed as model-year-24 vans, and the V2L versions as model year 26. The guide also lists model-year-27 E-Tech panel vans, from £43,250 before VAT for the MM35 and £46,250 for the MM40, so check which model year you're being quoted for. Nissan's price list, effective from 1 July 2026, starts the same van (as the Interstar-e) at £43,590 before VAT and the grant. Get a written quote. The E-Tech is on the government's list of large vans eligible for the van grant, worth up to £5,000 (see our [grants and tax guide](/guides/grants-and-tax/)). Our [electric vs diesel calculator](/tools/electric-vs-diesel/) helps with the sums.

@@ -15,12 +15,12 @@ good: ["Warranty can run to 10 years with Toyota servicing", "Same proven body a
 bad: ["No UK road test of the current electric van found", "Electric payload of up to 759kg", "The long warranty depends on Toyota servicing"]
 factCheck:
   by: "independent fact-checker"
-  date: 2026-11-23
+  date: 2026-12-07
 sources:
   - https://www.toyota.co.uk/new-cars/proace-city
   - https://www.toyota.co.uk/owners/toyota-warranty
   - https://www.toyota.co.uk/content/dam/toyota/nmsc/united-kingdom/electric/Toyota-Battery-Care-Terms-and-Conditions-19th-Feb-2026.pdf
-  - https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/261012-Toyota-Media-Site-price-list.pdf
+  - https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/261201-Toyota-Media-Site-Price-List.pdf
   - https://media.toyota.co.uk/toyota-professional-forges-ahead-with-greater-product-power-and-dedicated-customer-service/
   - https://www.parkers.co.uk/vans-pickups/vauxhall/combo/2021-combo-e-review/
   - https://www.parkers.co.uk/car-awards/2024/best-small-van/
@@ -30,13 +30,16 @@ sources:
   - https://www.gov.uk/plug-in-vehicle-grants/vans
 facts:
   - claim: "£30,545"
-    calc: "Toyota UK price list effective from 1 October 2026 (https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/261012-Toyota-Media-Site-price-list.pdf), Proace City Electric 2027 Model Year, Icon Short without ply lining (model code P5E 59E): Basic Price £30,545.00, VAT £6,109.00, list price £36,654.00. Basic price is before VAT and before the grant, which the list deducts in a separate 'On the Road with OZEV GRANT' column. £30,545.00 = £30,545. It is the lowest basic price of any Proace City Electric version on the list."
-  - claim: "without ply lining"
-    source: https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/261012-Toyota-Media-Site-price-list.pdf
+    calc: "Toyota UK price list effective from 1 December 2026 (https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/261201-Toyota-Media-Site-Price-List.pdf), Proace City Electric 2027 Model Year, Icon Short without load lining (model code P5E 59E, listed under 'Without Load Lining'): Basic Price £30,545.00, VAT £6,109.00, list price £36,654.00. Basic price is before VAT and before the grant, which the list deducts in a separate 'On the Road with OZEV GRANT' column. £30,545.00 = £30,545. It is the lowest basic price of any Proace City Electric version on the list."
+  - claim: "without load lining"
+    source: https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/261201-Toyota-Media-Site-Price-List.pdf
+    quote: "Without Load Lining"
+  - claim: "starts the Proace City Electric"
+    source: https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/261201-Toyota-Media-Site-Price-List.pdf
     quote: "Icon Short Electric 50kWh P5E 59E Auto 0 g/km LCV £360 £ 30,545.00 £ 6,109.00 £ 826.00 £ 36,654.00"
-  - claim: "1 October 2026"
-    source: https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/261012-Toyota-Media-Site-price-list.pdf
-    quote: "Toyota PROACE CITY ELECTRIC LCV PRICE LIST 2027 Model Year Price list effective from - 1st October 2026"
+  - claim: "1 December 2026"
+    source: https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/261201-Toyota-Media-Site-Price-List.pdf
+    quote: "Toyota Proace City EV LCV PRICE LIST 2027 Model Year Price list effective from - 1st December 2026"
   - claim: "208 miles"
     source: https://www.toyota.co.uk/new-cars/proace-city
     quote: "Electric Battery size 50 kWh Performance 100 kW Range up to 208 miles"
@@ -176,4 +179,4 @@ The battery is covered separately. In September 2024, Toyota's UK press office s
 
 ### Price
 
-Toyota's UK price list, effective from 1 October 2026, starts the Proace City Electric at £30,545 excluding VAT and before the grant, for the short Icon van without ply lining. The Proace City Electric is on the government's small-van grant list, which takes up to £2,500 off at the dealer. Get quotes on the other four badges too, putting the cost of Toyota servicing against the longer cover. Our [grants and tax guide](/guides/grants-and-tax/) explains the grant, and our [electric vs diesel calculator](/tools/electric-vs-diesel/) helps with running costs.
+Toyota's UK price list, effective from 1 December 2026, starts the Proace City Electric at £30,545 excluding VAT and before the grant, for the short Icon van without load lining. The Proace City Electric is on the government's small-van grant list, which takes up to £2,500 off at the dealer. Get quotes on the other four badges too, putting the cost of Toyota servicing against the longer cover. Our [grants and tax guide](/guides/grants-and-tax/) explains the grant, and our [electric vs diesel calculator](/tools/electric-vs-diesel/) helps with running costs.
