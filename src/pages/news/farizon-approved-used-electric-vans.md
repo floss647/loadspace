@@ -6,6 +6,9 @@ tag: Buying
 summary: "Farizon has launched a maker-backed Approved Used scheme for its authorised dealers, who will be able to sell used Farizon SV electric vans under it. Vans must have covered fewer than 20,000 miles and be less than two years old, and come with three free services, a battery health check and the rest of the factory warranty."
 stat: "20,000"
 statLabel: "miles: a used Farizon van must have covered fewer than this to qualify for Approved Used."
+factCheck:
+  by: "independent fact-checker"
+  date: 2026-12-17
 sources:
   - https://farizonauto.co.uk/article/farizon-launches-approved-used-programme-to-deliver-more-value-to-even-more-customers
   - https://evfleetworld.co.uk/farizon-auto-uk-launches-approved-used-electric-van-programme/
@@ -35,6 +38,8 @@ facts:
   - claim: "the rest of Farizon's four-year/120,000-mile warranty, with eight years/120,000 miles on the battery"
     source: https://farizonauto.co.uk/article/farizon-launches-approved-used-programme-to-deliver-more-value-to-even-more-customers
     quote: "the remaining balance of the manufacturer's four-year / 120,000-mile warranty (eight-year / 120,000-mile for the battery) provides added peace of mind"
+  - claim: "Farizon doesn't say for how long"
+    calc: "Farizon's release (https://farizonauto.co.uk/article/farizon-launches-approved-used-programme-to-deliver-more-value-to-even-more-customers), read in full on 17 December 2026, gives no duration for the AA breakdown and roadside assistance."
   - claim: "access to AA breakdown and roadside assistance"
     source: https://farizonauto.co.uk/article/farizon-launches-approved-used-programme-to-deliver-more-value-to-even-more-customers
     quote: "customers will have access to the AA's breakdown and roadside assistance"
