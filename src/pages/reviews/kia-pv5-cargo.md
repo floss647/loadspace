@@ -5,7 +5,7 @@ van: kia-pv5-cargo
 date: 2026-10-30T08:00:00Z
 summary: "Kia's first van gets the important things right: a big official range, quick charging, a seven-year warranty and a very low load floor. The catches are a modest payload, climate controls buried in the touchscreen and a side door that won't take a pallet."
 specs:
-  price: "From £27,355 + VAT (L1H1), before the £5,000 grant"
+  price: "From £27,595 + VAT (L1H1), before the £5,000 grant"
   range: "258 miles"
   charging: "150kW"
   payload: "670 to 800kg, depending on version"
@@ -228,7 +228,7 @@ facts:
     quote: "The L2H1 was the first to market, with a shorter L1H1 and a taller L2H2 both following in 2026"
   - claim: "Kia has since added a shorter L1H1"
     source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/pricing/
-    quote: "Essential 51.5kWh L1/H1 3Dr 2-Seat FWD 0 177 TBC £27,355"
+    quote: "Essential 51.5kWh L1/H1 3Dr 2-seat FWD 0 177 TBC £27,595"
   - claim: "the shorter L1H1 has 4.0 cubic metres"
     source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/specification/
     quote: "Cargo Volume (m 3 ) 4.0 4.4"
@@ -237,7 +237,7 @@ facts:
     quote: "Cargo Volume (m 3 ) 4.0 4.4"
   - claim: "Both have a loading lip of 419mm at the rear and 399mm at the side"
     source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/specification/
-    quote: "Rear Step Height (mm) 419 419 Cargo Volume (m 3 ) 4.0 4.4 Opening Width (Rear) (mm) 1,343 / 920 1,343 / 920 Opening Width (Side) (mm) 775 775 Boarding height (Side) (mm) 399 399"
+    quote: "Rear Step Height (mm) 419 419 419 Cargo Volume (m 3 ) 4.0 4.4 5.2 Opening Width (Rear) (mm) 1,343 / 920 1,343 / 920 1,343 / 920 Opening Width (Side) (mm) 775 775 775 Boarding height (Side) (mm) 399 399 399"
   - claim: "670 to 800kg, depending on version"
     source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/specification/
     quote: "Payload (kg)* 3Dr Standard Range: 800kg 3Dr Long Range: 700kg 4Dr Standard Range: 755kg 4Dr Long Range: 675kg 3Dr Standard Range: 795kg 3Dr Long Range: 695kg 4Dr Standard Range: 750kg 4Dr Long Range: 670kg"
@@ -259,12 +259,12 @@ facts:
   - claim: "Kia doesn't say whether its payloads include a driver"
     source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/specification/
     quote: "Kerb Weight (kg exc Driver)"
-  - claim: "Kia's price list puts at £640 plus VAT"
+  - claim: "Kia's price list puts at £650 plus VAT"
     source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/pricing/
-    quote: "Heat Pump is chargeable at £640 (plus VAT) - Plus Grade Only"
-  - claim: "a heat pump is an option on the Plus only"
+    quote: "Heat Pump is chargeable at £650 (plus VAT) - 71.2kWh Plus Grade Only"
+  - claim: "a heat pump is an option only on the Plus with the Long Range battery"
     source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/pricing/
-    quote: "Heat Pump is chargeable at £640 (plus VAT) - Plus Grade Only"
+    quote: "Heat Pump is chargeable at £650 (plus VAT) - 71.2kWh Plus Grade Only"
   - claim: "named it its overall Van of the Year for 2026 and again for 2027"
     source: https://www.parkers.co.uk/vans-pickups/kia/pv5/2025-review/
     quote: "It first won the 2026 prize before retaining its title in the 2027 Parkers New Car Awards"
@@ -274,22 +274,22 @@ facts:
   - claim: "Electric Van of the Year and Small Van of the Year for 2026"
     source: https://www.autoexpress.co.uk/kia/pv5-cargo/369881/small-van-year-2026-kia-pv5-cargo
     quote: "The Kia PV5 Cargo is the 2026 Auto Express Small Van of the Year"
-  - claim: "£27,355 plus VAT for the L1H1 Essential with the Standard Range battery"
+  - claim: "£27,595 plus VAT for the L1H1 Essential with the Standard Range battery"
     source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/pricing/
-    quote: "Essential 51.5kWh L1/H1 3Dr 2-Seat FWD 0 177 TBC £27,355"
-  - claim: "The L2H1 starts at £28,355"
+    quote: "Essential 51.5kWh L1/H1 3Dr 2-seat FWD 0 177 TBC £27,595"
+  - claim: "The L2H1 starts at £28,595"
     source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/pricing/
-    quote: "Essential 51.5kWh L2/H1 3Dr 2-Seat FWD 0 184 32D £28,355"
-  - claim: "the Long Range L2H1 Essential is £30,855"
+    quote: "Essential 51.5kWh L2/H1 3Dr 2-seat FWD 0 184 32D £28,595"
+  - claim: "the Long Range L2H1 Essential is £31,095"
     source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/pricing/
-    quote: "Essential 71.2kWh L2/H1 3Dr 2-Seat FWD 0 258 33D £30,855"
+    quote: "Essential 71.2kWh L2/H1 3Dr 2-seat FWD 0 258 33D £31,095"
   - claim: "before the £5,000 Zero Emission Van Grant"
     source: https://www.kia.com/uk/pbv/government-grants/
     quote: "qualifies for the £5,000 UK Zero Emission Van Grant"
   - claim: "(L1H1), before the £5,000 grant"
-    calc: "Kia's price list gives Essential 51.5kWh L1/H1 3-door Basic £27,355, VAT £5,471, VED £360, FRF £55, Delivery £775, OTR £34,016 and OTR inc ZEVG £29,016. £27,355 + £5,471 + £360 + £55 + £775 = £34,016, and £34,016 - £5,000 = £29,016, so the basic price is before the £5,000 grant"
+    calc: "Kia's price list gives Essential 51.5kWh L1/H1 3-door Basic £27,595, VAT £5,519, VED £360, FRF £55, Delivery £775, OTR £34,304 and OTR inc ZEVG £29,304. £27,595 + £5,519 + £360 + £55 + £775 = £34,304, and £34,304 - £5,000 = £29,304, so the basic price is before the £5,000 grant"
   - claim: "all before VAT and before the"
-    calc: "Kia's price list shows Basic, then VAT (20%), then OTR £ and OTR inc ZEVG: Essential 51.5kWh L1/H1 3-door Basic £27,355, VAT £5,471, Retail £32,826, VED £360, FRF £55, Delivery £775, OTR £34,016, OTR inc ZEVG £29,016. £27,355 + £5,471 + £360 + £55 + £775 = £34,016; £34,016 - £5,000 = £29,016"
+    calc: "Kia's price list shows Basic, then VAT (20%), then OTR £ and OTR inc ZEVG: Essential 51.5kWh L1/H1 3-door Basic £27,595, VAT £5,519, Retail £33,114, VED £360, FRF £55, Delivery £775, OTR £34,304, OTR inc ZEVG £29,304. £27,595 + £5,519 + £360 + £55 + £775 = £34,304; £34,304 - £5,000 = £29,304"
   - claim: "which Kia takes off its on-the-road prices"
     source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/pricing/
     quote: "OTR £ OTR inc ZEVG"
@@ -299,9 +299,9 @@ facts:
   - claim: "on the government's approved list for the higher, large-van rate of the grant"
     source: https://www.gov.uk/plug-in-vehicle-grants/vans
     quote: "The maximum discount available for some large vans is £5,000"
-  - claim: "From £27,355 + VAT (L1H1)"
+  - claim: "From £27,595 + VAT (L1H1)"
     source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/pricing/
-    quote: "Essential 51.5kWh L1/H1 3Dr 2-Seat FWD 0 177 TBC £27,355"
+    quote: "Essential 51.5kWh L1/H1 3Dr 2-seat FWD 0 177 TBC £27,595"
   - claim: "before the £5,000 grant"
     source: https://www.kia.com/uk/pbv/government-grants/
     quote: "qualifies for the £5,000 UK Zero Emission Van Grant"
@@ -342,7 +342,7 @@ The cab is hard-wearing rather than plush. There's a flat cab floor and a big dr
 
 ### Which version to buy
 
-There are two trims, Essential and Plus. Plus adds vehicle-to-load (V2L) power, and a heat pump is an option on the Plus only, which Kia's price list puts at £640 plus VAT. Pick the Long Range battery unless you only do town work or need every kilo of payload; Essential is enough for most businesses. Every PV5 gets Kia's seven-year, 100,000-mile warranty, and Kia's UK site says the battery is covered for 8 years or 100,000 miles on electric models registered from 2024, guaranteeing at least 70% of the original capacity.
+There are two trims, Essential and Plus. Plus adds vehicle-to-load (V2L) power, and a heat pump is an option only on the Plus with the Long Range battery, which Kia's price list puts at £650 plus VAT. Pick the Long Range battery unless you only do town work or need every kilo of payload; Essential is enough for most businesses. Every PV5 gets Kia's seven-year, 100,000-mile warranty, and Kia's UK site says the battery is covered for 8 years or 100,000 miles on electric models registered from 2024, guaranteeing at least 70% of the original capacity.
 
 ### Alternatives
 
@@ -350,4 +350,4 @@ Compare it with the [Ford E-Transit Custom](/vans/ford-transit-custom/), [VW ID.
 
 ### Price
 
-Kia's UK price list starts at £27,355 plus VAT for the L1H1 Essential with the Standard Range battery. The L2H1 starts at £28,355, and the Long Range L2H1 Essential is £30,855, all before VAT and before the £5,000 Zero Emission Van Grant, which Kia takes off its on-the-road prices. The PV5 Cargo is on the government's approved list for the higher, large-van rate of the grant (see our [grants and tax guide](/guides/grants-and-tax/)). To compare running costs with diesel, try our [electric vs diesel calculator](/tools/electric-vs-diesel/).
+Kia's UK price list starts at £27,595 plus VAT for the L1H1 Essential with the Standard Range battery. The L2H1 starts at £28,595, and the Long Range L2H1 Essential is £31,095, all before VAT and before the £5,000 Zero Emission Van Grant, which Kia takes off its on-the-road prices. The PV5 Cargo is on the government's approved list for the higher, large-van rate of the grant (see our [grants and tax guide](/guides/grants-and-tax/)). To compare running costs with diesel, try our [electric vs diesel calculator](/tools/electric-vs-diesel/).

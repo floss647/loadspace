@@ -139,10 +139,10 @@ facts:
     quote: "Maximum Braked Trailer Weight (kg) Standard Range: 750kg Long Range: 1500kg Standard Range: 750kg Long Range: 1,500kg"
   - claim: "2,055mm"
     source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/specification/
-    quote: "CARGO AREA DIMENSIONS AND CAPACITY - MODEL YEAR 2027 L1/H1 L2/H1 Length (mm) 2,055 2,255"
+    quote: "CARGO AREA DIMENSIONS AND CAPACITY - MODEL YEAR 2027 L1/H1 L2/H1 L2/H2 Length (mm) 2,055 2,255"
   - claim: "2,255mm"
     source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/specification/
-    quote: "CARGO AREA DIMENSIONS AND CAPACITY - MODEL YEAR 2027 L1/H1 L2/H1 Length (mm) 2,055 2,255"
+    quote: "CARGO AREA DIMENSIONS AND CAPACITY - MODEL YEAR 2027 L1/H1 L2/H1 L2/H2 Length (mm) 2,055 2,255"
   - claim: "1,330mm"
     source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/specification/
     quote: "Width (between wheelarches) (mm) 1,330 1,330"
@@ -151,7 +151,7 @@ facts:
     quote: "Width (above wheelarches) (mm) 1,565 1,565"
   - claim: "1,520mm"
     source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/specification/
-    quote: "Width (above wheelarches) (mm) 1,565 1,565 Height 1,520 1,520"
+    quote: "Width (above wheelarches) (mm) 1,565 1,565 1,565 Height 1,520 1,520"
   - claim: "4.0m³"
     source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/specification/
     quote: "Cargo Volume (m 3 ) 4.0 4.4"

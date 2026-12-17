@@ -114,15 +114,12 @@ facts:
     source: https://vanreviewer.co.uk/news/kia-pv5-chassis-will-start-at-30k/
     quote: "Along with a 1,500kg braked towing capacity."
   # Kia's own price list
-  - claim: "£30,855"
-    source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/pricing/
-    quote: "Essential 71.2kWh L2/H1 3Dr 2-Seat FWD 0 258 33D £30,855"
   - claim: "preliminary data"
     source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/pricing/
     quote: "Preliminary data shown may be subject to change."
   - claim: "258 miles"
     source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/pricing/
-    quote: "Essential 71.2kWh L2/H1 3Dr 2-Seat FWD 0 258 33D £30,855"
+    quote: "Essential 71.2kWh L2/H1 3Dr 2-seat FWD 0 258"
 ---
 
 Kia UK has revealed prices for two more versions of its **PV5** electric van, according to trade press reports on 10 November: a **chassis cab** for converters, and a taller **PV5 Cargo L2/H2** panel van. Auto Express reports both are now on sale.
@@ -144,7 +141,7 @@ Kia's own UK price list online didn't include either version when we checked, so
 - **Towing:** a braked trailer of up to 1,500kg, Van Reviewer reports.
 - **Trims:** Essential, Plus and Plus Walk Through, Auto Express reports. Van Reviewer says the Walk Through version has a folding seat and a sliding bulkhead door, for courier multi-drop deliveries.
 
-For comparison, Kia's current UK price list starts the standard-roof, long-battery L2/H1 van at **£30,855** before VAT, with a range of 258 miles that Kia's price list gives as preliminary data.
+For comparison, Kia's own UK price list gives the standard-roof, long-battery L2/H1 van a range of 258 miles, as preliminary data.
 
 ## What it means for you
 
