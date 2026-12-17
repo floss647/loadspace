@@ -3,7 +3,7 @@ layout: ../../layouts/NewsPost.astro
 title: "Motor industry leaders urge ZEV mandate reform before Christmas"
 date: 2026-12-17T09:00:00Z
 tag: Policy
-summary: "SMMT and 20 motor industry executives, including senior figures from Ford, Renault, Stellantis and Volkswagen Group, have called for reform of the zero-emission vehicle mandate before Christmas. It was reported on 15 December, citing government sources, that ministers are preparing to cut the 2030 car target from 80% to as little as 53%. The government says no final decision has been taken, and the 70% target for vans in 2030 is unchanged."
+summary: "SMMT and 20 motor industry executives, including senior figures from Ford, Renault, Stellantis and Volkswagen Group, have called for reform of the zero-emission vehicle mandate before Christmas. It was reported on 15 December, citing government sources, that ministers are preparing to cut the 2030 car target from 80% to as little as 53%. The government has reportedly said no final decision has been taken, and the 70% target for vans in 2030 is unchanged."
 stat: "70%"
 statLabel: "is still the zero-emission target for new vans in 2030. The government hasn't published a decision on its review."
 sources:
@@ -57,7 +57,7 @@ facts:
   - claim: "it doesn't mention vans specifically or propose any new target figures"
     calc: "The SMMT statement (https://www.smmt.co.uk/urgent-zev-mandate-reform-essential-to-safeguard-uk-jobs-investment-and-consumer-choice/), read in full on 17 December 2026: its four paragraphs and signatory list contain no mention of vans or commercial vehicles, and give no proposed target percentages or years other than asking for changes 'implemented for 2027'."
   # What has been reported (trade press)
-  - claim: "The statement asks for reform of the mandate as a whole, which covers both cars and vans"
+  - claim: "The statement asks for reform of the ZEV mandate, which covers both cars and vans"
     source: https://assets.publishing.service.gov.uk/media/6ab52a53734e2435f202f032/zev-mandate-review-consultation.pdf
     quote: "The ZEV Mandate consists of the: a. Non-zero emission car registration trading scheme (CRTS) b. Non-zero emission van registration trading scheme (VRTS)"
   - claim: "ministers are preparing to cut the 2030 car target from 80% to as little as 53%"
@@ -72,15 +72,12 @@ facts:
   - claim: "weaker interim car targets for 2027, 2028 and 2029"
     source: https://evfleetworld.co.uk/automotive-bosses-unite-to-demand-urgent-zev-mandate-reform-before-christmas/
     quote: "ministers are preparing to water down the 2030 ZEV mandate target for new cars from 80% to 53%, alongside weaker interim goals for 2027, 2028 and 2029"
-  - claim: "The government has said no final decision has been taken"
+  - claim: "The government has reportedly said no final decision has been taken"
     source: https://evfleetworld.co.uk/government-set-to-slash-2030-zev-mandate-car-target-to-53-reports-say/
     quote: "The Government said no final decision has yet been taken on the EV target."
   - claim: "no details have emerged on whether the van target will be revised"
     source: https://evfleetworld.co.uk/government-set-to-slash-2030-zev-mandate-car-target-to-53-reports-say/
     quote: "No details have yet emerged on whether the separate 2030 ZEV mandate target for vans - currently set at 70% - will also be revised"
-  - claim: "the government still expects to publish its response by the end of the year"
-    source: https://evfleetworld.co.uk/automotive-bosses-unite-to-demand-urgent-zev-mandate-reform-before-christmas/
-    quote: "Whitehall has said it expects to publish its response by the end of the year."
   # Current targets (consultation document, GOV.UK)
   - claim: "Under current rules, the car target rises to 80% in 2030"
     source: https://assets.publishing.service.gov.uk/media/6ab52a53734e2435f202f032/zev-mandate-review-consultation.pdf
@@ -144,7 +141,7 @@ facts:
     quote: "The government aims to publish a shared response to the consultation by the end of 2026, with a view to any changes taking effect from the 2027 compliance year."
 ---
 
-SMMT and 20 motor industry executives have called for "substantive reform" of the zero-emission vehicle (ZEV) mandate before Christmas, in a statement published by SMMT on 16 December. Separately, it was reported on 15 December, citing government sources, that ministers are preparing to cut the 2030 target for new cars. The government says nothing has been decided, and the target for vans hasn't changed.
+SMMT and 20 motor industry executives have called for "substantive reform" of the zero-emission vehicle (ZEV) mandate before Christmas, in a statement published by SMMT on 16 December. Separately, it was reported on 15 December, citing government sources, that ministers are preparing to cut the 2030 target for new cars. The government has reportedly said no final decision has been taken, and the target for vans hasn't changed.
 
 ## What the industry wants
 
@@ -154,13 +151,13 @@ It opens: "The UK automotive industry is united in seeking substantive reform of
 
 The signatories say their "commitment to electrification is not in doubt", but that the support needed to bridge the gap between demand and the targets is unsustainable. Without "meaningful change", they say, the UK risks losing investment and jobs.
 
-The statement asks for reform of the mandate as a whole, which covers both cars and vans, but it doesn't mention vans specifically or propose any new target figures.
+The statement asks for reform of the ZEV mandate, which covers both cars and vans, but it doesn't mention vans specifically or propose any new target figures.
 
 ## What has been reported
 
-It was reported on 15 December, citing government sources, that ministers are preparing to cut the 2030 target for new cars from 80% to as little as 53%. Under current rules, the car target rises to 80% in 2030. The same reports suggest weaker interim car targets for 2027, 2028 and 2029.
+It was reported on 15 December, citing government sources, that ministers are preparing to cut the 2030 target for new cars from 80% to as little as 53%. Under current rules, the car target rises to 80% in 2030. It has also been reported that the plans include weaker interim car targets for 2027, 2028 and 2029.
 
-The government has said no final decision has been taken, according to those reports. It's also reported that no details have emerged on whether the van target will be revised, and that the government still expects to publish its response by the end of the year.
+The government has said no final decision has been taken, according to those reports. It's also reported that no details have emerged on whether the van target will be revised.
 
 Business Secretary Jonathan Reynolds said on 24 November that the government aims to publish its response by the end of the year. As of 17 December, the review page on GOV.UK still says the government is analysing the feedback, and no outcome has been published.
 
