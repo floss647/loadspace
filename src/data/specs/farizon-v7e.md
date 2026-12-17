@@ -26,7 +26,6 @@ tables:
   - title: "Performance, charging and warranty"
     head: ["", ""]
     rows:
-      - ["WLTP city range", "Up to 295 miles"]
       - ["Rapid charge, 20 to 80%", "As little as 18 minutes, depending on model"]
       - ["Motor power", "110kW"]
       - ["Torque", "230Nm"]
@@ -36,7 +35,6 @@ tables:
 notes:
   - "The V7E comes in one body size, with a choice of two batteries. Farizon lists the same dimensions for both."
   - "The payload of up to 1,338kg is the best case on Farizon's V7E product page, which labels it a maximum gross payload and says it's subject to version."
-  - "Farizon's V7E product page gives WLTP combined ranges for each battery. The best-case city range of up to 295 miles comes from a different Farizon page, which says it's subject to model."
   - "Farizon's product page says the side loading height is 490mm, while its specification page lists a cargo platform height of 510mm. We show both as published."
   - "The 18-minute rapid charge is Farizon's best case, from 20 to 80%, and Farizon says it's subject to model."
 versions:
@@ -54,7 +52,7 @@ shared:
   warranty: "8 years or 120,000 miles"
 factCheck:
   by: "independent fact-checker"
-  date: 2026-11-08
+  date: 2026-12-17
 facts:
   - claim: "50kWh"
     source: https://farizonauto.co.uk/our-range/farizon-v7e
@@ -110,12 +108,6 @@ facts:
   - claim: "its specification page lists a cargo platform height of 510mm"
     source: https://farizonauto.co.uk/our-range/farizon-v7e/v7e-feature-accessory-detail
     quote: "Cargo Platform Height 510 mm"
-  - claim: "Up to 295 miles"
-    source: https://farizonauto.co.uk/why-farizon/farizon-for-you
-    quote: "The V7E makes city-driving a dream with an impressive maximum range of 295 miles,* while the SV can keep going for up to 342 miles.* Whichever model you choose, you'll have enough charge to make sure you need a break before your van does. *WLTP city. Subject to model."
-  - claim: "The best-case city range of up to 295 miles comes from a different Farizon page, which says it's subject to model"
-    source: https://farizonauto.co.uk/why-farizon/farizon-for-you
-    quote: "The V7E makes city-driving a dream with an impressive maximum range of 295 miles,* while the SV can keep going for up to 342 miles.* Whichever model you choose, you'll have enough charge to make sure you need a break before your van does. *WLTP city. Subject to model."
   - claim: "Rapid charge, 20 to 80%"
     source: https://farizonauto.co.uk/our-range/farizon-v7e
     quote: "The V7E can be rapidly charged from 20% to 80% in as little as 18 minutes, helping minimise downtime.* *Subject to model."

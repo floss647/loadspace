@@ -30,7 +30,6 @@ tables:
     head: ["", ""]
     rows:
       - ["Official range (WLTP combined)", "Up to 247 miles"]
-      - ["WLTP city range", "Up to 342 miles"]
       - ["Rapid charge, 20 to 80%", "36 minutes, depending on model"]
       - ["Motor power", "170kW"]
       - ["Battery warranty", "8 years or 120,000 miles"]
@@ -77,7 +76,7 @@ shared:
   warranty: "8 years or 120,000 miles"
 factCheck:
   by: "independent fact-checker"
-  date: 2026-11-01
+  date: 2026-12-17
 facts:
   - claim: "67kWh"
     source: https://farizonauto.co.uk/our-range/sv-range/product-detail/feature-accessory-detail/
@@ -204,10 +203,7 @@ facts:
     quote: "Wheelbase 3,850 mm Front Overhang 830 mm Rear Overhang 1,315 mm Maximum Ground Clearance 150 mm Cargo Platform Height 550 mm Turning Circle 14.8"
   - claim: "Up to 247 miles"
     source: https://farizonauto.co.uk/our-range/sv-range/product-detail
-    quote: "Choose between a 67 kWh, 83 kWh or 106kWh battery for an all-electric range of up to 247/342 miles (WLTP combined/city)."
-  - claim: "Up to 342 miles"
-    source: https://farizonauto.co.uk/our-range/sv-range/product-detail
-    quote: "Choose between a 67 kWh, 83 kWh or 106kWh battery for an all-electric range of up to 247/342 miles (WLTP combined/city)."
+    quote: "Choose between a 67 kWh, 83 kWh or 106kWh battery for an all-electric range of up to 247 miles (WLTP combined)."
   - claim: "106kWh battery"
     source: https://farizonauto.co.uk/our-range/sv-range/product-detail
     quote: "Choose between a 67 kWh, 83 kWh or 106kWh battery"

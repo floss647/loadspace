@@ -15,7 +15,7 @@ good: ["Payload up to 1,350 kg", "Low 550mm load floor and pillarless side openi
 bad: ["Reports on the drive and ride are mixed", "Intrusive driver-assistance warnings", "Young, still-growing dealer network"]
 factCheck:
   by: "independent fact-checker"
-  date: 2026-11-01
+  date: 2026-12-17
 sources:
   - https://farizonauto.co.uk/our-range/sv-range
   - https://farizonauto.co.uk/our-range/sv-range/product-detail
@@ -33,7 +33,7 @@ facts:
   # Specs
   - claim: "247 miles"
     source: https://farizonauto.co.uk/our-range/sv-range/product-detail
-    quote: "Choose between a 67 kWh, 83 kWh or 106kWh battery for an all-electric range of up to 247/342 miles (WLTP combined/city)"
+    quote: "Choose between a 67 kWh, 83 kWh or 106kWh battery for an all-electric range of up to 247 miles (WLTP combined)"
   - claim: "247 miles"
     source: https://vanreviewer.co.uk/farizon/sv/review/6715/
     quote: "WLTP Combined (miles) 188 234 - 214 177 214 - 198 204 247"
