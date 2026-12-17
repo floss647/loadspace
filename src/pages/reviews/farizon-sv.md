@@ -15,7 +15,7 @@ good: ["Payload up to 1,350 kg", "Low 550mm load floor and pillarless side openi
 bad: ["Reports on the drive and ride are mixed", "Intrusive driver-assistance warnings", "Young, still-growing dealer network"]
 factCheck:
   by: "independent fact-checker"
-  date: 2026-11-01
+  date: 2026-12-17
 sources:
   - https://farizonauto.co.uk/our-range/sv-range
   - https://farizonauto.co.uk/our-range/sv-range/product-detail

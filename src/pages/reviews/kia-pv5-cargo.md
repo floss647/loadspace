@@ -15,7 +15,7 @@ good: ["Very low 419mm rear load lip", "258-mile official range (L2H1 Long Range
 bad: ["Modest payload for its size", "Climate controls only on the touchscreen", "Side door too narrow for a Euro pallet"]
 factCheck:
   by: "independent fact-checker"
-  date: 2026-11-06
+  date: 2026-12-17
 sources:
   - https://www.kia.com/uk/pbv/lineup/pv5-cargo/
   - https://www.kia.com/uk/pbv/lineup/pv5-cargo/specification/

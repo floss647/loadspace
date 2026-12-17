@@ -76,7 +76,7 @@ shared:
   warranty: "8 years or 120,000 miles"
 factCheck:
   by: "independent fact-checker"
-  date: 2026-11-01
+  date: 2026-12-17
 facts:
   - claim: "67kWh"
     source: https://farizonauto.co.uk/our-range/sv-range/product-detail/feature-accessory-detail/

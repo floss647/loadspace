@@ -52,7 +52,7 @@ shared:
   warranty: "8 years or 120,000 miles"
 factCheck:
   by: "independent fact-checker"
-  date: 2026-11-08
+  date: 2026-12-17
 facts:
   - claim: "50kWh"
     source: https://farizonauto.co.uk/our-range/farizon-v7e

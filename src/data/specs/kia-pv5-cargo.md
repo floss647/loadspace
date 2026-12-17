@@ -100,7 +100,7 @@ shared:
   rapidTime: "Under 30 minutes on a 150kW charger, 10 to 80%"
 factCheck:
   by: "independent fact-checker"
-  date: 2026-11-01
+  date: 2026-12-17
 facts:
   - claim: "model year 2027"
     source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/specification/
