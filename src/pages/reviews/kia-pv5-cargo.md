@@ -8,7 +8,7 @@ specs:
   price: "From £27,595 + VAT (L1H1), before the £5,000 grant"
   range: "258 miles"
   charging: "150kW"
-  payload: "670 to 800kg, depending on version"
+  payload: "600 to 800kg, depending on version"
   batteryWarranty: "8 years or 100,000 miles"
 verdict: "The PV5 Cargo is a very good first van from Kia and one of the easiest electric vans to recommend for bulky, light loads. The Long Range battery's 258-mile official range, 150kW rapid charging and a seven-year, 100,000-mile warranty make a strong package. Kia lists payload at 795kg for the 3-door Standard Range L2H1 and 695kg for the Long Range, so if you carry heavy kit every day, look at a bigger medium van instead. Pick the Long Range battery and the Essential trim."
 good: ["Very low 419mm rear load lip", "258-mile official range (L2H1 Long Range)", "Seven-year, 100,000-mile warranty"]
@@ -100,12 +100,36 @@ facts:
   - claim: "Kia has since added a shorter L1H1"
     source: https://vanfleetworld.co.uk/kia-pv5-cargo-gains-my27-updates-and-new-l1-h1-model/
     quote: "Measuring 200mm shorter than the L2"
-  - claim: "revealed a taller L2H2 high-roof model"
-    source: https://vanfleetworld.co.uk/kia-pv5-cargo-gains-my27-updates-and-new-l1-h1-model/
-    quote: "The recently revealed PV5 Cargo L2/H2 high roof model will be available later this year"
-  - claim: "revealed a taller L2H2 high-roof model"
+  - claim: "a taller L2H2 high-roof model"
     source: https://www.kia.com/uk/about/news/the-kia-pv5-range/
     quote: "The PV5's configurations include the Cargo high-roof panel van"
+  - claim: "a taller L2H2 high-roof model"
+    source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/specification/
+    quote: "L1/H1 L2/H1 L2/H2 Length (mm) 4,495 4,695 4,695 Width exc mirrors (mm) 1,895 1,895 1,895 Width with mirrors unfolded/folded (mm) 2,255 / 2,100 2,255 / 2,100 2,255 / 2,100 Height (mm) 1,899 1,899 2,200"
+  - claim: "which is 2,200mm tall"
+    source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/specification/
+    quote: "Height (mm) 1,899 1,899 2,200"
+  - claim: "standard-roof (H1) vans"
+    source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/specification/
+    quote: "EXTERIOR DIMENSIONS - MODEL YEAR 2027 L1/H1 L2/H1 L2/H2 Length (mm) 4,495 4,695 4,695"
+  - claim: "standard-roof (H1) vans at 1,899mm tall"
+    source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/specification/
+    quote: "Height (mm) 1,899 1,899 2,200"
+  - claim: "the high-roof L2H2 has 5.2"
+    source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/specification/
+    quote: "Cargo Volume (m 3 ) 4.0 4.4 5.2"
+  - claim: "The high-roof L2H2 is rated at 630kg, or 600kg with the second side door"
+    source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/specification/
+    quote: "4Dr Long Range: 670kg 3Dr Long Range: 630kg 4Dr Long Range: 600kg"
+  - claim: "the high-roof L2H2, which comes only with the Long Range battery, at 239 miles"
+    source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/specification/
+    quote: "Range (mi) - Combined 179 251 184 258 239"
+  - claim: "the high-roof L2H2, which comes only with the Long Range battery"
+    source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/specification/
+    quote: "Battery 51.5 kWh Li-ion battery 71.2 kWh Li-ion battery 51.5 kWh Li-ion battery 71.2 kWh Li-ion battery 71.2 kWh Li-ion battery"
+  - claim: "the high-roof L2H2 starts at £32,595"
+    source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/pricing/
+    quote: "Essential 71.2kWh L2/H2 3Dr 2-seat FWD 0 239 TBC £32,595"
   - claim: "a reputation for being easy to drive"
     source: https://www.autoexpress.co.uk/kia/pv5-cargo
     quote: "Both feel like a big car for the most part, and that's a good thing, because there's plenty of acceleration on offer, as well as surprisingly adept handling and reasonably refined suspension"
@@ -235,12 +259,12 @@ facts:
   - claim: "The L2H1 has 4.4 cubic metres"
     source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/specification/
     quote: "Cargo Volume (m 3 ) 4.0 4.4"
-  - claim: "Both have a loading lip of 419mm at the rear and 399mm at the side"
+  - claim: "All three have a loading lip of 419mm at the rear and 399mm at the side"
     source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/specification/
     quote: "Rear Step Height (mm) 419 419 419 Cargo Volume (m 3 ) 4.0 4.4 5.2 Opening Width (Rear) (mm) 1,343 / 920 1,343 / 920 1,343 / 920 Opening Width (Side) (mm) 775 775 775 Boarding height (Side) (mm) 399 399 399"
-  - claim: "670 to 800kg, depending on version"
+  - claim: "600 to 800kg, depending on version"
     source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/specification/
-    quote: "Payload (kg)* 3Dr Standard Range: 800kg 3Dr Long Range: 700kg 4Dr Standard Range: 755kg 4Dr Long Range: 675kg 3Dr Standard Range: 795kg 3Dr Long Range: 695kg 4Dr Standard Range: 750kg 4Dr Long Range: 670kg"
+    quote: "Payload (kg)* 3Dr Standard Range: 800kg 3Dr Long Range: 700kg 4Dr Standard Range: 755kg 4Dr Long Range: 675kg 3Dr Standard Range: 795kg 3Dr Long Range: 695kg 4Dr Standard Range: 750kg 4Dr Long Range: 670kg 3Dr Long Range: 630kg 4Dr Long Range: 600kg"
   - claim: "795kg for the L2H1 with the Standard Range battery and 695kg with the Long Range"
     source: https://www.kia.com/uk/pbv/lineup/pv5-cargo/specification/
     quote: "3Dr Standard Range: 795kg 3Dr Long Range: 695kg 4Dr Standard Range: 750kg 4Dr Long Range: 670kg"
@@ -314,19 +338,19 @@ The PV5 Cargo is Kia's first van, and it has a strong record: one UK motoring ti
 
 ### Who it's for
 
-It sits between the small and medium van classes and suits trades and couriers whose loads are bulky rather than heavy. Kia lists the current model year 2027 van at 1,899mm tall, so check it against any car park barrier you use. The L2H1 came first; Kia has since added a shorter L1H1 and revealed a taller L2H2 high-roof model.
+It sits between the small and medium van classes and suits trades and couriers whose loads are bulky rather than heavy. Kia lists the current model year 2027 standard-roof (H1) vans at 1,899mm tall, so check them against any car park barrier you use. The L2H1 came first; Kia has since added a shorter L1H1 and a taller L2H2 high-roof model, which is 2,200mm tall.
 
 ### Load area and payload
 
-The load area is the big draw. The L2H1 has 4.4 cubic metres, 0.5 cubic metres more than the ID. Buzz Cargo, and room for two Euro pallets; the shorter L1H1 has 4.0 cubic metres. Both have a loading lip of 419mm at the rear and 399mm at the side.
+The load area is the big draw. The L2H1 has 4.4 cubic metres, 0.5 cubic metres more than the ID. Buzz Cargo, and room for two Euro pallets; the shorter L1H1 has 4.0 cubic metres and the high-roof L2H2 has 5.2. All three have a loading lip of 419mm at the rear and 399mm at the side.
 
 The catch is that the floor sits below the top of the rear suspension, which adds a second pair of intrusions in the back corners on top of the wheelarches. A Euro pallet will go through the back doors sideways, but only just, and the side door is too narrow for one. If you need a level bay, Kia offers a separate flat floor.
 
-Payload is the weak spot. Kia's UK specification lists 795kg for the L2H1 with the Standard Range battery and 695kg with the Long Range. A second sliding side door costs £355 ex VAT and cuts those to 750kg and 670kg. The shorter L1H1 is rated at up to 800kg. Kia doesn't say whether its payloads include a driver, and Kia also calls all its technical figures expected targets that are still subject to change.
+Payload is the weak spot. Kia's UK specification lists 795kg for the L2H1 with the Standard Range battery and 695kg with the Long Range. A second sliding side door costs £355 ex VAT and cuts those to 750kg and 670kg. The shorter L1H1 is rated at up to 800kg. The high-roof L2H2 is rated at 630kg, or 600kg with the second side door. Kia doesn't say whether its payloads include a driver, and Kia also calls all its technical figures expected targets that are still subject to change.
 
 ### Range and charging in the real world
 
-According to Kia, the Long Range 71.2kWh battery is rated at 258 miles (WLTP combined) in the L2H1 and the Standard Range 51.5kWh at 184 miles; Kia gives slightly lower figures for the shorter L1H1. A road test of the Standard Range van recorded 3.1 miles per kWh in mixed town and country driving at about 11°C, equivalent to around 159 miles from a full battery. We couldn't find a measured real-world figure for the Long Range battery.
+According to Kia, the Long Range 71.2kWh battery is rated at 258 miles (WLTP combined) in the L2H1 and the Standard Range 51.5kWh at 184 miles; Kia gives slightly lower figures for the shorter L1H1, and rates the high-roof L2H2, which comes only with the Long Range battery, at 239 miles. A road test of the Standard Range van recorded 3.1 miles per kWh in mixed town and country driving at about 11°C, equivalent to around 159 miles from a full battery. We couldn't find a measured real-world figure for the Long Range battery.
 
 Both batteries rapid charge at up to 150kW, and a 10 to 80 per cent top-up takes under half an hour. On an 11kW AC charger, Kia quotes 6hrs 30 mins from 10 to 100 per cent for the Long Range battery. More in our [charging guide](/guides/charging-an-electric-van/).
 
@@ -350,4 +374,4 @@ Compare it with the [Ford E-Transit Custom](/vans/ford-transit-custom/), [VW ID.
 
 ### Price
 
-Kia's UK price list starts at £27,595 plus VAT for the L1H1 Essential with the Standard Range battery. The L2H1 starts at £28,595, and the Long Range L2H1 Essential is £31,095, all before VAT and before the £5,000 Zero Emission Van Grant, which Kia takes off its on-the-road prices. The PV5 Cargo is on the government's approved list for the higher, large-van rate of the grant (see our [grants and tax guide](/guides/grants-and-tax/)). To compare running costs with diesel, try our [electric vs diesel calculator](/tools/electric-vs-diesel/).
+Kia's UK price list starts at £27,595 plus VAT for the L1H1 Essential with the Standard Range battery. The L2H1 starts at £28,595, the Long Range L2H1 Essential is £31,095 and the high-roof L2H2 starts at £32,595, all before VAT and before the £5,000 Zero Emission Van Grant, which Kia takes off its on-the-road prices. The PV5 Cargo is on the government's approved list for the higher, large-van rate of the grant (see our [grants and tax guide](/guides/grants-and-tax/)). To compare running costs with diesel, try our [electric vs diesel calculator](/tools/electric-vs-diesel/).
