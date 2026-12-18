@@ -4,6 +4,9 @@ title: "Tesco plans drone drops, and thieves love a frosty morning"
 date: 2026-12-18T06:00:00Z
 photo: wing-drone-delivery-tether
 photoCaption: "A Wing drone lowering a delivery on a tether in Helsinki. Not one of Tesco's."
+factCheck:
+  by: "independent fact-checker"
+  date: 2026-12-18
 summary: "Tesco plans to lower meal deals from the sky on a string, thieves wait for you to de-ice the van, new chargers promise a top-up in five minutes (for some cars), and millions of festive journeys head for the motorway. This week's Overloaded."
 sources:
   - https://vanfleetworld.co.uk/tesco-explores-drone-deliveries-to-supplement-van-fleet-in-chorley-trial/
