@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "Tesco tries drones, and thieves love a frosty morning"
+title: "Tesco plans drone drops, and thieves love a frosty morning"
 date: 2026-12-18T06:00:00Z
 photo: wing-drone-delivery-tether
 photoCaption: "A Wing drone lowering a delivery on a tether in Helsinki. Not one of Tesco's."
@@ -48,7 +48,7 @@ facts:
   - claim: "parcels up to 2.2kg"
     source: https://vanfleetworld.co.uk/tesco-explores-drone-deliveries-to-supplement-van-fleet-in-chorley-trial/
     quote: "delivering parcels up to 2.2kg in under an hour"
-  - claim: "the future of retail is a bucket on a rope, which is how they did it in castles"
+  - claim: "future of retail is a bucket on a rope, which is how they did it in castles"
     joke: "A daft comparison between a tethered drone and a medieval bucket. Plainly comic, not a claim about history or Tesco."
   - claim: "like a gift from a very small and very specific god"
     joke: "An absurd image. No reader would take a drone for a deity."
@@ -67,10 +67,19 @@ facts:
   - claim: "a 'keys in car' or 'vehicle left unattended' clause"
     source: https://vanfleetworld.co.uk/tracker-warns-fleets-over-winter-frost-jacking-theft-and-insurance-risks/
     quote: "Most motor insurance policies now include a specific 'keys in car' or 'vehicle left unattended' clause and exclude theft claims in these circumstances."
+  - claim: "though it depends on the policy wording"
+    source: https://vanfleetworld.co.uk/tracker-warns-fleets-over-winter-frost-jacking-theft-and-insurance-risks/
+    quote: "Whether an insurer pays will depend on the policy wording and the circumstances of the theft"
+  - claim: "Tracker says an idling vehicle"
+    source: https://vanfleetworld.co.uk/tracker-warns-fleets-over-winter-frost-jacking-theft-and-insurance-risks/
+    quote: "an idling vehicle left outside a home or depot can be stolen in seconds"
+  - claim: "or leave it running unnecessarily while stationary on a public road"
+    source: https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158
+    quote: "leave a vehicle engine running unnecessarily while that vehicle is stationary on a public road"
   - claim: "you MUST NOT leave a parked vehicle unattended with the engine running"
     source: https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158
     quote: "You MUST NOT leave a parked vehicle unattended with the engine running"
-  - claim: "clear all snow and ice from all your windows"
+  - claim: "you MUST be able to see, so clear all snow and ice from all your windows"
     source: https://www.gov.uk/guidance/the-highway-code/driving-in-adverse-weather-conditions-226-to-237
     quote: "Before you set off you MUST be able to see, so clear all snow and ice from all your windows"
   - claim: "Clive Wain"
@@ -84,7 +93,7 @@ facts:
     quote: "Equip every vehicle with an ice scraper, de-icer and, ideally, a windscreen cover for overnight use"
   - claim: "It's valet parking, but backwards"
     joke: "A comic comparison between theft and valet parking. Not a claim about any real crime or service."
-  - claim: "an ice scraper and twenty minutes of quiet reflection"
+  - claim: "an ice scraper and twenty minutes of quiet reflection at the kerb"
     joke: "A comic exaggeration about scraping a windscreen. Not a measured time or a claim about the law."
   # BYD and Be.EV chargers (trade report, 15 December 2026)
   - claim: "BYD and Be.EV are rolling out up to 300 ultra-rapid 1,500kW charging sites"
@@ -102,9 +111,20 @@ facts:
   - claim: "three models from BYD's premium brand, Denza, and the BYD Atto 8"
     source: https://evfleetworld.co.uk/byd-and-be-ev-partner-to-roll-out-1500kw-five-minute-ev-chargers-across-uk/
     quote: "Compatible cars initially comprise three models from BYD Group's premium brand, Denza (Z9GT, Z and D9), which arrive in the UK in early 2027, and the BYD Atto 8, due in spring 2027."
-  - claim: "the maximum charging power those cars will permit"
+  - claim: "the Denza models arrive in early 2027"
+    source: https://evfleetworld.co.uk/byd-and-be-ev-partner-to-roll-out-1500kw-five-minute-ev-chargers-across-uk/
+    quote: "Denza (Z9GT, Z and D9), which arrive in the UK in early 2027"
+  - claim: "the Atto 8 is due in spring 2027"
+    source: https://evfleetworld.co.uk/byd-and-be-ev-partner-to-roll-out-1500kw-five-minute-ev-chargers-across-uk/
+    quote: "the BYD Atto 8, due in spring 2027"
+  - claim: "Other makers' electric and plug-in hybrid cars can use them too"
+    source: https://evfleetworld.co.uk/byd-and-be-ev-partner-to-roll-out-1500kw-five-minute-ev-chargers-across-uk/
+    quote: "Non-BYD Group electric and plug-in hybrid car users can also benefit from using the chargers."
+  - claim: "only at the most power those cars will take"
     source: https://evfleetworld.co.uk/byd-and-be-ev-partner-to-roll-out-1500kw-five-minute-ev-chargers-across-uk/
     quote: "They can deliver the maximum charging power those cars will permit"
+  - claim: "Super-fast chargers, waiting for cars that haven't turned up"
+    joke: "A comic framing of the sourced arrival dates above. Not a claim about charger opening dates."
   - claim: "Ready in 5, Full in 9, Cold add 3"
     source: https://evfleetworld.co.uk/byd-and-be-ev-partner-to-roll-out-1500kw-five-minute-ev-chargers-across-uk/
     quote: "under their slogan 'Ready in 5, Full in 9, Cold add 3'"
@@ -154,46 +174,46 @@ facts:
     quote: "Use near-miss data to coach, not punish."
   - claim: "That's not following, that's towing"
     joke: "A comic exaggeration: the vehicles weren't joined together. No reader could take it as fact."
-  - claim: "it only goes one way and it travels on a string"
+  - claim: "it only goes to Chorley, on a string"
     joke: "The running gag about the fictional glovebox mint, mixed with the tethered drone. Plainly a joke."
 ---
 
-Welcome back to Overloaded. Glovebox report: the Polo mint has moved into Gerald's glovebox and now calls it the annexe. It has asked for a window. More on that later.
+Welcome back to Overloaded. Glovebox report: the Polo mint has moved into Gerald's glovebox and now calls it the annexe. More on that later.
 
 ## Shopping on a string
 
-It's reported that Tesco plans to trial drone deliveries for top-up grocery orders in Chorley, working with the drone company Wing. The drone won't land. It will hover above your house and lower the shopping to the ground on a tether.
+It's reported that Tesco plans to trial drone deliveries for top-up grocery orders in Chorley, with drone company Wing. The drone wouldn't land. It would hover above your house and lower the shopping to the ground on a tether.
 
-So the future of retail is a bucket on a rope, which is how they did it in castles. The service would focus on smaller basket shops, with everything from meal deals and milk to bread and fruit. Picture it: a meal deal descending slowly from the heavens, like a gift from a very small and very specific god. I hope it comes down slowly enough for you to change your mind about the crisps.
+The future of retail is a bucket on a rope, which is how they did it in castles. The service would focus on smaller basket shops, with everything from meal deals and milk to bread and fruit. A meal deal descending slowly from the heavens, like a gift from a very small and very specific god. I hope it comes down slowly enough for you to change your mind about the crisps.
 
-Tesco's Tom Kemp said: "Drone technology could help us offer another flexible option for customers who need a small number of items quickly." Fair enough. And Tesco won't be alone up there. It's also reported that, last month, Amazon secured Civil Aviation Authority approval to expand Prime Air from its Darlington hub to around 8,000 eligible households, with parcels up to 2.2kg.
+Tesco's Tom Kemp said: "Drone technology could help us offer another flexible option for customers who need a small number of items quickly." And Tesco wouldn't be alone up there. It's also reported that, last month, Amazon secured Civil Aviation Authority approval to expand Prime Air from its Darlington hub to around 8,000 eligible households, with parcels up to 2.2kg.
 
 Van drivers can relax. Nobody is lowering a combi boiler and four lengths of copper pipe onto a cul-de-sac on a bit of string. The drone does the milk. The van still does everything that matters.
 
 ## The frosty morning getaway
 
-It's reported that Tracker is warning fleets about vans left running while drivers nip back indoors as the windscreen clears. An idling vehicle can be stolen in seconds, and vans parked on driveways overnight are often loaded with the tools and materials for the day's work.
+It's reported that Tracker is warning fleets about vans left running while drivers nip back indoors as the windscreen clears. Tracker says an idling vehicle can be stolen in seconds, and vans parked on driveways overnight are often loaded with the tools and materials for the day's work.
 
-Look at it from the thief's side. A warm van, engine running, screen nicely defrosted, tools in the back. It's valet parking, but backwards. Then comes the sting: most motor policies now include a 'keys in car' or 'vehicle left unattended' clause and exclude theft in those circumstances, the report says.
+Look at it from the thief's side. A warm van, engine running, screen nicely defrosted, tools in the back. It's valet parking, but backwards. The sting: most motor policies now include a 'keys in car' or 'vehicle left unattended' clause and exclude theft in those circumstances, Tracker says, though it depends on the policy wording.
 
-And the law has you in a pincer. According to GOV.UK, the Highway Code says you MUST NOT leave a parked vehicle unattended with the engine running. It also says that before you set off you must be able to see, so clear all snow and ice from all your windows. Which leaves you, an ice scraper and twenty minutes of quiet reflection on the drive.
+And if the van's parked on the street, the law has you in a pincer. According to GOV.UK, the Highway Code says you MUST NOT leave a parked vehicle unattended with the engine running, or leave it running unnecessarily while stationary on a public road. It also says that before you set off you MUST be able to see, so clear all snow and ice from all your windows. Which leaves you, an ice scraper and twenty minutes of quiet reflection at the kerb.
 
-Tracker's Clive Wain put it plainly: "it only takes a moment for an opportunist thief to drive away". His advice is an ice scraper, de-icer and, ideally, a windscreen cover in every vehicle. I'd add a flask. Not for the van.
+Tracker's Clive Wain put it plainly: "it only takes a moment for an opportunist thief to drive away". Tracker's advice is an ice scraper, de-icer and, ideally, a windscreen cover in every vehicle. I'd add a flask of tea. For you, not the van.
 
 ## Ready in five
 
 It's reported that BYD and Be.EV are rolling out up to 300 ultra-rapid 1,500kW charging sites across the UK, beginning with an initial 12 sites by April 2027, with the rest subject to final planning and grid connections. Compatible cars can go from 10% to 70% in five minutes.
 
-Compatible cars, note. For now that's three models from BYD's premium brand, Denza, and the BYD Atto 8. Not a van in sight. Anything else can plug in, but gets only the maximum charging power those cars will permit.
+For now that's three models from BYD's premium brand, Denza, and the BYD Atto 8. Not a van in sight, and not one of them is on a UK road yet: the Denza models arrive in early 2027 and the Atto 8 is due in spring 2027. Super-fast chargers, waiting for cars that haven't turned up. Other makers' electric and plug-in hybrid cars can use them too, the report says, but only at the most power those cars will take.
 
-The slogan is "Ready in 5, Full in 9, Cold add 3". That isn't a slogan. That's the cooking instructions off a microwave lasagne. Pierce film, plug in, stand well back. Meanwhile, I'm still growing last week's depot-connection beard, and if you are too, our [depot charging guide](/guides/depot-charging/) might save you a trim.
+The slogan is "Ready in 5, Full in 9, Cold add 3". That isn't a slogan. That's the cooking instructions off a microwave lasagne. Pierce film, plug in, stand well back. Meanwhile, I'm still growing last week's depot-connection beard, and if you are too, our [depot charging guide](/guides/depot-charging/) won't shorten the wait, but it'll tell you how long the beard needs to be.
 
 ## Everyone out at once
 
-RAC research, reported this week, says a near-record 34.9 million festive car journeys are planned in the run-up to Christmas, peaking at 4.2 million car trips on each of Wednesday 23 and Christmas Eve, which the report helpfully describes as a normal working day. Van drivers could have told them that. Somebody has to bring the turkey.
+RAC research, reported this week, says a near-record 34.9 million festive car journeys are planned in the run-up to Christmas, peaking at 4.2 million car trips on each of Wednesday 23 and Christmas Eve, which, as the trade report points out, is a normal working day. Van drivers could have told them that. Somebody has to bring the turkey.
 
-That's a lot of bumpers. It's also reported that telematics firm Optix looked at more than 545,000 fleet safety events over the last two winters. On the M25 alone, close following accounted for 859 events. In 474 of them, the gap to the vehicle in front was less than one second. That's not following, that's towing. The report adds that at 70mph, that's around 31 metres, roughly a third of the Highway Code's 96-metre stopping distance.
+It's also reported that telematics firm Optix looked at more than 545,000 fleet safety events over the last two winters. On the M25 alone, close following accounted for 859 events. In 474 of them, the gap to the vehicle in front was less than one second. The report adds that at 70mph, that's around 31 metres, roughly a third of the Highway Code's 96-metre stopping distance. That's not following, that's towing.
 
 According to GOV.UK, the Highway Code says to allow at least a two-second gap between you and the vehicle in front on high-speed roads. Optix's advice to bosses is to use near-miss data to coach, not punish, which is the most sensible sentence I've read all month.
 
-That's the column, and that's Christmas. The Polo mint wants to fly somewhere warm by Tesco drone. I've explained that it only goes one way and it travels on a string. It's sulking in the annexe. Merry Christmas to everyone driving through it.
+That's the column, and that's Christmas. The Polo mint wants to fly somewhere warm by Tesco drone. I've explained that it only goes to Chorley, on a string. It's sulking in the annexe. Merry Christmas to everyone driving through it.
