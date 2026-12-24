@@ -6,6 +6,9 @@ tag: Charging
 summary: "The government is consulting on plans to make a common communication standard, ISO 15118-20, compulsory in new charge points, and to require EV makers to let drivers share live battery data free of charge with companies they authorise. Goods vehicles are among the categories proposed for the battery data rules. Nothing has been decided, and responses are due by 1 March 2027."
 stat: "2030"
 statLabel: "is when the government wants all new EVs to be able to talk to all new charge points."
+factCheck:
+  by: "independent fact-checker"
+  date: 2026-12-24
 sources:
   - https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology
   - https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
