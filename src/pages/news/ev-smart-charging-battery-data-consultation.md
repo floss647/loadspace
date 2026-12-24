@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/NewsPost.astro
-title: "Government proposes common charging standard and free EV battery data"
+title: "Government proposes charger communication standard and free EV battery data"
 date: 2026-12-24T09:30:00Z
 tag: Charging
 summary: "The government is consulting on plans to make a common communication standard, ISO 15118-20, compulsory in new charge points, and to require EV makers to let drivers share live battery data free of charge with companies they authorise. Goods vehicles are among the categories proposed for the battery data rules. Nothing has been decided, and responses are due by 1 March 2027."
@@ -72,10 +72,19 @@ facts:
     source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
     quote: "not all EV owners and their energy suppliers or flexibility providers may have access to the data needed to fully optimise their smart charging schedules"
   # Proposal 2a and 2b: the standard
+  - claim: "It also proposes covering renovated charge points"
+    source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
+    quote: "The government is proposing to align the scope of requirements with the approach taken in EU legislation, which applies requirements to both new and renovated charge points."
+  - claim: "meaning ones whose core charging equipment has had a major or complete replacement, in line with EU rules"
+    source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
+    quote: "a renovated charge point is one that has undergone a major or complete replacement of its core charging equipment"
+  - claim: "asks for views on this in question 5"
+    source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
+    quote: "5. Do you agree that renovated charge points should be included within scope of any future requirements?"
   - claim: "It proposes making the ISO 15118-20 communication standard compulsory in all new private charge points, and both ISO 15118-20 and the older ISO 15118-2 in all new public charge points"
     source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
     quote: "The government is seeking views on our proposal to mandate ISO 15118-20 in all new private charge points; and ISO 15118-20 and ISO 15118-2 in all new public charge points."
-  - claim: "so that drivers of older EVs can still use features such as Plug & Charge"
+  - claim: "so that drivers of older EVs could have access to features such as Plug & Charge"
     source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
     quote: "Mandating both standards means that drivers of older EVs have the potential to access functions such as Plug & Charge"
   - claim: "The same standard in new vehicles, if the EU does the same."
@@ -107,6 +116,14 @@ facts:
     quote: "Category N - Power-driven vehicles having at least four wheels and used for the carriage of goods."
   - claim: "That would take in electric vans and trucks"
     calc: "Inference: electric vans and trucks are four-wheeled (or more) power-driven vehicles used to carry goods, which matches the document's definition of Category N. The document doesn't name vans or trucks, so the story says 'would take in' and notes that vans aren't named."
+  - claim: "Category N is listed only for the battery data proposal"
+    calc: "In the consultation document, the Category L/M/N/O list appears only under 'Vehicles in scope' for proposal 1 (battery data). The 'Vehicles in scope' section for proposal 2b (the standard in vehicles) lists no categories and says the government intends to align with the EU on scope."
+  - claim: "for the charging standard in vehicles, the government intends to follow the EU on which vehicles are covered"
+    source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
+    quote: "The government intends to align with the European Union on the scope of vehicles that would fall under a potential mandate of ISO"
+  - claim: "and that part depends on the EU mandating it"
+    source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
+    quote: "As such the government is proposing to mandate ISO 15118-20 in electric vehicles subject to the EU mandating the same requirements."
   - claim: "passenger vehicles (Category M)"
     source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
     quote: "Category M - Power-driven vehicles having at least four wheels and used for the carriage of passengers."
@@ -116,23 +133,35 @@ facts:
   - claim: "trailers (Category O)"
     source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
     quote: "Category O - Trailers (including semitrailers)."
-  - claim: "a driver could authorise an energy supplier or flexibility provider to read their van's charge level and other battery data, free of charge"
+  - claim: "a driver may be able to let an energy supplier or flexibility provider get their van's charge level and other battery data, free of charge"
     calc: "Applies the document's proposal 1 (drivers can share battery data, including state-of-charge, with authorised third parties such as an electricity supplier or flexibility service provider, at no cost) to Category N vehicles, which are proposed to be in scope. Conditional on the plans going ahead, as the story says."
-  - claim: "The government says access to this data lets suppliers optimise charging and offer better-value smart tariffs, at both private and public charge points"
+  - claim: "The government says access to this data can help suppliers optimise charging and offer better-value smart tariffs, at both private and public charge points"
     source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
     quote: "By enabling open, secure and interoperable access to EV battery data, electricity suppliers and flexibility service providers can support optimisation of smart charging for individual vehicles. This will help to maximise flexibility and savings for consumers at both public and private charge points."
   - claim: "better-value smart tariffs"
     source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
     quote: "Without access to EV battery data, the ability for energy suppliers to optimise charging cycles and therefore offer more advanced and better value smart charging becomes limited."
-  - claim: "any V2G-capable vehicle could send power to a building or the grid through any V2G-capable charge point"
+  - claim: "any combination of these devices, rather than relying on bespoke, manufacturer specific integrations"
     source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
-    quote: "vehicle can export energy to a home, building or the grid via any"
+    quote: "allows V2G export to be delivered by any combination of these devices, rather than relying on bespoke, manufacturer specific integrations"
+  - claim: "The government says the standard, implemented consistently, allows V2G export to work with"
+    source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
+    quote: "(when implemented consistently) allows V2G export to be delivered by any combination of these devices"
+  - claim: "a foundational step"
+    source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
+    quote: "interoperability is a foundational step towards our vision for V2G interoperability"
+  - claim: "towards its aim of V2G interoperability"
+    source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
+    quote: "interoperability is a foundational step towards our vision for V2G interoperability"
+  - claim: "it would lay the foundation for any V2G-capable vehicle to send power to a building or the grid through any V2G-capable charge point"
+    source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
+    quote: "The implementation of the standard will provide a key foundation for interoperable V2G and V2H (vehicle-to-home) functionality, in which any"
   - claim: "rather than only a specific vehicle paired with a specific charge point, as with some makers' own systems today"
     source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
     quote: "While some manufacturers currently offer proprietary V2G solutions (often built on top of ISO 15118-2) where a specific V2G capable charge point works with a specific V2G capable EV"
-  - claim: "V2G would still need a vehicle and a charge point that both support it"
+  - claim: "The government's analysis says the extra V2G benefits depend on vehicles or charge points having the hardware for two-way power"
     source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
-    quote: "vehicle can export energy to a home, building or the grid via any"
+    quote: "Specifically, the deployment of vehicles and/or charge points with the bidirectional power transfer capability (i.e. bidirectional inverters)."
   # Next steps
   - claim: "These are proposals."
     source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology
@@ -143,12 +172,15 @@ facts:
   - claim: "It is asking for evidence on feasibility, costs and benefits, how to implement and enforce the rules, and timelines"
     source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology
     quote: "In particular, we are seeking evidence on feasibility, costs and benefits, approaches to implementation, testing, and enforcement, and timelines for our proposals."
-  - claim: "Responses can be made online or by email until 11:59pm on 1 March 2027"
+  - claim: "Responses can be made online, by email or by post until 11:59pm on 1 March 2027"
     source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology
     quote: "This consultation closes at 11:59pm on 1 March 2027"
-  - claim: "online or by email"
+  - claim: "online, by email"
     source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology
     quote: "Ways to respond Respond online or Email to:"
+  - claim: "online, by email or by post"
+    source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
+    quote: "Write to: EV Smart Charging Team Department for Energy Security and Net Zero"
   # What it means
   - claim: "Nothing changes yet."
     calc: "The proposals are out for consultation until 1 March 2027 (GOV.UK landing page), and the document says any requirements would follow secondary legislation with a minimum 18-month implementation timeline. So nothing is required of charge points or vehicles now."
@@ -162,7 +194,7 @@ The Department for Energy Security and Net Zero has opened a consultation, publi
 ## What's proposed
 
 - **Free battery data.** The government intends to require EV makers to let drivers share their battery data with third parties they authorise, such as an electricity supplier or flexibility service provider, in real time, at no cost and on non-discriminatory terms. The data would be shared through the cable when the vehicle is plugged in, and over Wi-Fi or mobile networks at other times. The proposed list covers state of charge, battery capacity, battery power set points, state of health and location.
-- **A common standard in charge points.** It proposes making the ISO 15118-20 communication standard compulsory in all new private charge points, and both ISO 15118-20 and the older ISO 15118-2 in all new public charge points, so that drivers of older EVs can still use features such as Plug & Charge.
+- **A common standard in charge points.** It proposes making the ISO 15118-20 communication standard compulsory in all new private charge points, and both ISO 15118-20 and the older ISO 15118-2 in all new public charge points, so that drivers of older EVs could have access to features such as Plug & Charge. It also proposes covering renovated charge points, meaning ones whose core charging equipment has had a major or complete replacement, in line with EU rules, and asks for views on this in question 5.
 - **The same standard in new vehicles, if the EU does the same.** It proposes mandating ISO 15118-20 in new EVs, subject to the EU mandating the same requirements. According to the document, the EU has indicated it intends to mandate interoperable V2G standards, likely including ISO 15118-20, in EVs by 2030.
 
 The government's stated vision is that "by 2030 all new electric vehicles will be capable of interoperable communication with all new charge points". It says the standards would also let public charge point operators offer Plug & Charge, where you plug in and the session starts and is paid for automatically.
@@ -171,16 +203,16 @@ At the moment, according to the document, battery data is often shared through b
 
 ## Where vans and trucks fit
 
-The consultation doesn't mention vans or fleets by name. But the battery data rules would be applied through vehicle type approval, and the proposed categories include Category N: power-driven vehicles with at least four wheels used to carry goods. That would take in electric vans and trucks. The other proposed categories are passenger vehicles (Category M), vehicles with fewer than four wheels where the battery weighs more than 25kg, and trailers (Category O).
+The consultation doesn't mention vans or fleets by name. But the battery data rules would be applied through vehicle type approval, and the proposed categories include Category N: power-driven vehicles with at least four wheels used to carry goods. That would take in electric vans and trucks. Category N is listed only for the battery data proposal: for the charging standard in vehicles, the government intends to follow the EU on which vehicles are covered, and that part depends on the EU mandating it. The other proposed categories for battery data are passenger vehicles (Category M), vehicles with fewer than four wheels where the battery weighs more than 25kg, and trailers (Category O).
 
 For anyone running electric vans, the interest is in smart charging and V2G:
 
-- **Smart charging.** If the plans go ahead, a driver could authorise an energy supplier or flexibility provider to read their van's charge level and other battery data, free of charge. The government says access to this data lets suppliers optimise charging and offer better-value smart tariffs, at both private and public charge points.
-- **V2G.** With the standard in both vehicles and charge points, any V2G-capable vehicle could send power to a building or the grid through any V2G-capable charge point, rather than only a specific vehicle paired with a specific charge point, as with some makers' own systems today. V2G would still need a vehicle and a charge point that both support it.
+- **Smart charging.** If the plans go ahead, a driver may be able to let an energy supplier or flexibility provider get their van's charge level and other battery data, free of charge. The government says access to this data can help suppliers optimise charging and offer better-value smart tariffs, at both private and public charge points.
+- **V2G.** The government says the standard, implemented consistently, allows V2G export to work with "any combination of these devices, rather than relying on bespoke, manufacturer specific integrations", and calls this "a foundational step" towards its aim of V2G interoperability. With the standard in both vehicles and charge points, it would lay the foundation for any V2G-capable vehicle to send power to a building or the grid through any V2G-capable charge point, rather than only a specific vehicle paired with a specific charge point, as with some makers' own systems today. The government's analysis says the extra V2G benefits depend on vehicles or charge points having the hardware for two-way power.
 
 ## Nothing decided yet
 
-These are proposals. If they go ahead, the government would lay secondary legislation and then give industry at least 18 months to comply, and the vehicle standard depends on the EU doing the same. It is asking for evidence on feasibility, costs and benefits, how to implement and enforce the rules, and timelines. Responses can be made online or by email until 11:59pm on 1 March 2027.
+These are proposals. If they go ahead, the government would lay secondary legislation and then give industry at least 18 months to comply, and the vehicle standard depends on the EU doing the same. It is asking for evidence on feasibility, costs and benefits, how to implement and enforce the rules, and timelines. Responses can be made online, by email or by post until 11:59pm on 1 March 2027.
 
 ## What it means for you
 

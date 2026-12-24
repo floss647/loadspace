@@ -3,9 +3,9 @@ layout: ../../layouts/NewsPost.astro
 title: "UK and EU agree to keep tariffs off qualifying electric vehicles"
 date: 2026-12-24T09:00:00Z
 tag: Policy
-summary: "The UK and EU have agreed temporary arrangements so that qualifying electric vehicles traded between them can stay tariff-free when stricter rules of origin start on 1 January. The government says the risk of extra tariffs is significantly reduced until at least the end of 2028. The arrangements cover electric trucks and are likely to cover electric vans, but SMMT warns a 2029 cliff-edge remains."
+summary: "The UK and EU have agreed temporary arrangements so that qualifying electric vehicles traded between them can stay tariff-free when stricter rules of origin start on 1 January. The government says the risk of extra tariffs for UK manufacturers is significantly reduced until at least the end of 2028. The arrangements cover electric trucks and are likely to cover electric vans, but SMMT warns a 2029 cliff-edge remains."
 stat: "2028"
-statLabel: "Until at least the end of this year, the government says the risk of extra tariffs is significantly reduced."
+statLabel: "Until at least the end of 2028, UK manufacturers' tariff risk is significantly reduced, says the government."
 sources:
   - https://www.gov.uk/government/news/support-for-vital-auto-industry-as-uk-and-eu-agree-electric-vehicles-will-avoid-tariffs
   - https://www.gov.uk/guidance/using-temporary-rules-of-origin-arrangements-for-electrified-vehicles-and-batteries-traded-between-the-uk-and-eu
@@ -19,13 +19,13 @@ facts:
   - claim: "when stricter rules of origin start on 1 January"
     source: https://www.gov.uk/guidance/using-temporary-rules-of-origin-arrangements-for-electrified-vehicles-and-batteries-traded-between-the-uk-and-eu
     quote: "The arrangements are intended to help businesses meet the rules of origin requirements following the introduction of stricter product-specific rules on 1 January 2027."
-  - claim: "The government says the risk of extra tariffs is significantly reduced until at least the end of 2028"
+  - claim: "The government says the risk of extra tariffs for UK manufacturers is significantly reduced until at least the end of 2028"
     source: https://www.gov.uk/government/news/support-for-vital-auto-industry-as-uk-and-eu-agree-electric-vehicles-will-avoid-tariffs
     quote: "significantly reducing the risk of additional tariffs for UK manufacturers until at least the end of 2028"
   - claim: "2028"
     source: https://www.gov.uk/government/news/support-for-vital-auto-industry-as-uk-and-eu-agree-electric-vehicles-will-avoid-tariffs
     quote: "significantly reducing the risk of additional tariffs for UK manufacturers until at least the end of 2028"
-  - claim: "Until at least the end of this year, the government says the risk of extra tariffs is significantly reduced"
+  - claim: "Until at least the end of 2028, UK manufacturers' tariff risk is significantly reduced, says the government"
     source: https://www.gov.uk/government/news/support-for-vital-auto-industry-as-uk-and-eu-agree-electric-vehicles-will-avoid-tariffs
     quote: "avoiding the 10% tariff that would otherwise apply to vehicles failing to meet stricter rules of origin requirements and significantly reducing the risk of additional tariffs for UK manufacturers until at least the end of 2028"
   - claim: "The arrangements cover electric trucks and are likely to cover electric vans"
@@ -37,12 +37,14 @@ facts:
     source: https://www.gov.uk/guidance/using-temporary-rules-of-origin-arrangements-for-electrified-vehicles-and-batteries-traded-between-the-uk-and-eu
     quote: "following the introduction of stricter product-specific rules on 1 January 2027"
   # The rules from 2027 (HMRC guidance, 22 December 2026)
-  - claim: "an electric vehicle must have no more than 45% of its value in materials that don't count as UK or EU origin, and its battery must itself count as originating"
+  - claim: "the new requirements for an electric vehicle include that no more than 45% of its value comes from materials that don't count as UK or EU origin, and that its battery must itself count as originating"
     source: https://www.gov.uk/guidance/using-temporary-rules-of-origin-arrangements-for-electrified-vehicles-and-batteries-traded-between-the-uk-and-eu
     quote: "a vehicle that meets the product-specific rules applicable from 2027, including the 45% maximum value of non-originating materials and originating battery requirement"
   - claim: "The government says vehicles that fail the stricter rules would otherwise face a 10% tariff"
     source: https://www.gov.uk/government/news/support-for-vital-auto-industry-as-uk-and-eu-agree-electric-vehicles-will-avoid-tariffs
     quote: "avoiding the 10% tariff that would otherwise apply to vehicles failing to meet stricter rules of origin requirements"
+  - claim: "It doesn't give a rate for vans"
+    calc: "The GOV.UK news story (https://www.gov.uk/government/news/support-for-vital-auto-industry-as-uk-and-eu-agree-electric-vehicles-will-avoid-tariffs), read in full on 24 December 2026, gives only the 10% figure for 'vehicles' failing the rules, and doesn't mention vans. The HMRC guidance gives no tariff rate at all."
   - claim: "The UK and EU have amended their Trade and Cooperation Agreement to add two temporary arrangements"
     source: https://www.gov.uk/guidance/using-temporary-rules-of-origin-arrangements-for-electrified-vehicles-and-batteries-traded-between-the-uk-and-eu
     quote: "The UK and EU have amended the Trade and Cooperation Agreement to introduce two temporary rules of origin arrangements for certain batteries and electrified vehicles traded between the UK and EU."
@@ -58,9 +60,9 @@ facts:
   - claim: "electrified vehicles in Chapter 87 of the customs tariff, including hybrids, plug-in hybrids and fully electric vehicles"
     source: https://www.gov.uk/guidance/using-temporary-rules-of-origin-arrangements-for-electrified-vehicles-and-batteries-traded-between-the-uk-and-eu
     quote: "electrified vehicles classified under Chapter 87, including hybrid, plug-in hybrid and fully electric vehicles"
-  - claim: "battery cells, modules and packs"
+  - claim: "battery cells, modules and packs exported on their own"
     source: https://www.gov.uk/guidance/using-temporary-rules-of-origin-arrangements-for-electrified-vehicles-and-batteries-traded-between-the-uk-and-eu
-    quote: "battery cells, battery modules and battery packs classified under heading 85.07"
+    quote: "Battery cells, modules and packs are covered where they are exported as products in their own right, rather than incorporated into vehicles."
   - claim: "The supporting declaration must be made out on or before 31 December 2026"
     source: https://www.gov.uk/guidance/using-temporary-rules-of-origin-arrangements-for-electrified-vehicles-and-batteries-traded-between-the-uk-and-eu
     quote: "The statement on origin must be based on a supplier declaration, long-term supplier declaration or equivalent document made out on or before 31 December 2026"
@@ -134,7 +136,7 @@ facts:
   - claim: "a complex, last-minute fix"
     source: https://www.smmt.co.uk/smmt-response-to-eu-uk-agreement-on-rules-of-origin/
     quote: "But it's a complex, last-minute fix"
-  - claim: "just seven working days over Christmas to get the paperwork in place before the 31 December deadline"
+  - claim: '"just seven working days over Christmas to get the paperwork in place" before the 31 December deadline'
     source: https://www.smmt.co.uk/smmt-response-to-eu-uk-agreement-on-rules-of-origin/
     quote: "with just seven working days over Christmas to get the paperwork in place, manufacturers will need swift, practical government support if they are to meet the 31 December deadline"
   - claim: "swift, practical government support"
@@ -146,14 +148,17 @@ facts:
   - claim: "SMMT warns a 2029 cliff-edge remains"
     source: https://www.smmt.co.uk/smmt-response-to-eu-uk-agreement-on-rules-of-origin/
     quote: "While the deal buys time, a 2029 tariff cliff-edge remains."
-  - claim: "heavy-duty vehicles and buses are especially exposed because they need longer to electrify"
+  - claim: "heavy-duty vehicles and buses are most at risk because they take longer to switch to electric"
     source: https://www.smmt.co.uk/smmt-response-to-eu-uk-agreement-on-rules-of-origin/
     quote: "Heavy-duty vehicles and buses are especially exposed because they need longer to electrify."
   # What it means
-  - claim: "Less risk of tariff-driven price rises in 2027 and 2028."
-    calc: "Inference from GOV.UK: the agreement lets qualifying EVs traded between the UK and EU (both directions) 'continue to benefit from zero tariffs', 'significantly reducing the risk of additional tariffs ... until at least the end of 2028'; the stricter rules start on 1 January 2027 (guidance). A tariff that doesn't apply can't be passed on in prices, so the risk of tariff-driven rises is lower for qualifying vehicles over 2027 and 2028. No price effect is claimed beyond that."
-  - claim: "Qualifying electric vans and trucks built in the EU should keep coming into the UK without a tariff"
-    calc: "GOV.UK news: 'qualifying EVs and batteries traded between the UK and EU' continue to benefit from zero tariffs. Trucks are named in the guidance and vans are likely covered (see the classification facts above). 'Should' reflects that each vehicle must qualify."
+  - claim: "The deal applies to qualifying electric vehicles traded in both directions between the UK and EU"
+    source: https://www.gov.uk/government/news/support-for-vital-auto-industry-as-uk-and-eu-agree-electric-vehicles-will-avoid-tariffs
+    quote: "The agreement will allow qualifying EVs and batteries traded between the UK and EU to continue to benefit from zero tariffs"
+  - claim: "which is likely to include electric vans built in the EU and sold here"
+    calc: "The agreement covers qualifying EVs 'traded between the UK and EU' (GOV.UK news), so EU-built vehicles sold in the UK are included if they qualify. Vans are 'likely' covered because HMRC says vehicles with panel van features are 'likely to be classified under heading 8704', which is within both arrangements (see the classification facts above)."
+  - claim: "it doesn't guarantee what any van will cost"
+    calc: "Neither GOV.UK source, read in full on 24 December 2026, says anything about vehicle prices. Stated as a caution, not a claim about prices."
   - claim: "The paperwork arrangement ends on 31 December 2028 and accounting segregation on 31 December 2029"
     source: https://www.gov.uk/guidance/using-temporary-rules-of-origin-arrangements-for-electrified-vehicles-and-batteries-traded-between-the-uk-and-eu
     quote: "Statements on origin: qualifying statements made out in 2026, 2027 or 2028 may remain valid until 31 December 2028. Accounting segregation: the accounting segregation arrangement may be used until 31 December 2029."
@@ -163,22 +168,27 @@ facts:
   - claim: "From 1 January 2029, paperwork relying on the first arrangement can no longer be used to claim tariff-free treatment"
     source: https://www.gov.uk/guidance/using-temporary-rules-of-origin-arrangements-for-electrified-vehicles-and-batteries-traded-between-the-uk-and-eu
     quote: "From 1 January 2029, statements on origin relying on arrangement 1 can no longer be used to claim preferential tariff treatment."
-  - claim: "The paperwork falls to makers, exporters and importers"
+  - claim: "The rules put the paperwork on exporters"
     source: https://www.gov.uk/guidance/using-temporary-rules-of-origin-arrangements-for-electrified-vehicles-and-batteries-traded-between-the-uk-and-eu
     quote: "The exporter making out the statement on origin is responsible for obtaining and retaining the information needed to demonstrate compliance."
+  - claim: "and on importers claiming tariff-free treatment"
+    source: https://www.gov.uk/guidance/using-temporary-rules-of-origin-arrangements-for-electrified-vehicles-and-batteries-traded-between-the-uk-and-eu
+    quote: "Where preferential tariff treatment is claimed using importer's knowledge rather than a statement on origin, the importer should also hold detailed information about how the exporter applied accounting segregation."
+  - claim: "in our reading, if you buy from a UK dealer that's a job for the supply chain"
+    calc: "Our reading of the GOV.UK guidance: its duties fall on manufacturers, exporters making out statements on origin, and importers claiming preferential treatment. It sets no duty on someone buying a vehicle from a UK dealer. Flagged in the text as our reading."
 ---
 
 The UK and EU have agreed two temporary arrangements on the rules of origin for electric vehicles and their batteries, the government announced on 21 December. They are meant to keep qualifying vehicles traded between the UK and EU free of tariffs when stricter rules start on 1 January 2027.
 
 ## What changes on 1 January
 
-Under the new rules, according to HMRC's guidance, an electric vehicle must have no more than 45% of its value in materials that don't count as UK or EU origin, and its battery must itself count as originating. The government says vehicles that fail the stricter rules would otherwise face a 10% tariff.
+According to HMRC's guidance, the new requirements for an electric vehicle include that no more than 45% of its value comes from materials that don't count as UK or EU origin, and that its battery must itself count as originating. The government says vehicles that fail the stricter rules would otherwise face a 10% tariff. It doesn't give a rate for vans.
 
 ## What has been agreed
 
 The UK and EU have amended their Trade and Cooperation Agreement to add two temporary arrangements, set out in HMRC guidance published on 22 December:
 
-- **Paperwork made under this year's rules can stay valid until 31 December 2028.** Statements on origin backed by supplier declarations made out under the 2026 rules can remain valid until then. This covers electrified vehicles in Chapter 87 of the customs tariff, including hybrids, plug-in hybrids and fully electric vehicles, as well as battery cells, modules and packs. The supporting declaration must be made out on or before 31 December 2026.
+- **Paperwork made under this year's rules can stay valid until 31 December 2028.** Statements on origin backed by supplier declarations made out under the 2026 rules can remain valid until then. This covers electrified vehicles in Chapter 87 of the customs tariff, including hybrids, plug-in hybrids and fully electric vehicles, as well as battery cells, modules and packs exported on their own. The supporting declaration must be made out on or before 31 December 2026.
 - **Accounting segregation is allowed until 31 December 2029.** This applies for electrified vehicles under headings 87.01 to 87.04 and their batteries. In effect, a maker can count vehicles with a non-qualifying battery as originating, as long as the total doesn't exceed the number of vehicles it builds that do meet the rules. The guidance names trucks under heading 87.04 and truck tractors under heading 87.01, and says the two can't be offset against each other.
 
 The government says this is "significantly reducing the risk of additional tariffs" for UK manufacturers until at least the end of 2028. The same flexibilities have also been agreed with Turkey.
@@ -195,12 +205,12 @@ Neither the government nor HMRC lists which models qualify. That depends on each
 
 SMMT chief executive Mike Hawes said on 21 December that the deal gives manufacturers in the UK and EU "welcome breathing space" from what SMMT puts at a €1.8 billion tariff bill on trade in electric vehicles and plug-in hybrids.
 
-He called it "a complex, last-minute fix", with just seven working days over Christmas to get the paperwork in place before the 31 December deadline, and said manufacturers will need "swift, practical government support".
+He called it "a complex, last-minute fix", with "just seven working days over Christmas to get the paperwork in place" before the 31 December deadline, and said manufacturers will need "swift, practical government support".
 
-He also warned that "a 2029 tariff cliff-edge remains", and said heavy-duty vehicles and buses are especially exposed because they need longer to electrify.
+He also warned that "a 2029 tariff cliff-edge remains", and said heavy-duty vehicles and buses are most at risk because they take longer to switch to electric.
 
 ## What it means for you
 
-- **Less risk of tariff-driven price rises in 2027 and 2028.** Qualifying electric vans and trucks built in the EU should keep coming into the UK without a tariff, which removes one possible reason for prices to rise. It only helps vehicles that meet the rules, and it doesn't guarantee what any van will cost.
+- **Tariff-free trade continues for qualifying vehicles.** The deal applies to qualifying electric vehicles traded in both directions between the UK and EU, which is likely to include electric vans built in the EU and sold here. It only helps vehicles that meet the rules, and it doesn't guarantee what any van will cost.
 - **2029 is the next date to watch.** The paperwork arrangement ends on 31 December 2028 and accounting segregation on 31 December 2029. From 1 January 2029, paperwork relying on the first arrangement can no longer be used to claim tariff-free treatment. If you're planning to buy electric trucks a few years from now, keep an eye on what happens next. Our guide on [whether electric trucks are ready](/guides/are-electric-trucks-ready/) covers where they work today.
-- **Nothing for you to fill in.** The paperwork falls to makers, exporters and importers, not to people buying a van from a UK dealer. If you're choosing now, see our guide on [whether to go electric](/guides/should-i-go-electric/).
+- **Little or nothing for most buyers to do.** The rules put the paperwork on exporters, and on importers claiming tariff-free treatment, so in our reading, if you buy from a UK dealer that's a job for the supply chain. If you're choosing now, see our guide on [whether to go electric](/guides/should-i-go-electric/).
