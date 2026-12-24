@@ -68,7 +68,7 @@ facts:
   - claim: "under commercial agreements between EV makers and particular companies"
     source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
     quote: "under commercial agreements between EV manufacturers and specific third parties"
-  - claim: "so not all owners and their energy suppliers can get the data needed for the best smart charging"
+  - claim: "so not all owners and their energy suppliers may be able to get the data needed for the best smart charging"
     source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
     quote: "not all EV owners and their energy suppliers or flexibility providers may have access to the data needed to fully optimise their smart charging schedules"
   # Proposal 2a and 2b: the standard
@@ -182,6 +182,14 @@ facts:
     source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
     quote: "Write to: EV Smart Charging Team Department for Energy Security and Net Zero"
   # What it means
+  - claim: "The government mainly wants to hear from vehicle and charge point makers and operators, but says views from anyone with an interest in smart charging and V2G are welcome"
+    source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
+    quote: "The government primarily seeks views from manufacturers of EVs and EV charge points, as well as charge point operators. Views from energy suppliers, flexibility service providers, energy market participants, businesses involved in Consumer-Led Flexibility, and all other parties with an interest in EV smart charging and V2G are welcome."
+  - claim: "so van operators can respond too"
+    calc: "Follows from the 'Audiences' section quoted above: views from 'all other parties with an interest in EV smart charging and V2G are welcome', which includes van operators."
+  - claim: "Nothing is required of vans or chargers yet: any rules would need secondary legislation first, followed by at least 18 months for industry to comply"
+    source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
+    quote: "with the aim of laying relevant secondary legislation alongside separate implementation guidance. Our intention would be to provide a subsequent minimum 18-month implementation timeline"
   - claim: "Nothing changes yet."
     calc: "The proposals are out for consultation until 1 March 2027 (GOV.UK landing page), and the document says any requirements would follow secondary legislation with a minimum 18-month implementation timeline. So nothing is required of charge points or vehicles now."
   - claim: "from 1 January 2027 all new public and private charge points in the EU must support ISO 15118-20"
@@ -199,7 +207,7 @@ The Department for Energy Security and Net Zero has opened a consultation, publi
 
 The government's stated vision is that "by 2030 all new electric vehicles will be capable of interoperable communication with all new charge points". It says the standards would also let public charge point operators offer Plug & Charge, where you plug in and the session starts and is paid for automatically.
 
-At the moment, according to the document, battery data is often shared through bespoke arrangements under commercial agreements between EV makers and particular companies, so not all owners and their energy suppliers can get the data needed for the best smart charging.
+At the moment, according to the document, battery data is often shared through bespoke arrangements under commercial agreements between EV makers and particular companies, so not all owners and their energy suppliers may be able to get the data needed for the best smart charging.
 
 ## Where vans and trucks fit
 
@@ -216,6 +224,6 @@ These are proposals. If they go ahead, the government would lay secondary legisl
 
 ## What it means for you
 
-- **Nothing changes yet.** The vans and chargers on sale today aren't affected by the consultation.
+- **Nothing changes yet.** Nothing is required of vans or chargers yet: any rules would need secondary legislation first, followed by at least 18 months for industry to comply.
 - **Ask about the standard when you buy chargers.** The document notes that from 1 January 2027 all new public and private charge points in the EU must support ISO 15118-20. If you're fitting home or depot chargers, ask the supplier whether they support it or can be updated to. Our [depot charging guide](/guides/depot-charging/) and [guide to charging an electric van](/guides/charging-an-electric-van/) cover the basics.
-- **Have your say.** If you run electric vans, your experience of smart charging and what it costs is the kind of evidence the government is asking for.
+- **Have your say.** The government mainly wants to hear from vehicle and charge point makers and operators, but says views from anyone with an interest in smart charging and V2G are welcome, so van operators can respond too.

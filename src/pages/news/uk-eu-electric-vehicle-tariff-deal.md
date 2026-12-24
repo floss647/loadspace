@@ -3,7 +3,7 @@ layout: ../../layouts/NewsPost.astro
 title: "UK and EU agree to keep tariffs off qualifying electric vehicles"
 date: 2026-12-24T09:00:00Z
 tag: Policy
-summary: "The UK and EU have agreed temporary arrangements so that qualifying electric vehicles traded between them can stay tariff-free when stricter rules of origin start on 1 January. The government says the risk of extra tariffs for UK manufacturers is significantly reduced until at least the end of 2028. The arrangements cover electric trucks and are likely to cover electric vans, but SMMT warns a 2029 cliff-edge remains."
+summary: "The UK and EU have agreed temporary arrangements so that qualifying electric vehicles traded between them can stay tariff-free when stricter rules of origin start on 1 January. The government says the risk of extra tariffs for UK manufacturers is significantly reduced until at least the end of 2028. The arrangements cover electric trucks and, on our reading of HMRC's classification guidance, are likely to cover electric vans, but SMMT warns a 2029 cliff-edge remains."
 stat: "2028"
 statLabel: "Until at least the end of 2028, UK manufacturers' tariff risk is significantly reduced, says the government."
 sources:
@@ -28,7 +28,7 @@ facts:
   - claim: "Until at least the end of 2028, UK manufacturers' tariff risk is significantly reduced, says the government"
     source: https://www.gov.uk/government/news/support-for-vital-auto-industry-as-uk-and-eu-agree-electric-vehicles-will-avoid-tariffs
     quote: "avoiding the 10% tariff that would otherwise apply to vehicles failing to meet stricter rules of origin requirements and significantly reducing the risk of additional tariffs for UK manufacturers until at least the end of 2028"
-  - claim: "The arrangements cover electric trucks and are likely to cover electric vans"
+  - claim: "The arrangements cover electric trucks and, on our reading of HMRC's classification guidance, are likely to cover electric vans"
     calc: "GOV.UK guidance (https://www.gov.uk/guidance/using-temporary-rules-of-origin-arrangements-for-electrified-vehicles-and-batteries-traded-between-the-uk-and-eu): arrangement 1 covers 'electrified vehicles classified under Chapter 87'; arrangement 2 covers 'electrified vehicles classified under headings 87.01 to 87.04' and names 'trucks under heading 87.04'. HMRC's classifying vehicles guidance (https://www.gov.uk/guidance/classifying-vehicles) says multi-purpose vehicles with features including windowless load doors '(vans)' are 'likely to be classified under heading 8704'. Hence trucks are named, and vans are likely, not certain, to be covered."
   - claim: "the government announced on 21 December"
     source: https://www.gov.uk/government/news/support-for-vital-auto-industry-as-uk-and-eu-agree-electric-vehicles-will-avoid-tariffs
@@ -81,7 +81,7 @@ facts:
   - claim: "until at least the end of 2028"
     source: https://www.gov.uk/government/news/support-for-vital-auto-industry-as-uk-and-eu-agree-electric-vehicles-will-avoid-tariffs
     quote: "significantly reducing the risk of additional tariffs for UK manufacturers until at least the end of 2028"
-  - claim: "The same flexibilities have also been agreed with Turkey"
+  - claim: "The UK has agreed the same arrangements with Turkey, the government says"
     source: https://www.gov.uk/government/news/support-for-vital-auto-industry-as-uk-and-eu-agree-electric-vehicles-will-avoid-tariffs
     quote: "The same flexibilities have also been agreed with Turkey"
   - claim: "Business and Trade Secretary Jonathan Reynolds"
@@ -105,8 +105,8 @@ facts:
   - claim: "the same heading as trucks (written 87.04 in the rules of origin guidance)"
     source: https://www.gov.uk/guidance/using-temporary-rules-of-origin-arrangements-for-electrified-vehicles-and-batteries-traded-between-the-uk-and-eu
     quote: "truck tractors under heading 87.01 and trucks under heading 87.04"
-  - claim: "That would put electric panel vans within both arrangements, as long as they meet the rules"
-    calc: "Arrangement 1 covers electrified vehicles classified under Chapter 87 and arrangement 2 covers electrified vehicles under headings 87.01 to 87.04 (GOV.UK guidance). HMRC says vehicles with panel van features are likely to be classified under heading 8704, which falls in both. The guidance applies 'only in the circumstances described', so a van still has to meet the relevant rules. Worded as conditional ('would') because HMRC says 'likely'."
+  - claim: "In our reading, that would put electric panel vans within both arrangements, as long as they meet the arrangements' conditions"
+    calc: "Arrangement 1 covers electrified vehicles classified under Chapter 87 and arrangement 2 covers electrified vehicles under headings 87.01 to 87.04 (GOV.UK guidance). HMRC says vehicles with panel van features are likely to be classified under heading 8704, which falls in both. The guidance applies 'only in the circumstances described', so a van still has to meet the arrangements' conditions. Worded as conditional ('would') and labelled as our reading because HMRC says 'likely'."
   - claim: "Vans with rear side windows and permanent rear seats with seat belts are likely to be classified under heading 8703 instead"
     source: https://www.gov.uk/guidance/classifying-vehicles
     quote: "Multi-purpose vehicles, for example, pick-up trucks, vans and sports utility vehicles with the following features are likely to be classified under heading 8703"
@@ -130,7 +130,7 @@ facts:
   - claim: "welcome breathing space"
     source: https://www.smmt.co.uk/smmt-response-to-eu-uk-agreement-on-rules-of-origin/
     quote: "gives manufacturers on both sides welcome breathing space from a €1.8 billion tariff bill on trade in electric vehicles and plug-in hybrids"
-  - claim: "a €1.8 billion tariff bill on trade in electric vehicles and plug-in hybrids"
+  - claim: "what SMMT estimates would be €1.8 billion in tariffs on electric and plug-in hybrid trade"
     source: https://www.smmt.co.uk/smmt-response-to-eu-uk-agreement-on-rules-of-origin/
     quote: "a €1.8 billion tariff bill on trade in electric vehicles and plug-in hybrids"
   - claim: "a complex, last-minute fix"
@@ -148,7 +148,7 @@ facts:
   - claim: "SMMT warns a 2029 cliff-edge remains"
     source: https://www.smmt.co.uk/smmt-response-to-eu-uk-agreement-on-rules-of-origin/
     quote: "While the deal buys time, a 2029 tariff cliff-edge remains."
-  - claim: "heavy-duty vehicles and buses are most at risk because they take longer to switch to electric"
+  - claim: "heavy-duty vehicles and buses are particularly exposed because they take longer to switch to electric"
     source: https://www.smmt.co.uk/smmt-response-to-eu-uk-agreement-on-rules-of-origin/
     quote: "Heavy-duty vehicles and buses are especially exposed because they need longer to electrify."
   # What it means
@@ -191,26 +191,26 @@ The UK and EU have amended their Trade and Cooperation Agreement to add two temp
 - **Paperwork made under this year's rules can stay valid until 31 December 2028.** Statements on origin backed by supplier declarations made out under the 2026 rules can remain valid until then. This covers electrified vehicles in Chapter 87 of the customs tariff, including hybrids, plug-in hybrids and fully electric vehicles, as well as battery cells, modules and packs exported on their own. The supporting declaration must be made out on or before 31 December 2026.
 - **Accounting segregation is allowed until 31 December 2029.** This applies for electrified vehicles under headings 87.01 to 87.04 and their batteries. In effect, a maker can count vehicles with a non-qualifying battery as originating, as long as the total doesn't exceed the number of vehicles it builds that do meet the rules. The guidance names trucks under heading 87.04 and truck tractors under heading 87.01, and says the two can't be offset against each other.
 
-The government says this is "significantly reducing the risk of additional tariffs" for UK manufacturers until at least the end of 2028. The same flexibilities have also been agreed with Turkey.
+The government says this is "significantly reducing the risk of additional tariffs" for UK manufacturers until at least the end of 2028. The UK has agreed the same arrangements with Turkey, the government says.
 
 Business and Trade Secretary Jonathan Reynolds said the agreement "provides much-needed stability for manufacturers and their supply chains".
 
 ## Where vans fit
 
-The rules of origin guidance doesn't mention vans by name. HMRC's separate guidance on classifying vehicles says vehicles with features such as windowless sliding, swing-out or lift-up load doors and a permanent panel or barrier behind the front seats are likely to be classified under heading 8704, the same heading as trucks (written 87.04 in the rules of origin guidance). That would put electric panel vans within both arrangements, as long as they meet the rules. Vans with rear side windows and permanent rear seats with seat belts are likely to be classified under heading 8703 instead, the heading for vehicles mainly designed to carry people, which is also within both arrangements.
+The rules of origin guidance doesn't mention vans by name. HMRC's separate guidance on classifying vehicles says vehicles with features such as windowless sliding, swing-out or lift-up load doors and a permanent panel or barrier behind the front seats are likely to be classified under heading 8704, the same heading as trucks (written 87.04 in the rules of origin guidance). In our reading, that would put electric panel vans within both arrangements, as long as they meet the arrangements' conditions. Vans with rear side windows and permanent rear seats with seat belts are likely to be classified under heading 8703 instead, the heading for vehicles mainly designed to carry people, which is also within both arrangements.
 
 Neither the government nor HMRC lists which models qualify. That depends on each maker's supply chain, including where the battery comes from.
 
 ## What SMMT says
 
-SMMT chief executive Mike Hawes said on 21 December that the deal gives manufacturers in the UK and EU "welcome breathing space" from what SMMT puts at a €1.8 billion tariff bill on trade in electric vehicles and plug-in hybrids.
+SMMT chief executive Mike Hawes said on 21 December that the deal gives manufacturers in the UK and EU "welcome breathing space" from what SMMT estimates would be €1.8 billion in tariffs on electric and plug-in hybrid trade.
 
 He called it "a complex, last-minute fix", with "just seven working days over Christmas to get the paperwork in place" before the 31 December deadline, and said manufacturers will need "swift, practical government support".
 
-He also warned that "a 2029 tariff cliff-edge remains", and said heavy-duty vehicles and buses are most at risk because they take longer to switch to electric.
+He also warned that "a 2029 tariff cliff-edge remains", and said heavy-duty vehicles and buses are particularly exposed because they take longer to switch to electric.
 
 ## What it means for you
 
-- **Tariff-free trade continues for qualifying vehicles.** The deal applies to qualifying electric vehicles traded in both directions between the UK and EU, which is likely to include electric vans built in the EU and sold here. It only helps vehicles that meet the rules, and it doesn't guarantee what any van will cost.
+- **Tariff-free trade continues for qualifying vehicles.** The deal applies to qualifying electric vehicles traded in both directions between the UK and EU, which is likely to include electric vans built in the EU and sold here. It only helps vehicles that meet the arrangements' conditions, and it doesn't guarantee what any van will cost.
 - **2029 is the next date to watch.** The paperwork arrangement ends on 31 December 2028 and accounting segregation on 31 December 2029. From 1 January 2029, paperwork relying on the first arrangement can no longer be used to claim tariff-free treatment. If you're planning to buy electric trucks a few years from now, keep an eye on what happens next. Our guide on [whether electric trucks are ready](/guides/are-electric-trucks-ready/) covers where they work today.
 - **Little or nothing for most buyers to do.** The rules put the paperwork on exporters, and on importers claiming tariff-free treatment, so in our reading, if you buy from a UK dealer that's a job for the supply chain. If you're choosing now, see our guide on [whether to go electric](/guides/should-i-go-electric/).
