@@ -155,7 +155,7 @@ facts:
   - claim: "The deal applies to qualifying electric vehicles traded in both directions between the UK and EU"
     source: https://www.gov.uk/government/news/support-for-vital-auto-industry-as-uk-and-eu-agree-electric-vehicles-will-avoid-tariffs
     quote: "The agreement will allow qualifying EVs and batteries traded between the UK and EU to continue to benefit from zero tariffs"
-  - claim: "which is likely to include electric vans built in the EU and sold here"
+  - claim: "which, in our reading, is likely to include electric vans built in the EU and sold here"
     calc: "The agreement covers qualifying EVs 'traded between the UK and EU' (GOV.UK news), so EU-built vehicles sold in the UK are included if they qualify. Vans are 'likely' covered because HMRC says vehicles with panel van features are 'likely to be classified under heading 8704', which is within both arrangements (see the classification facts above)."
   - claim: "it doesn't guarantee what any van will cost"
     calc: "Neither GOV.UK source, read in full on 24 December 2026, says anything about vehicle prices. Stated as a caution, not a claim about prices."
@@ -211,6 +211,6 @@ He also warned that "a 2029 tariff cliff-edge remains", and said heavy-duty vehi
 
 ## What it means for you
 
-- **Tariff-free trade continues for qualifying vehicles.** The deal applies to qualifying electric vehicles traded in both directions between the UK and EU, which is likely to include electric vans built in the EU and sold here. It only helps vehicles that meet the arrangements' conditions, and it doesn't guarantee what any van will cost.
+- **Tariff-free trade continues for qualifying vehicles.** The deal applies to qualifying electric vehicles traded in both directions between the UK and EU, which, in our reading, is likely to include electric vans built in the EU and sold here. It only helps vehicles that meet the arrangements' conditions, and it doesn't guarantee what any van will cost.
 - **2029 is the next date to watch.** The paperwork arrangement ends on 31 December 2028 and accounting segregation on 31 December 2029. From 1 January 2029, paperwork relying on the first arrangement can no longer be used to claim tariff-free treatment. If you're planning to buy electric trucks a few years from now, keep an eye on what happens next. Our guide on [whether electric trucks are ready](/guides/are-electric-trucks-ready/) covers where they work today.
 - **Little or nothing for most buyers to do.** The rules put the paperwork on exporters, and on importers claiming tariff-free treatment, so in our reading, if you buy from a UK dealer that's a job for the supply chain. If you're choosing now, see our guide on [whether to go electric](/guides/should-i-go-electric/).
