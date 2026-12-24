@@ -57,7 +57,7 @@ facts:
   - claim: "in real time, at no cost and on non-discriminatory terms"
     source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
     quote: "The data would be shared in real time, at no cost, and under non-discriminatory terms."
-  - claim: "The data would be shared through the cable when the vehicle is plugged in, and over Wi-Fi or mobile networks at other times"
+  - claim: "Data would pass through the charging cable during a charge, and over the air (Wi-Fi or mobile signal) the rest of the time"
     source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
     quote: "The data would be shared through the cable with a charge point when the vehicle is plugged in, and telematically via Wi-Fi or mobile networks at other times."
   - claim: "state of charge, battery capacity, battery power set points, state of health and location"
@@ -90,10 +90,10 @@ facts:
   - claim: "The same standard in new vehicles, if the EU does the same."
     source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
     quote: "As such the government is proposing to mandate ISO 15118-20 in electric vehicles subject to the EU mandating the same requirements."
-  - claim: "It proposes mandating ISO 15118-20 in new EVs, subject to the EU mandating the same requirements"
+  - claim: "It would require ISO 15118-20 in new EVs only if the EU brings in the same rule"
     source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
     quote: "As such the government is proposing to mandate ISO 15118-20 in electric vehicles subject to the EU mandating the same requirements."
-  - claim: "the EU has indicated it intends to mandate interoperable V2G standards, likely including ISO 15118-20, in EVs by 2030"
+  - claim: "the EU has signalled it plans to require common V2G standards in EVs by 2030, probably including ISO 15118-20"
     source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
     quote: "The EU has indicated through its 2026 Electrification Action Plan that it intends to mandate interoperable V2G standards, likely including ISO 15118-20, in EVs by 2030."
   - claim: "by 2030 all new electric vehicles will be capable of interoperable communication with all new charge points"
@@ -166,7 +166,7 @@ facts:
   - claim: "These are proposals."
     source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology
     quote: "This consultation seeks stakeholder views on our proposals."
-  - claim: "If they go ahead, the government would lay secondary legislation and then give industry at least 18 months to comply"
+  - claim: "If they go ahead, the government aims to lay secondary legislation and says it intends to give industry at least 18 months to comply"
     source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
     quote: "with the aim of laying relevant secondary legislation alongside separate implementation guidance. Our intention would be to provide a subsequent minimum 18-month implementation timeline"
   - claim: "It is asking for evidence on feasibility, costs and benefits, how to implement and enforce the rules, and timelines"
@@ -187,12 +187,12 @@ facts:
     quote: "The government primarily seeks views from manufacturers of EVs and EV charge points, as well as charge point operators. Views from energy suppliers, flexibility service providers, energy market participants, businesses involved in Consumer-Led Flexibility, and all other parties with an interest in EV smart charging and V2G are welcome."
   - claim: "so van operators can respond too"
     calc: "Follows from the 'Audiences' section quoted above: views from 'all other parties with an interest in EV smart charging and V2G are welcome', which includes van operators."
-  - claim: "Nothing is required of vans or chargers yet: any rules would need secondary legislation first, followed by at least 18 months for industry to comply"
+  - claim: "Nothing is required of vans or chargers yet: the government says any rules would come through secondary legislation, and it intends to give industry at least 18 months to comply after that"
     source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
     quote: "with the aim of laying relevant secondary legislation alongside separate implementation guidance. Our intention would be to provide a subsequent minimum 18-month implementation timeline"
   - claim: "Nothing changes yet."
     calc: "The proposals are out for consultation until 1 March 2027 (GOV.UK landing page), and the document says any requirements would follow secondary legislation with a minimum 18-month implementation timeline. So nothing is required of charge points or vehicles now."
-  - claim: "from 1 January 2027 all new public and private charge points in the EU must support ISO 15118-20"
+  - claim: "in the EU, new home and public charge points installed from 1 January 2027 have to support ISO 15118-20"
     source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
     quote: "Similarly, from 1st January 2027, all new public and private charge points in the EU must support ISO 15118-20 capability."
 ---
@@ -201,9 +201,9 @@ The Department for Energy Security and Net Zero has opened a consultation, publi
 
 ## What's proposed
 
-- **Free battery data.** The government intends to require EV makers to let drivers share their battery data with third parties they authorise, such as an electricity supplier or flexibility service provider, in real time, at no cost and on non-discriminatory terms. The data would be shared through the cable when the vehicle is plugged in, and over Wi-Fi or mobile networks at other times. The proposed list covers state of charge, battery capacity, battery power set points, state of health and location.
+- **Free battery data.** The government intends to require EV makers to let drivers share their battery data with third parties they authorise, such as an electricity supplier or flexibility service provider, in real time, at no cost and on non-discriminatory terms. Data would pass through the charging cable during a charge, and over the air (Wi-Fi or mobile signal) the rest of the time. The proposed list covers state of charge, battery capacity, battery power set points, state of health and location.
 - **A common standard in charge points.** It proposes making the ISO 15118-20 communication standard compulsory in all new private charge points, and both ISO 15118-20 and the older ISO 15118-2 in all new public charge points, so that drivers of older EVs could have access to features such as Plug & Charge. It also proposes covering renovated charge points, meaning ones whose core charging equipment has had a major or complete replacement, in line with EU rules, and asks for views on this in question 5.
-- **The same standard in new vehicles, if the EU does the same.** It proposes mandating ISO 15118-20 in new EVs, subject to the EU mandating the same requirements. According to the document, the EU has indicated it intends to mandate interoperable V2G standards, likely including ISO 15118-20, in EVs by 2030.
+- **The same standard in new vehicles, if the EU does the same.** It would require ISO 15118-20 in new EVs only if the EU brings in the same rule. According to the document, the EU has signalled it plans to require common V2G standards in EVs by 2030, probably including ISO 15118-20.
 
 The government's stated vision is that "by 2030 all new electric vehicles will be capable of interoperable communication with all new charge points". It says the standards would also let public charge point operators offer Plug & Charge, where you plug in and the session starts and is paid for automatically.
 
@@ -220,10 +220,10 @@ For anyone running electric vans, the interest is in smart charging and V2G:
 
 ## Nothing decided yet
 
-These are proposals. If they go ahead, the government would lay secondary legislation and then give industry at least 18 months to comply, and the vehicle standard depends on the EU doing the same. It is asking for evidence on feasibility, costs and benefits, how to implement and enforce the rules, and timelines. Responses can be made online, by email or by post until 11:59pm on 1 March 2027.
+These are proposals. If they go ahead, the government aims to lay secondary legislation and says it intends to give industry at least 18 months to comply, and the vehicle standard depends on the EU doing the same. It is asking for evidence on feasibility, costs and benefits, how to implement and enforce the rules, and timelines. Responses can be made online, by email or by post until 11:59pm on 1 March 2027.
 
 ## What it means for you
 
-- **Nothing changes yet.** Nothing is required of vans or chargers yet: any rules would need secondary legislation first, followed by at least 18 months for industry to comply.
-- **Ask about the standard when you buy chargers.** The document notes that from 1 January 2027 all new public and private charge points in the EU must support ISO 15118-20. If you're fitting home or depot chargers, ask the supplier whether they support it or can be updated to. Our [depot charging guide](/guides/depot-charging/) and [guide to charging an electric van](/guides/charging-an-electric-van/) cover the basics.
+- **Nothing changes yet.** Nothing is required of vans or chargers yet: the government says any rules would come through secondary legislation, and it intends to give industry at least 18 months to comply after that.
+- **Ask about the standard when you buy chargers.** The document points out that, in the EU, new home and public charge points installed from 1 January 2027 have to support ISO 15118-20. If you're fitting home or depot chargers, ask the supplier whether they support it or can be updated to. Our [depot charging guide](/guides/depot-charging/) and [guide to charging an electric van](/guides/charging-an-electric-van/) cover the basics.
 - **Have your say.** The government mainly wants to hear from EV and charge point makers and charge point operators, but says views from anyone with an interest in smart charging and V2G are welcome, so van operators can respond too.

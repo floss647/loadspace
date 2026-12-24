@@ -171,7 +171,7 @@ facts:
   - claim: "The rules put the paperwork on exporters"
     source: https://www.gov.uk/guidance/using-temporary-rules-of-origin-arrangements-for-electrified-vehicles-and-batteries-traded-between-the-uk-and-eu
     quote: "The exporter making out the statement on origin is responsible for obtaining and retaining the information needed to demonstrate compliance."
-  - claim: "and on importers claiming tariff-free treatment"
+  - claim: "and, in some cases, on importers"
     source: https://www.gov.uk/guidance/using-temporary-rules-of-origin-arrangements-for-electrified-vehicles-and-batteries-traded-between-the-uk-and-eu
     quote: "Where preferential tariff treatment is claimed using importer's knowledge rather than a statement on origin, the importer should also hold detailed information about how the exporter applied accounting segregation."
   - claim: "in our reading, if you buy from a UK dealer that's a job for the supply chain"
@@ -213,4 +213,4 @@ He also warned that "a 2029 tariff cliff-edge remains", and said heavy-duty vehi
 
 - **Tariff-free trade continues for qualifying vehicles.** The deal applies to qualifying electric vehicles traded in both directions between the UK and EU, which, in our reading, is likely to include electric vans built in the EU and sold here. It only helps vehicles that meet the arrangements' conditions, and it doesn't guarantee what any van will cost.
 - **2029 is the next date to watch.** The paperwork arrangement ends on 31 December 2028 and accounting segregation on 31 December 2029. From 1 January 2029, paperwork relying on the first arrangement can no longer be used to claim tariff-free treatment. If you're planning to buy electric trucks a few years from now, keep an eye on what happens next. Our guide on [whether electric trucks are ready](/guides/are-electric-trucks-ready/) covers where they work today.
-- **Little or nothing for most buyers to do.** The rules put the paperwork on exporters, and on importers claiming tariff-free treatment, so in our reading, if you buy from a UK dealer that's a job for the supply chain. If you're choosing now, see our guide on [whether to go electric](/guides/should-i-go-electric/).
+- **Little or nothing for most buyers to do.** The rules put the paperwork on exporters (and, in some cases, on importers), so in our reading, if you buy from a UK dealer that's a job for the supply chain. If you're choosing now, see our guide on [whether to go electric](/guides/should-i-go-electric/).
