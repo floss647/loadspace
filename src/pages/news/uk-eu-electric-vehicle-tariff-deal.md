@@ -6,6 +6,9 @@ tag: Policy
 summary: "The UK and EU have agreed temporary arrangements so that qualifying electric vehicles traded between them can stay tariff-free when stricter rules of origin start on 1 January. The government says the risk of extra tariffs for UK manufacturers is significantly reduced until at least the end of 2028. The arrangements cover electric trucks and, on our reading of HMRC's classification guidance, are likely to cover electric vans, but SMMT warns a 2029 cliff-edge remains."
 stat: "2028"
 statLabel: "Until at least the end of 2028, UK manufacturers' tariff risk is significantly reduced, says the government."
+factCheck:
+  by: "independent fact-checker"
+  date: 2026-12-24
 sources:
   - https://www.gov.uk/government/news/support-for-vital-auto-industry-as-uk-and-eu-agree-electric-vehicles-will-avoid-tariffs
   - https://www.gov.uk/guidance/using-temporary-rules-of-origin-arrangements-for-electrified-vehicles-and-batteries-traded-between-the-uk-and-eu

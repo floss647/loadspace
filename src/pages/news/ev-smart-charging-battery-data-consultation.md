@@ -192,7 +192,7 @@ facts:
     quote: "with the aim of laying relevant secondary legislation alongside separate implementation guidance. Our intention would be to provide a subsequent minimum 18-month implementation timeline"
   - claim: "Nothing changes yet."
     calc: "The proposals are out for consultation until 1 March 2027 (GOV.UK landing page), and the document says any requirements would follow secondary legislation with a minimum 18-month implementation timeline. So nothing is required of charge points or vehicles now."
-  - claim: "in the EU, new home and public charge points installed from 1 January 2027 have to support ISO 15118-20"
+  - claim: "in the EU, new public and private charge points installed from 1 January 2027 have to support ISO 15118-20"
     source: https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology-consultation-document
     quote: "Similarly, from 1st January 2027, all new public and private charge points in the EU must support ISO 15118-20 capability."
 ---
@@ -225,5 +225,5 @@ These are proposals. If they go ahead, the government aims to lay secondary legi
 ## What it means for you
 
 - **Nothing changes yet.** Nothing is required of vans or chargers yet: the government says any rules would come through secondary legislation, and it intends to give industry at least 18 months to comply after that.
-- **Ask about the standard when you buy chargers.** The document points out that, in the EU, new home and public charge points installed from 1 January 2027 have to support ISO 15118-20. If you're fitting home or depot chargers, ask the supplier whether they support it or can be updated to. Our [depot charging guide](/guides/depot-charging/) and [guide to charging an electric van](/guides/charging-an-electric-van/) cover the basics.
+- **Ask about the standard when you buy chargers.** The document points out that, in the EU, new public and private charge points installed from 1 January 2027 have to support ISO 15118-20. If you're fitting home or depot chargers, ask the supplier whether they support it or can be updated to. Our [depot charging guide](/guides/depot-charging/) and [guide to charging an electric van](/guides/charging-an-electric-van/) cover the basics.
 - **Have your say.** The government mainly wants to hear from EV and charge point makers and charge point operators, but says views from anyone with an interest in smart charging and V2G are welcome, so van operators can respond too.
