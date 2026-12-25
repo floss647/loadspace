@@ -4,6 +4,9 @@ title: "One gift under the tree, and the cones go home"
 date: 2026-12-25T06:00:00Z
 photo: roadworks-hamilton-road-motherwell
 photoCaption: "Cones and barriers at roadworks on Hamilton Road, Motherwell, in an older photo. Not one of this Christmas's roads."
+factCheck:
+  by: "independent fact-checker"
+  date: 2026-12-25
 summary: "The motor industry's Christmas list comes back half ticked, diesel drops under 180p and calls it a present, a survey puts delivery drivers on 44 stops a shift, and the roadworks take the holidays off. This week's Overloaded."
 sources:
   - https://www.smmt.co.uk/a-year-of-progress-two-gifts-wanted-before-christmas/
@@ -158,7 +161,7 @@ facts:
   - claim: "almost all National Highways motorways and major A roads"
     source: https://www.gov.uk/government/news/thousands-of-miles-of-roadworks-lifted-for-smoother-festive-getaways
     quote: "This means almost all motorways and major A roads are being made roadwork-free in time for busy Christmas travel days"
-  - claim: "almost all National Highways motorways and major A roads"
+  - claim: "National Highways motorways"
     source: https://www.gov.uk/government/news/thousands-of-miles-of-roadworks-lifted-for-smoother-festive-getaways
     quote: "3.53 billion vehicle miles estimated to be travelled on National Highways roads over festive period"
   - claim: "Nick Joyce, says some work will carry on"
