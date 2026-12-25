@@ -4,7 +4,7 @@ title: "One gift under the tree, and the cones go home"
 date: 2026-12-25T06:00:00Z
 photo: roadworks-hamilton-road-motherwell
 photoCaption: "Cones and barriers at roadworks on Hamilton Road, Motherwell, in an older photo. Not one of this Christmas's roads."
-summary: "The motor industry's Christmas list comes back half ticked, diesel drops under 180p and calls it a present, delivery drivers face 44 stops a shift, and the roadworks take the holidays off. This week's Overloaded."
+summary: "The motor industry's Christmas list comes back half ticked, diesel drops under 180p and calls it a present, a survey puts delivery drivers on 44 stops a shift, and the roadworks take the holidays off. This week's Overloaded."
 sources:
   - https://www.smmt.co.uk/a-year-of-progress-two-gifts-wanted-before-christmas/
   - https://www.smmt.co.uk/smmt-response-to-eu-uk-agreement-on-rules-of-origin/
@@ -34,8 +34,8 @@ facts:
   - claim: "\"a practical solution to rules of origin\""
     source: https://www.smmt.co.uk/a-year-of-progress-two-gifts-wanted-before-christmas/
     quote: "the UK and EU must agree on a practical solution to rules of origin to keep trade in electrified vehicles tariff-free"
-  - claim: "Most of us ask for socks"
-    joke: "A light comic aside about ordinary Christmas lists. Not a claim about anyone's real list."
+  - claim: "Most of us ask for socks. The car industry asked for a trade treaty."
+    joke: "A light comic aside about Christmas lists. The trade treaty line is a comic framing of SMMT's sourced rules of origin wish, not a claim about any real document."
   # Gift one: rules of origin deal (SMMT, 21 December 2026)
   - claim: "turned up on 21 December"
     source: https://www.smmt.co.uk/smmt-response-to-eu-uk-agreement-on-rules-of-origin/
@@ -49,6 +49,11 @@ facts:
   - claim: "\"just seven working days over Christmas to get the paperwork in place\""
     source: https://www.smmt.co.uk/smmt-response-to-eu-uk-agreement-on-rules-of-origin/
     quote: "with just seven working days over Christmas to get the paperwork in place"
+  - claim: "with a 2029 cliff-edge attached"
+    source: https://www.smmt.co.uk/smmt-response-to-eu-uk-agreement-on-rules-of-origin/
+    quote: "While the deal buys time, a 2029 tariff cliff-edge remains."
+  - claim: "like a toy that needs batteries you haven't got"
+    joke: "A festive comparison, not a claim about the deal's terms."
   - claim: "the 31 December deadline"
     source: https://www.smmt.co.uk/smmt-response-to-eu-uk-agreement-on-rules-of-origin/
     quote: "if they are to meet the 31 December deadline"
@@ -64,7 +69,7 @@ facts:
   - claim: "closed on 23 October"
     source: https://www.gov.uk/government/consultations/zero-emission-vehicle-mandate-review
     quote: "11:59pm on 23 October 2026"
-  - claim: "a shared response to the consultation by the end of 2026"
+  - claim: "aims to publish a joint response before the year is out"
     source: https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html
     quote: "The government aims to publish a shared response to the consultation by the end of 2026, with a view to any changes taking effect from the 2027 compliance year."
   - claim: "six days left"
@@ -75,7 +80,7 @@ facts:
   - claim: "commercial vehicle production rose 13.8% in November to 3,193 units"
     source: https://www.smmt.co.uk/vehicle-production-falls-in-november-as-perfect-storm-looms-for-industry/
     quote: "Commercial vehicle production, meanwhile, rose 13.8% to 3,193 units, only the second increase this year."
-  - claim: "only the second increase this year"
+  - claim: "its second rise all year"
     source: https://www.smmt.co.uk/vehicle-production-falls-in-november-as-perfect-storm-looms-for-industry/
     quote: "only the second increase this year"
   - claim: "down 41.3%"
@@ -101,8 +106,8 @@ facts:
     quote: "UK van operators have received a pre-Christmas boost at the pumps"
   - claim: "Less than half a penny"
     calc: "0.48p fall (fact above) is less than 0.5p, half a penny"
-  - claim: "You can't buy the joke out of a cracker with that"
-    joke: "Cracker jokes aren't sold separately. An obvious comic exaggeration about a small price drop."
+  - claim: "That won't buy you the paper hat out of a cracker"
+    joke: "Cracker hats aren't sold separately. An obvious comic exaggeration about a small price drop."
   - claim: "a 70-litre tank now costs around £125.75 to fill, down £14.39 from October's high"
     source: https://vanfleetworld.co.uk/diesel-drops-below-180p-for-first-time-since-august/
     quote: "For LCV fleets running typical medium vans with a 70-litre tank, a full tank of diesel now costs around £125.75, down £14.39 from October's £140.14 high."
@@ -118,10 +123,10 @@ facts:
   - claim: "\"drivers' fate at the forecourt depends on global events\""
     source: https://vanfleetworld.co.uk/diesel-drops-below-180p-for-first-time-since-august/
     quote: "As always drivers' fate at the forecourt depends on global events."
-  - claim: "the most honest forecast since someone said \"could be snow, could be not\""
-    joke: "A comic comparison with a made-up, deliberately useless weather forecast. Not a quote from any real person or forecaster."
+  - claim: "since a weather presenter pointed at the whole map and shrugged"
+    joke: "An invented, deliberately useless weather forecast. Not about any real person or broadcaster."
   # Christmas deliveries (Mercedes-Benz Vans research, reported 22 December 2026)
-  - claim: "76% of delivery drivers expect to make more drops than ever"
+  - claim: "76% of delivery drivers expect their busiest Christmas yet for drops"
     source: https://vanfleetworld.co.uk/christmas-rush-pushes-daily-van-drops-up-33/
     quote: "76% of delivery drivers expect to make more drops than ever before this Christmas"
   - claim: "up 33% year on year to 44 stops per shift"
@@ -130,7 +135,7 @@ facts:
   - claim: "59% expect to work longer hours"
     source: https://vanfleetworld.co.uk/christmas-rush-pushes-daily-van-drops-up-33/
     quote: "More than half (59%) anticipate working longer hours to clear volumes"
-  - claim: "19% are preparing to celebrate Christmas on a different day altogether"
+  - claim: "19% plan to have their Christmas on another day entirely"
     source: https://vanfleetworld.co.uk/christmas-rush-pushes-daily-van-drops-up-33/
     quote: "19% are preparing to celebrate Christmas on a different day altogether"
   - claim: "£28.5 billion"
@@ -138,7 +143,7 @@ facts:
     quote: "UK online festive spending forecast to reach £28.5 billion"
   - claim: "a gravy boat that plays carols and a sprout that glows"
     joke: "Absurd invented purchases. No reader would take them as real items the writer bought."
-  - claim: "\"someone still has to deliver every parcel on board\""
+  - claim: "\"When a van comes off the road in the Christmas rush, someone still has to deliver every parcel on board.\""
     source: https://vanfleetworld.co.uk/christmas-rush-pushes-daily-van-drops-up-33/
     quote: "When a van comes off the road in the Christmas rush, someone still has to deliver every parcel on board."
   - claim: "Simon Neill"
@@ -147,15 +152,18 @@ facts:
   - claim: "the Christmas pudding is on the dashboard in a Tupperware"
     joke: "A comic image in support of drivers working through Christmas. Not a claim about any real driver."
   # Roadworks lifted (DfT and National Highways press release on GOV.UK, 18 December 2026)
-  - claim: "lifted or completed roadworks on thousands of miles of roads"
+  - claim: "cleared roadworks from thousands of miles of its roads"
     source: https://www.gov.uk/government/news/thousands-of-miles-of-roadworks-lifted-for-smoother-festive-getaways
     quote: "thanks to National Highways lifting or completing roadworks on thousands of miles of roads"
-  - claim: "almost all motorways and major A roads"
+  - claim: "almost all National Highways motorways and major A roads"
     source: https://www.gov.uk/government/news/thousands-of-miles-of-roadworks-lifted-for-smoother-festive-getaways
     quote: "This means almost all motorways and major A roads are being made roadwork-free in time for busy Christmas travel days"
-  - claim: "Some work will still need to continue"
+  - claim: "almost all National Highways motorways and major A roads"
     source: https://www.gov.uk/government/news/thousands-of-miles-of-roadworks-lifted-for-smoother-festive-getaways
-    quote: "Some work will still need to continue but our teams will be working around the clock to keep the country moving."
+    quote: "3.53 billion vehicle miles estimated to be travelled on National Highways roads over festive period"
+  - claim: "National Highways says some work will carry on"
+    source: https://www.gov.uk/government/news/thousands-of-miles-of-roadworks-lifted-for-smoother-festive-getaways
+    quote: "Nick Joyce, Interim Chief Executive of National Highways, said: Christmas is one of the busiest times on our roads. That's why we've lifted thousands of miles of roadworks ahead of the festive getaway. Some work will still need to continue"
   - claim: "Heidi Alexander"
     source: https://www.gov.uk/government/news/thousands-of-miles-of-roadworks-lifted-for-smoother-festive-getaways
     quote: "Transport Secretary, Heidi Alexander, said:"
@@ -175,7 +183,7 @@ facts:
   - claim: "between 18 December and 3 January"
     source: https://www.gov.uk/government/news/thousands-of-miles-of-roadworks-lifted-for-smoother-festive-getaways
     quote: "between 18 December 2026 and 3 January 2027"
-  - claim: "roughly the distance from Earth to Pluto"
+  - claim: "\"roughly the distance from Earth to Pluto\""
     source: https://www.gov.uk/government/news/thousands-of-miles-of-roadworks-lifted-for-smoother-festive-getaways
     quote: "roughly the distance from Earth to Pluto"
   - claim: "Pluto has no services, no cones and nobody tailgating"
@@ -186,8 +194,8 @@ facts:
   - claim: "can affect the angle of your headlights and dazzle other road users"
     source: https://www.gov.uk/government/news/thousands-of-miles-of-roadworks-lifted-for-smoother-festive-getaways
     quote: "can affect the angle of the headlight beam and dazzle other road users"
-  - claim: "since about October"
-    joke: "A comic exaggeration about how long van drivers have been carrying Christmas parcels. Not a measured date."
+  - claim: "since about the summer solstice"
+    joke: "An absurd exaggeration: nobody starts Christmas deliveries in June. Not a measured date."
   # Ending
   - claim: "so I've put a smaller Polo mint in it"
     joke: "The running gag: a mint inside a stocking belonging to another mint. Plainly a joke."
@@ -195,42 +203,42 @@ facts:
     joke: "The running gag: Gerald is the joke name for a van, and a van can't get emotional. Plainly a joke."
 ---
 
-Welcome back to Overloaded, and Merry Christmas. Yes, we're working today. So are a lot of you. Glovebox report: the Polo mint has hung a tiny stocking in Gerald's glovebox. It's empty. It's a mint. It doesn't understand stockings.
+Welcome back to Overloaded, and Merry Christmas. Yes, we're working today. So are a lot of you. Glovebox report: the Polo mint has hung a tiny stocking in Gerald's glovebox. It's empty. It's a mint.
 
 ## Dear Santa, love the car industry
 
-On 18 December the Society of Motor Manufacturers and Traders published its Christmas list. Two gifts wanted before Christmas: the UK's four governments agreeing "meaningful reform of the ZEV Mandate", and the UK and EU agreeing "a practical solution to rules of origin" so that electrified vehicles can be traded without tariffs. Most of us ask for socks.
+On 18 December the Society of Motor Manufacturers and Traders published its Christmas list. Two gifts wanted before Christmas: the UK and EU agreeing "a practical solution to rules of origin" so that electrified vehicles can be traded without tariffs, and the UK's four governments agreeing "meaningful reform of the ZEV Mandate". Most of us ask for socks. The car industry asked for a trade treaty.
 
-Gift one turned up on 21 December. SMMT's Mike Hawes called it a "long-sought, hard-won deal", then pointed out there were "just seven working days over Christmas to get the paperwork in place" before the 31 December deadline. Somewhere, right now, a bit of origin paperwork is being filled in by candlelight between the sprouts and the trifle. Our [news story on the deal](/news/uk-eu-electric-vehicle-tariff-deal/) has the detail.
+Gift one turned up on 21 December. SMMT's Mike Hawes called it a "long-sought, hard-won deal", then pointed out there were "just seven working days over Christmas to get the paperwork in place" before the 31 December deadline. And it comes with a 2029 cliff-edge attached, like a toy that needs batteries you haven't got. Right now, somewhere, origin paperwork is being filled in by candlelight between the sprouts and the trifle. Our [news story on the deal](/news/uk-eu-electric-vehicle-tariff-deal/) has the detail.
 
-Gift two is the government's response to its ZEV mandate review. I checked under the tree this morning. The consultation closed on 23 October, and the GOV.UK page still says "We are analysing your feedback", and asks us to "Visit this page again soon". That's not a present. That's a gift tag and a lot of rustling. In fairness, the Budget said the government aims to publish a shared response to the consultation by the end of 2026, so there are six days left. Van fleets would quite like to know what's in the box.
+Gift two, mandate reform, hasn't arrived. The nearest thing to it would be the government's response to its ZEV mandate review, and I checked under the tree this morning. The consultation closed on 23 October, and the GOV.UK page still says "We are analysing your feedback", and asks us to "Visit this page again soon". That's not a present. That's a gift tag and a lot of rustling. In fairness, the Budget said the government aims to publish a joint response before the year is out, so there are six days left.
 
-There was a stocking filler, though. According to SMMT, commercial vehicle production rose 13.8% in November to 3,193 units, only the second increase this year. For the year so far it's still down 41.3%. A satsuma in the toe of the stocking. A good satsuma. But a satsuma.
+One stocking filler: according to SMMT, commercial vehicle production rose 13.8% in November to 3,193 units, its second rise all year. For the year so far it's still down 41.3%. A satsuma in the toe of the stocking. A good satsuma. But a satsuma.
 
 ## The half-a-penny present
 
 It's reported that RAC figures show average diesel fell 0.48p to 179.64p a litre, the first time below 180p since 1 August, and more than 20p down from the record 200.20p on 5 October. The report calls it a pre-Christmas boost.
 
-The latest drop, though? Less than half a penny. You can't buy the joke out of a cracker with that. For a typical medium van, the report says, a 70-litre tank now costs around £125.75 to fill, down £14.39 from October's high, which is proper money. But it's also reported that diesel is still 37.3p a litre higher than on 28 February.
+The latest drop, though? Less than half a penny. That won't buy you the paper hat out of a cracker. For a typical medium van, the report says, a 70-litre tank now costs around £125.75 to fill, down £14.39 from October's high. But it's also reported that diesel is still 37.3p a litre higher than on 28 February.
 
-The RAC is reportedly forecasting diesel to keep falling toward 170p over the next fortnight, though its Simon Williams added, as reported, that "drivers' fate at the forecourt depends on global events". That's the most honest forecast since someone said "could be snow, could be not".
+The RAC is reportedly forecasting diesel to keep falling toward 170p over the next fortnight, though its Simon Williams added, as reported, that "drivers' fate at the forecourt depends on global events". That's the most honest forecast since a weather presenter pointed at the whole map and shrugged.
 
 ## Forty-four stops and a mince pie
 
-It's reported that research for Mercedes-Benz Vans found 76% of delivery drivers expect to make more drops than ever this Christmas, with the daily average up 33% year on year to 44 stops per shift. The report adds that 59% expect to work longer hours, and 19% are preparing to celebrate Christmas on a different day altogether.
+It's reported that research for Mercedes-Benz Vans found 76% of delivery drivers expect their busiest Christmas yet for drops, with the daily average up 33% year on year to 44 stops per shift. The report adds that 59% expect to work longer hours, and 19% plan to have their Christmas on another day entirely.
 
-Why? Us. Online festive spending is forecast to reach £28.5 billion, the report says, and I'd like to apologise for my share, which includes a gravy boat that plays carols and a sprout that glows. Simon Neill of Mercedes-Benz Vans UK put it well, as reported: when a van comes off the road in the Christmas rush, "someone still has to deliver every parcel on board".
+Why? Us. Online festive spending is forecast to reach £28.5 billion, the report says, and I'd like to apologise for my share, which includes a gravy boat that plays carols and a sprout that glows. Simon Neill of Mercedes-Benz Vans UK put it well, as reported: "When a van comes off the road in the Christmas rush, someone still has to deliver every parcel on board."
 
 So to the 19% reportedly moving Christmas: Merry Christmas, whenever yours is. And to everyone out there today while the Christmas pudding is on the dashboard in a Tupperware: thank you. We'd have nothing to unwrap without you.
 
 ## The cones go home for Christmas
 
-According to the government, National Highways has lifted or completed roadworks on thousands of miles of roads, making almost all motorways and major A roads roadwork-free for busy Christmas travel days. Some work will still need to continue, it says. Transport Secretary Heidi Alexander said: "Roadworks can be a scourge for drivers." She says it all adds up to "a merry Christmas for motorists", which is more than my satnav has ever offered.
+According to the government, National Highways has cleared roadworks from thousands of miles of its roads, so almost all National Highways motorways and major A roads should be free of them for busy Christmas travel days. National Highways says some work will carry on. Transport Secretary Heidi Alexander said: "Roadworks can be a scourge for drivers." She says it all adds up to "a merry Christmas for motorists", which is more than my satnav has ever offered.
 
 I like to think the cones all go to the same holiday camp for Christmas, where they stand in a line, looking orange and saying nothing, which is also what they do at work.
 
-It also says around 3.53 billion vehicle miles are estimated to be travelled on National Highways roads between 18 December and 3 January, which it reckons is roughly the distance from Earth to Pluto. Pluto has no services, no cones and nobody tailgating. I'm tempted.
+The release also says around 3.53 billion vehicle miles are estimated to be travelled on National Highways roads between 18 December and 3 January, which it calls "roughly the distance from Earth to Pluto". Pluto has no services, no cones and nobody tailgating. I'm tempted.
 
-One useful bit: the release reminds drivers that heavy vehicles, "like those laden with luggage and gifts", can affect the angle of your headlights and dazzle other road users. Van drivers have been laden with gifts since about October. Check your headlight levelling.
+It also reminds drivers that heavy vehicles, "like those laden with luggage and gifts", can affect the angle of your headlights and dazzle other road users. Van drivers have been laden with gifts since about the summer solstice. Check your headlight levelling.
 
 That's the column. The Polo mint's stocking was still empty, so I've put a smaller Polo mint in it. It's thrilled. Gerald is pretending it's got something in its headlight. Merry Christmas, and see you in the new year.
