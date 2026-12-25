@@ -161,7 +161,7 @@ facts:
   - claim: "almost all National Highways motorways and major A roads"
     source: https://www.gov.uk/government/news/thousands-of-miles-of-roadworks-lifted-for-smoother-festive-getaways
     quote: "3.53 billion vehicle miles estimated to be travelled on National Highways roads over festive period"
-  - claim: "National Highways says some work will carry on"
+  - claim: "Nick Joyce, says some work will carry on"
     source: https://www.gov.uk/government/news/thousands-of-miles-of-roadworks-lifted-for-smoother-festive-getaways
     quote: "Nick Joyce, Interim Chief Executive of National Highways, said: Christmas is one of the busiest times on our roads. That's why we've lifted thousands of miles of roadworks ahead of the festive getaway. Some work will still need to continue"
   - claim: "Heidi Alexander"
@@ -233,7 +233,7 @@ So to the 19% reportedly moving Christmas: Merry Christmas, whenever yours is. A
 
 ## The cones go home for Christmas
 
-According to the government, National Highways has cleared roadworks from thousands of miles of its roads, so almost all National Highways motorways and major A roads should be free of them for busy Christmas travel days. National Highways says some work will carry on. Transport Secretary Heidi Alexander said: "Roadworks can be a scourge for drivers." She says it all adds up to "a merry Christmas for motorists", which is more than my satnav has ever offered.
+According to the government, National Highways has cleared roadworks from thousands of miles of its roads, so almost all National Highways motorways and major A roads should be free of them for busy Christmas travel days. National Highways' interim chief executive, Nick Joyce, says some work will carry on. Transport Secretary Heidi Alexander said: "Roadworks can be a scourge for drivers." She says it all adds up to "a merry Christmas for motorists", which is more than my satnav has ever offered.
 
 I like to think the cones all go to the same holiday camp for Christmas, where they stand in a line, looking orange and saying nothing, which is also what they do at work.
 
